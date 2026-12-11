@@ -1,6 +1,8 @@
-RESONANCIA: El Último Asiento Frente a la Arena
-ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
-Capítulo 25 - El Asiento Más Lejano
+# RESONANCIA: El Último Asiento Frente a la Arena
+
+## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
+
+## Capítulo 17 - El Asiento Más Lejano
 
 Ren decidió que si la Arena insistía en mirarlo, él haría lo único razonable.
 
@@ -28,7 +30,7 @@ Y Ren odiaba admitirlo, pero eso lo asustaba mucho más que cualquier monstruo g
 
 ***
 
-Aquella mañana, cuando la luz de traslado apareció frente a la casa Aizaki, Ren ya estaba preparado.
+Tres días después de la derrota de Mateo, cuando la luz de traslado apareció frente a la casa Aizaki, Ren ya estaba preparado.
 
 Mochila ligera.
 Chaqueta cerrada.
@@ -199,7 +201,7 @@ Ren la miró con cansancio.
 
 No podía discutir con eso.
 
-Mientras subían, la Arena se llenaba de murmullos humanos. En las pantallas flotantes se repetían análisis de la derrota de Mateo, debates sobre pruebas emocionales, teorías sobre el sistema de compatibilidad anunciado al final del Arco 2.
+Mientras subían, la Arena se llenaba de murmullos humanos. En las pantallas flotantes se repetían análisis de la derrota de Mateo, debates sobre pruebas emocionales, teorías sobre el sistema de compatibilidad anunciado después de la derrota de Mateo.
 
 La palabra aparecía en todas partes.
 

@@ -1,6 +1,8 @@
-RESONANCIA: El Último Asiento Frente a la Arena
-ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
-Capítulo 26 - La Chica Que No Sabía Fumar
+# RESONANCIA: El Último Asiento Frente a la Arena
+
+## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
+
+## Capítulo 18 - La Chica Que No Sabía Fumar
 
 La pantalla sobre el asiento de Ren seguía encendida.
 
@@ -262,9 +264,9 @@ Ren casi dejó caer el teléfono.
 
 Mika se tapó la boca con una mano.
 
-—Me encanta este capítulo.
+—Me encanta este momento.
 
-—No hay capítulo —dijo Ren.
+—No hay momento —dijo Ren.
 
 —Lo hay espiritualmente.
 
