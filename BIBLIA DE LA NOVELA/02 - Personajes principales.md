@@ -43,7 +43,7 @@ Frase guía:
 AOI KANZAKI
 
 Edad: 18 años.
-Rol: Amiga de infancia de Ren. Interés romántico secundario fuerte. Ancla emocional humana.
+Rol: Amiga de infancia de Ren. Interés romántico principal y elección final de Ren. Ancla emocional humana.
 Familia: Vive al lado de Ren. Su madre cuida a su abuela.
 Vínculos importantes: Ren, familia Aizaki, futura tensión con Lyra.
 
@@ -77,7 +77,7 @@ Frase guia:
 LYRA
 
 Edad: Equivalente a 18-19 años humanos.
-Rol: Protagonista romantica principal futura. Alienigena clave.
+Rol: Interés romántico y espejo del misterio. Alienigena clave. El triángulo no se resuelve hasta el final.
 Origen: Civilizacion alienigena vinculada a la Arena y al meteorito lunar.
 Vinculos importantes: Ren, Aoi, faccion alienigena, Corazon del Meteorito.
 
@@ -116,4 +116,7 @@ Representan misterio, destino, cambio, futuro galactico y atraccion hacia lo des
 
 Aoi y Lyra:
 Aoi ve a Lyra como amenaza emocional. Lyra ve a Aoi como vinculo primario de Ren. Con el tiempo puede haber respeto, pero primero debe haber tension.
+
+Resolución:
+Ren elige a Aoi. Lyra acepta la decisión con dignidad y se convierte en observadora de la nueva era, sin ser descartada.
 

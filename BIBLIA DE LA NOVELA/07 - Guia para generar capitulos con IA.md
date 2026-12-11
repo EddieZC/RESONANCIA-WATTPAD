@@ -130,33 +130,43 @@ Nunca terminar simplemente con:
 
 # LONGITUD
 
+Estos rangos reflejan el estilo Wattpad y la práctica actual de la novela.
+Los capítulos 1–32 promedian 1.600 palabras.
+
 Capítulo normal
 
-1800–2500 palabras.
+1.500–2.200 palabras.
 
 ---
 
 Capítulo importante
 
-2500–3500 palabras.
+2.200–3.000 palabras.
 
 ---
 
 Final de arco
 
-3500–4500 palabras.
+3.000–4.000 palabras.
 
 ---
 
 Prólogo
 
-1000–1800 palabras.
+1.000–1.800 palabras.
 
 ---
 
 Epílogo
 
-1200–2200 palabras.
+1.200–2.200 palabras.
+
+---
+
+> **Nota para los arcos 5–10:** los prompts amplían el rango normal a
+> 1.800–2.500 palabras y el importante hasta 2.200–3.200. Es una ampliación
+> deliberada por la escala de la saga; los capítulos 1–32 mantienen su promedio
+> de 1.600 palabras.
 
 ---
 
@@ -421,4 +431,4 @@ Además de esta guía, crearía un documento llamado **"Registro de Continuidad"
 - Qué preguntas quedaron abiertas.
 - Qué pistas se dejaron para el futuro.
 
-Ese registro será casi tan importante como la Biblia del mundo. Cuando llegues al capítulo 100, evitará contradicciones y permitirá que la IA mantenga la coherencia de la historia desde el primer capítulo hasta el último.
+Ese registro será casi tan importante como la Biblia del mundo. Cuando llegues al capítulo 80, evitará contradicciones y permitirá que la IA mantenga la coherencia de la historia desde el primer capítulo hasta el último.

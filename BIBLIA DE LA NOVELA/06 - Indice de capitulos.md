@@ -1,1514 +1,637 @@
-RESONANCIA: El Ultimo Asiento Frente a la Arena
-INDICE DE CAPITULOS Y FUNCION
+RESONANCIA: El Último Asiento Frente a la Arena
+ÍNDICE DE CAPÍTULOS Y FUNCIÓN
 
-# SAGA 1 — EL INICIO DE LA RESONANCIA
------------------------------------------------------------
-# ARCO 1 — EL CIELO ANTES DE ROMPERSE
+> **Estado actual:** los arcos 1–4 están escritos y numerados **1–32**. Los
+> arcos 5–10 tienen los prompts listos y están pendientes de escritura. La
+> estructura completa queda en **88 capítulos**. Este índice contiene la versión
+> vigente: los arcos 1–4 incluyen función y resumen; los arcos 5–10 listan los
+> títulos y remiten a `09 - Lista de capitulos vigente.md` y a los prompts para
+> la función detallada. El plan original de 150 capítulos quedó archivado en
+> `10 - Indice antiguo (plan original).md`.
+>
+> Conteo de palabras y lista rápida: `09 - Lista de capitulos vigente.md`.
+> Resumen por arco: `05 - Resumen de arcos.md`.
 
-### (Capítulos 1–12)
+# SAGA 1 — EL INICIO DE LA RESONANCIA (ARCOS 1–4)
 
-**Objetivo del arco**
+# VERSIÓN VIGENTE — ARCOS 1 A 10
 
-Presentar a Ren, Aoi, la familia, el colegio y sembrar el misterio. El lector debe terminar el arco haciéndose preguntas, no con todas las respuestas.
+## ARCO 1 — EL CIELO ANTES DE ROMPERSE (1–9)
 
----
+**Objetivo del arco:** presentar a Ren, Aoi, la familia, el colegio y sembrar el
+misterio. El lector debe terminar el arco con preguntas, no con todas las
+respuestas.
 
-## Acto I — Presentación (Cap. 1–3)
+**Cronología:** una semana de clases, del lunes al miércoles, con el examen, la
+oferta de mudanza, el festival de verano y la ruptura del cielo.
 
 ### 1. El Chico del Último Asiento
 
-Presentación de Ren, su personalidad reservada y sus reflejos poco comunes.
-**Objetivo:** Presentar a Ren.
+**Función:** presentar a Ren, su rutina, sus reflejos anormales y el asiento del
+fondo. Introducir a Aoi, la familia Aizaki y la primera anomalía lunar.
 
-- Su rutina.
-- Su forma de observar a las personas.
-- Su aislamiento.
-- Pequeños detalles de que tiene reflejos anormales.
+**Resumen:** Ren despierta de un sueño con una arena blanca. Aoi entra por la
+ventana, lo despierta y lo arrastra al examen. En clase, Ren atrapa un estuche
+en el aire sin mirar; todos lo atribuyen a la suerte, pero a él le tiembla la
+mano. Por la tarde corre a casa por una partida con Yui, evita el callejón del
+accidente y llega en tiempo récord. Esa noche ve una línea blanca cruzar la
+luna. Lejos de la Tierra, un protocolo detecta un “patrón anómalo” y activa una
+evaluación.
 
-Nada de explicar todavía que es fuerte.
-Ejemplo:  
-Un compañero deja caer un vaso y Ren lo atrapa antes de que toque el suelo.
-Todos creen que fue suerte.
-Ren simplemente dice:
-> "Solo estaba cerca."
+**Siembra:** el temblor de la mano, el callejón que evita, el glitch de Yui, la
+frase “sujeto detectado”.
 
 ### 2. La Idiota de la Casa de al Lado
 
-Se presenta Aoi, el humor de ambos y la dinámica de amigos de la infancia.
-Aquí debe estar el corazón de la historia.
+**Función:** dar el punto de vista de Aoi y presentar su casa, su abuela y a
+Mika como mejor amiga.
 
-- Bromas.
-- Recuerdos de infancia.
-- Aoi molestándolo.
-- Ren fingiendo que le molesta.
+**Resumen:** Aoi despierta a las 3:47 a.m. con la sensación de que alguien
+pronunció su nombre. Su abuela, que ayer no la reconoció, tiene un momento de
+claridad y le pregunta si Ren “otra vez se sentó al final”. En el colegio, Haru
+confirma que tres satélites desaparecieron sobre la Luna. Mika acompaña a Aoi
+hasta las 6:40 p.m. Aoi no se atreve a contarle a Ren lo de su abuela.
 
-El lector debe pensar:
-"Estos dos se necesitan aunque no lo admitan."
+**Siembra:** la abuela y “la noche del accidente”; la silla junto a la ventana.
 
 ### 3. El Chico que Nunca Terminaba las Peleas
 
-Ren demuestra que sabe pelear, pero evita hacer daño. Se menciona la filosofía que le enseñó su padre.
-**Objetivo:** Mostrar su filosofía.
-No hacer una pelea larga.
-Solo una situación:
-Un chico provoca a Ren.
-Ren esquiva todos los golpes.
-Cuando puede ganar fácilmente, se detiene.
-Le preguntan:
-"¿Por qué no terminaste?"
-Ren responde:
-> "Porque ganar no significa destruir al otro."
-Aquí aparece la enseñanza de su padre.
+**Función:** mostrar la filosofía de Ren y la enseñanza de Takumi: control antes
+que fuerza.
 
----
+**Resumen:** Un chico de primer año es acosado por tres estudiantes. Ren
+interviene sin golpear: esquiva, desvía y desequilibra hasta que los agresores
+se van. El chico lo graba sin que Ren lo impida. Aoi le pregunta por qué nunca
+termina las peleas; Ren responde que, si lo hace, empezará a pelear por sí
+mismo. Takumi le dice que contener no es reprimir.
 
-## Acto II — El misterio comienza (Cap. 4–6)
+**Siembra:** el video del callejón.
 
 ### 4. La Clasificación Invisible
 
-Satélites fallan. Observatorios detectan anomalías. Nadie sabe qué ocurre.
-Más misterio.
+**Función:** introducir la tabla I.R., el video viral y la primera notificación
+del sistema.
 
-No mostrar alienígenas todavía.
+**Resumen:** A las 3:07 a.m., el teléfono de Ren muestra “Tu perfil ha sido
+actualizado”. El video del callejón circula como “El humano que no pelea”. En la
+tabla I.R., todos tienen clasificación menos él: **AIZAKI, REN — SIN
+CLASIFICAR**. Yui investiga los pulsos lunares y Takumi advierte que no acepten
+permisos extraños. En un foro aparece la frase “Si ya pasaste el 1 %, ya es
+demasiado tarde”. Esa noche, la laptop muestra **PERFIL REGISTRADO —
+SINCRONIZACIÓN: 0.9 %**.
 
-Solo:
+**Siembra:** el 1 %, la sincronización y la tabla que parpadea.
 
-- Animales alterados.
-- Satélites fallando.
-- Astrónomos preocupados.
-- Personas mirando el cielo.
+### 5. Lo Que Nunca Pudimos Decir
 
-Ren siente algo raro.
+**Función:** introducir la mudanza y la confesión interrumpida de Aoi.
 
-### 5. Mi Familia Se Va a Mudar
+**Resumen:** Takumi anuncia una oferta de trabajo fuera del país. Aoi se entera
+y camina con Ren por el barrio; le pide que no desaparezca sonriendo. Esa noche,
+Takumi le dice a Ren que la decisión no está tomada. Al día siguiente, Aoi
+prepara su confesión, pero Yui y la rutina familiar la interrumpen. Cuando por
+fin se queda a solas con Ren en la cocina, una alerta global corta la frase en
+mitad. El teléfono de Ren marca **SINCRONIZACIÓN: 1.1 %**.
 
-Problema personal que afecta a Ren y Aoi. Esto hace que el lector se preocupe por ellos antes del desastre.
-Este capítulo es importante.
-No es relleno.
-Es donde el lector entiende:
-Ren no teme morir.
-Ren teme perder a las personas.
-Puede ser:
-El padre recibe una oferta de trabajo lejos.
-Aoi podría irse.
-Por primera vez Ren pierde su calma.
+**Siembra:** la promesa de avisar y la confesión que queda pendiente.
 
-### 6. Lo Que Nunca Pudimos Decir
+### 6. Señales Sobre la Luna
 
-Aoi intenta confesarse, pero una extraña luz en el cielo interrumpe el momento.
-Este debería ser uno de los capítulos más fuertes.
+**Función:** confirmar que la Luna está cambiando y que los pulsos tienen un
+patrón.
 
-No una confesión completa.
-Algo incompleto.
-Aoi:
-> "Ren... si mañana todo cambiara, ¿hay algo que quisieras decir?"
+**Resumen:** El colegio ve la transmisión del Observatorio Internacional. Haru
+dice que los pulsos son demasiado iguales: “alguien está contando”. Aoi teme por
+su abuela, que sigue en el hospital. Yui descubre que los pulsos no vienen de la
+Luna, sino de detrás de ella. La tabla I.R. parpadea. Takumi cancela la semana
+de clases. A medianoche, tres pulsos recorren la Luna y el teléfono de Ren sube
+a **SINCRONIZACIÓN: 1.4 %**.
 
-Ren:
-> "No sé."
+**Siembra:** la cuenta regresiva y “no quiero que llegue a cero”.
 
-Ella:
-> "Eres increíblemente malo hablando."
+### 7. El Día Más Normal del Mundo
 
-Y justo ahí aparece la luz.
+**Función:** dar la última calma antes del cambio y consolidar la promesa entre
+Ren y Aoi.
 
----
-
-## Acto III — Escalada (Cap. 7–9)
-
-### 7. Señales Sobre la Luna
-
-La comunidad científica confirma que la Luna está cambiando.
-Ciencia y miedo.
-La humanidad empieza a aceptar:
-"Algo nos está observando."
-
-### 8. El Día Más Normal del Mundo
-
-Un capítulo tranquilo con colegio, familia y festival. El lector sabe que será la última calma.
-Este capítulo es obligatorio.
-
-El mejor capítulo emocional.
-Mostrar:
-
-- Colegio.
-- Amigos.
-- Familia.
-- Festival.
-- Comida.
-- Risas.
-
-Pero el lector sabe:
-"Esto se acabará."
-
-### 9. La Promesa de Verano
-
-Ren y Aoi hacen una promesa. Esa misma noche aparece una gigantesca luz detrás de la Luna.
-Ren y Aoi tienen un momento importante.
-No amor declarado.
-Algo más fuerte.
-Una promesa.
-Ejemplo:
-Aoi:
-> "Si algún día pasa algo extraño... búscame primero."
-
-Ren:
-> "Lo haré."
-
----
-
-## Acto IV — El fin de la normalidad (Cap. 10–12)
-
-### 10. La Noche Demasiado Silenciosa
-
-Se cortan las comunicaciones y todo el planeta queda en tensión.
-La humanidad espera.
-
-- Comunicaciones caen.
-- Los gobiernos ocultan información.
-- Nadie sabe qué ocurre.
-- Ren siente que algo está por cambiar.
-
-Termina con:
-
-> "Esa noche, por primera vez en la historia, nadie miró hacia adelante.  
-> Todos miraron hacia arriba."
-
-### 11. El Cielo Se Rompió
-
-(Sería el cierre del Arco 1)
-Este capítulo sería más largo y cinematográfico.
-Primera parte:
-La vida normal desaparece.
-
-- Las estrellas dejan de verse.
-- Una sombra cubre la Luna.
-- Millones de personas observan.
-
-Segunda parte:
-Aparecen las naves.
-Pero no como una invasión.
-Algo más extraño:
-No atacan.
-No disparan.
-Simplemente están ahí.
-Ren y Aoi están juntos mirando el cielo.
-Aoi pregunta:
-> "Ren... ¿qué crees que quieren?"
-
-Ren responde:
-> "No lo sé."
-
-Pausa.
-> "Pero creo que no vinieron por casualidad."
-
-Entonces llega la voz:
-> "Habitantes del planeta Tierra."
-
-Silencio.
-> "Su existencia ha sido registrada."
-> "Su especie será sometida a una evaluación."
-> "Aquellos que demuestren resonancia continuarán."
-> "Aquellos que fallen desaparecerán."
-
-Fin del Arco 1.
-
-# ARCO 2 — LOS VISITANTES DEL CIELO
----
-### Capítulos 13–24
-
-**Tema:** Adaptación, incertidumbre y el comienzo de la Evaluación.
-
-### Objetivo del arco
-
-- Mostrar el impacto mundial.
-- Presentar la Arena.
-- Explicar las reglas básicas.
-- Introducir a los personajes secundarios importantes.
-- Terminar con la primera gran derrota humana y la primera anomalía de Ren.
-
----
-
-# ACTO I — EL NUEVO MUNDO (Cap. 13–15)
-
-## Capítulo 13 — El Día Que el Mundo Se Detuvo
-
-**Resumen**  
-La humanidad entra en pánico. Gobiernos, ejércitos y científicos intentan reaccionar, pero las naves permanecen inmóviles. Ren y Aoi solo pueden observar cómo el mundo cambia en cuestión de horas.
-
-**Presenta**
-
-- Reacción mundial.
-- Familia de Ren.
-- Medios de comunicación.
-- Primeras teorías.
-
----
-
-## Capítulo 14 — No Vinimos a Destruirlos
-
-**Resumen**  
-Los alienígenas transmiten un mensaje simultáneo a todo el planeta. Explican que la Tierra no será conquistada, sino evaluada para determinar su lugar entre las civilizaciones del universo.
-
-**Información nueva**
-
-- Existe una comunidad galáctica.
-- La Arena.
-- Evaluación Universal.
-
-**No explican todavía la Resonancia.**
-
----
-
-## Capítulo 15 — La Clasificación del Planeta Tierra
-
-**Resumen**  
-La humanidad descubre que ocupa uno de los rangos más bajos del universo. Aparecen proyecciones mostrando civilizaciones mucho más avanzadas.
-
-**Presenta**
-
-- Sistema de clasificación.
-- Primer vistazo a otras razas.
-- Orgullo humano herido.
-
----
-
-# ACTO II — LA ARENA (Cap. 16–18)
-
-## Capítulo 16 — Los Más Cercanos a la Arena
-
-**Resumen**  
-Los seleccionados son transportados a una gigantesca estructura. Nadie entiende por qué algunos aparecen más cerca del centro que otros.
-
-**Se presenta**
-
-- La Arena.
-- Gradas.
-- Jueces alienígenas.
-
----
-
-## Capítulo 17 — Error de Selección
-
-**Resumen**  
-Ren aparece cerca de los lugares reservados para individuos extraordinarios. Técnicos alienígenas creen que el sistema cometió un error.
-
-**Primera frase importante**
-
-> "Revisen a ese humano."
-
----
-
-## Capítulo 18 — Yo No Quería Estar Aquí
-
-**Resumen**  
-Ren intenta pasar desapercibido. Cambia de asiento varias veces, pero el sistema vuelve a colocarlo cerca del centro.
-
-Aquí el lector entiende que la Arena "elige" dónde sentarse.
-
----
-
-# ACTO III — COMIENZA LA EVALUACIÓN (Cap. 19–21)
-
-## Capítulo 19 — El Primer Combatiente Humano
-
-**Resumen**  
-Un campeón militar representa a la Tierra. En pocos segundos es derrotado por un combatiente alienígena.
-
-La humanidad comprende la enorme diferencia de poder.
-
----
-
-## Capítulo 20 — No Todo Es Pelear
-
-**Resumen**  
-Los jueces anuncian que la evaluación no será solo combate. También habrá estrategia, lógica, cooperación, simulaciones, creatividad y toma de decisiones.
-
-Aquí puedes presentar a:
-
-- Haru (genio gamer)
-- Mateo (peleador impulsivo)
-- Elena (estratega)
-- El rival arrogante de Ren
-
----
-
-## Capítulo 21 — El Gamer de la Tierra
-
-**Resumen**  
-En una simulación táctica, Haru derrota a especies mucho más avanzadas gracias a su experiencia en videojuegos.
-
-El universo descubre que los humanos destacan por su capacidad de improvisar.
-
----
-
-# ACTO IV — LAS PRIMERAS PIEZAS (Cap. 22–24)
-
-## Capítulo 22 — Aoi También Fue Seleccionada
-
-**Resumen**  
-Aoi descubre que fue elegida por una Resonancia emocional extremadamente rara. Ella no entiende qué significa.
-
-Aquí se menciona por primera vez la palabra:
-
-**Resonancia**
-
-Pero aún nadie sabe cómo funciona.
-
----
-
-## Capítulo 23 — No Me Dejes Solo Aquí
-
-**Resumen**  
-Ren y Aoi prometen permanecer juntos durante la evaluación. Mientras tanto, un observador alienígena sigue vigilando discretamente a Ren.
-
-Aquí puedes mostrar, al fondo de una escena, a **Lyra** por primera vez, sin presentarla todavía. Que el lector se pregunte quién es.
-
----
-
-## Capítulo 24 — La Primera Derrota Humana
-
-**Resumen**  
-Mateo pierde un combate importante y la moral de la humanidad cae. Al analizar los datos, el sistema detecta una anomalía imposible relacionada con Ren.
-
-### Final del arco
-
-Los jueces observan una pantalla.
-
-```
-Nombre:
-REN AIZAKI
-
-Clasificación:
-ERROR
-
-Resonancia:
-NO IDENTIFICADA
-
-Estado:
-RESTRINGIDO
-```
-
-Uno de los jueces dice:
-
-> "Ese expediente debería haber sido eliminado hace muchos años..."
-
-**FIN DEL ARCO 2**
-
-
-# ARCO 3 — LA CHICA DEL FONDO DE LA ARENA
----
-### Capítulos 25–36
-
-**Tema:** Adaptación, humor, amistad, primeras pruebas y el nacimiento de un misterio.
-
-> **Nota:** Ampliaría este arco de **10 a 12 capítulos**. El cambio permite desarrollar mejor a Lyra y a los personajes secundarios sin apresurar la historia.
-
----
-
-# ACTO I — LA EXTRAÑA ALIENÍGENA (Cap. 25–27)
-
-## Capítulo 25 — El Asiento Más Lejano
-
-**Resumen**  
-Ren intenta esconderse sentándose en el último asiento de la Arena. Cree que así dejará de llamar la atención, pero alguien ya estaba allí.
-
----
-
-## Capítulo 26 — La Chica Que No Sabía Fumar
-
-**Resumen**  
-Ren conoce a Lyra, una alienígena despreocupada que intenta imitar costumbres humanas sin entenderlas. La escena mezcla humor y un ligero misterio sobre su verdadera identidad.
-
----
-
-## Capítulo 27 — Dos Idiotas y Un Cigarrillo
-
-**Resumen**  
-Un momento cotidiano rompe la tensión. Ren y Lyra conversan sobre la Tierra y el universo, descubriendo que ambos se sienten fuera de lugar.
-
----
-
-# ACTO II — ALGO NO ENCAJA (Cap. 28–30)
-
-## Capítulo 28 — ¿Por Qué Eres Diferente?
-
-**Resumen**  
-Lyra observa que Ren no produce la misma Resonancia que los demás humanos. Decide investigarlo por curiosidad… o por algo más.
-
----
-
-## Capítulo 29 — La Alienígena Pegajosa
-
-**Resumen**  
-Lyra comienza a seguir a Ren por toda la Arena, provocando situaciones cómicas y rumores entre los participantes.
-
----
-
-## Capítulo 30 — Celos Innecesarios
-
-**Resumen**  
-Aoi interpreta mal la cercanía entre Ren y Lyra. Los primeros celos aparecen, aunque ninguno admite lo que siente.
-
----
-
-# ACTO III — LAS PRIMERAS PRUEBAS (Cap. 31–33)
-
-## Capítulo 31 — El Humano Más Cobarde
-
-**Resumen**  
-Ren evita participar en un combate para proteger a otro competidor. Muchos lo consideran un cobarde, pero algunos jueces empiezan a fijarse en él.
-
----
-
-## Capítulo 32 — La Competencia Gamer
-
-**Resumen**  
-Una prueba estratégica enfrenta a distintas civilizaciones. Haru lidera al equipo humano y Ren demuestra una capacidad táctica inesperada.
-
----
-
-## Capítulo 33 — La Sonrisa de Lyra
-
-**Resumen**  
-Lyra baja la guardia y habla por primera vez de su hogar. Ren descubre que detrás de su actitud despreocupada hay una profunda soledad.
-
----
-
-# ACTO IV — LA PRIMERA ANOMALÍA (Cap. 34–36)
-
-## Capítulo 34 — Compatibilidad Anormal
-
-**Resumen**  
-Durante una prueba, el sistema detecta una compatibilidad imposible entre Ren y Lyra. Los jueces quedan desconcertados.
-
----
-
-## Capítulo 35 — Los Que Observan Desde Arriba
-
-**Resumen**  
-Un consejo de altos observadores debate el caso de Ren. Algunos quieren estudiarlo; otros consideran que representa un riesgo para toda la Arena.
-
----
-
-## Capítulo 36 — Expediente Restringido
-
-**Resumen**  
-Lyra accede a un archivo secreto y descubre que el nombre de Ren está vinculado a un expediente clasificado desde hace muchos años.
-
-### Final del arco
-
-Lyra observa la pantalla en silencio.
-
-```
-EXPEDIENTE: R-0001
-
-ESTADO:
-ELIMINADO
-
-OBSERVACIÓN:
-
-"Si este individuo despierta,
-la Arena dejará de existir."
-```
-
-Lyra susurra:
-
-> "¿Quién eres realmente, Ren...?"
-
-**FIN DEL ARCO 3**
-
-# **ARCO 4 — EL METEORITO DE LA LUNA**
----
-**Capítulos 37–48**
-
-**Tema:** Conspiración, secretos, confianza, el verdadero propósito de la Luna.
-
-### Objetivo del arco
-
-- Mostrar que Lyra sabe más de lo que dice.
-- Revelar que la Luna no es un satélite natural.
-- Introducir el meteorito como pieza central del conflicto.
-- Hacer que Ren empiece a desconfiar de la Arena.
-- Preparar el gran cambio de protagonista pasivo a protagonista activo.
-
----
-
-# ACTO I — EL SECRETO (Cap. 37–39)
-
-## Capítulo 37 — Zona Restringida
-
-**Resumen**  
-Siguiendo un fallo en la seguridad, Lyra lleva a Ren por un sector prohibido de la Arena. Allí descubre pasillos y tecnología que no aparecen en los mapas oficiales.
-
----
-
-## Capítulo 38 — Voces Detrás de la Puerta
-
-**Resumen**  
-Escondidos, escuchan una conversación entre altos mandos alienígenas. Descubren que la evaluación no cuenta toda la verdad y que existe un proyecto relacionado con la Luna.
-
----
-
-## Capítulo 39 — El Meteorito Fantasma
-
-**Resumen**  
-Un antiguo registro muestra que hace miles de años un enorme objeto impactó la Luna. Sin embargo, los datos indican que ese meteorito no fue un accidente.
-
----
-
-# ACTO II — LA MENTIRA (Cap. 40–42)
-
-## Capítulo 40 — El Arma Que Cayó del Cielo
-
-**Resumen**  
-Ren descubre que el meteorito contiene un núcleo de energía capaz de alterar la Resonancia. Varias civilizaciones desean controlarlo.
-
----
-
-## Capítulo 41 — El Humano de Resonancia Anómala
-
-**Resumen**  
-Lyra encuentra el expediente de Ren y descubre que fue clasificado antes de nacer. Alguien esperaba su llegada desde hace años.
-
----
-
-## Capítulo 42 — El Secreto de Lyra
-
-**Resumen**  
-Lyra confiesa que no es una simple observadora. Pertenece a una familia influyente y fue enviada para investigar la anomalía relacionada con Ren.
-
----
-
-# ACTO III — LAS DECISIONES (Cap. 43–45)
-
-## Capítulo 43 — Quiero Llevarte a Mi Planeta
-
-**Resumen**  
-Lyra propone sacar a Ren de la Tierra. Cree que allí estará a salvo, pero él se niega porque no quiere abandonar a su familia ni a Aoi.
-
----
-
-## Capítulo 44 — Lo Que Lyra No Puede Decir
-
-**Resumen**  
-Lyra intenta revelar toda la verdad, pero un bloqueo biológico le impide hablar. Solo logra escribir una palabra antes de desmayarse:
-
-**"LUNA".**
-
----
-
-## Capítulo 45 — Los Que Nunca Regresaron
-
-**Resumen**  
-Ren descubre registros de participantes de antiguas evaluaciones que desaparecieron sin dejar rastro. La Arena oculta un patrón repetido durante miles de años.
-
----
-
-# ACTO IV — EL CAMBIO (Cap. 46–48)
-
-## Capítulo 46 — El Último Asiento
-
-**Resumen**  
-Ren comprende que siempre ha intentado ser un espectador. Empieza a cuestionarse si puede seguir huyendo cuando tantas personas dependen de él.
-
----
-
-## Capítulo 47 — La Decisión
-
-**Resumen**  
-Tras discutir con Aoi y Lyra, Ren acepta investigar el secreto de la Luna aunque eso lo convierta en un objetivo.
-
----
-
-## Capítulo 48 — La Puerta Prohibida
-
-**Resumen**  
-Ren, Aoi, Lyra y Haru llegan a una cámara oculta bajo la Arena. En su interior encuentran un enorme mecanismo apuntando directamente hacia la Luna.
-
-### Final del arco
-
-En la pared aparece una inscripción en un idioma antiguo que el sistema traduce automáticamente:
-
-> **"La Arena nunca fue creada para elegir al más fuerte."**
-
-> **"Fue creada para encontrar al Último Observador."**
-
-Ren siente una extraña reacción en su pecho mientras el símbolo de su mano vuelve a brillar.
-
-**FIN DEL ARCO 4**
-
-
---- Final de la Saga 1 ----
-
-# SAGA 2 — EL DESPERTAR DE LA HUMANIDAD
-
-**Capítulos 49–72**
-
-## Tema general
-
-La Arena deja de ser una simple evaluación. Ren descubre que ya no puede seguir siendo un espectador. Mientras la humanidad encuentra una esperanza, alguien comienza a traicionarla desde las sombras.
-
----
-
-# ARCO 5 — EL ÚLTIMO ASIENTO
-
-### Capítulos 49–60
-
-**Tema:** Desarrollo de Ren, liderazgo, confianza y primeras señales de la traición.
-
-### Objetivo del arco
-
-- Completar el crecimiento psicológico de Ren.
-- Mostrar que la Arena cambia a las personas.
-- Fortalecer el grupo principal.
-- Sembrar la traición.
-- Preparar el despertar de Ren.
-
----
-
-## ACTO I — EL FIN DEL ESCONDITE
-
-### 49. Me Quitaron Mi Lugar
-
-Ren pierde definitivamente el asiento del fondo. La Arena lo obliga a ocupar un lugar visible frente a todos.
-
----
-
-### 50. El Asiento del Medio
-
-Ren siente el peso de las miradas. Ya no puede esconder quién es.
-
----
-
-### 51. Ver Perder a los Fuertes
-
-Incluso los mejores luchadores fracasan. Ren comprende que la fuerza no garantiza la victoria.
-
----
-
-## ACTO II — CRECER DUELE
-
-### 52. Cuando el Humor Ya No Funciona
-
-Aoi enfrenta a Ren. Le dice que esconderse solo hace sufrir a quienes intentan protegerlo.
-
----
-
-### 53. ¿Por Qué No Peleas?
-
-Lyra le pregunta por qué siempre evita luchar. Ren recuerda un accidente de su infancia y revela su miedo a perder el control.
-
----
-
-### 54. El Consejo de Papá
-
-Flashback con Takumi. Su padre le enseña que la fuerza existe para proteger, no para dominar.
-
----
-
-## ACTO III — LAS GRIETAS
-
-### 55. La Última Prueba
-
-Una misión de rescate pone en riesgo al grupo. Ren salva a desconocidos antes que buscar la victoria.
-
----
-
-### 56. El Peso del Líder
-
-Los demás empiezan a seguir a Ren sin que él lo pida.
-
----
-
-### 57. No Quiero Seguir Huyendo
-
-Ren acepta que debe luchar para proteger a quienes ama.
-
----
-
-## ACTO IV — EL ENEMIGO YA ESTÁ ENTRE NOSOTROS
-
-### 58. El Error del Sistema
-
-Alguien altera los resultados de una prueba. Los jueces creen que fue un fallo técnico.
-
----
-
-### 59. Una Sombra Entre Nosotros
-
-Lyra observa a un participante reuniéndose en secreto con un observador alienígena. No logra identificarlo.
-
----
-
-### 60. Esta Vez Sí Voy a Pelear
-
-Ren acepta participar oficialmente en la Arena.
-
-## Final del arco
-
-En una escena oculta para los protagonistas, un misterioso personaje entrega información a un comandante alienígena.
-
-> **"El sujeto R comenzará a despertar en la siguiente evaluación."**
-
-El lector descubre que existe un infiltrado, pero aún no sabe quién es.
-
----
-
-# ARCO 6 — EL DESPERTAR
-
-### Capítulos 61–72
-
-**Tema:** Primer gran combate, nacimiento del héroe y revelación de la traición.
-
-### Objetivo del arco
-
-- Mostrar el verdadero potencial de Ren.
-- Despertar la Resonancia.
-- Dar esperanza a la humanidad.
-- Revelar al traidor.
-- Cambiar el rumbo de la historia.
-
----
-
-## ACTO I — EL PRIMER COMBATE
-
-### 61. El Elegido de Emergencia
-
-Un combatiente humano queda fuera. Ren entra como sustituto.
-
----
-
-### 62. Yo Sí Sé Pelear
-
-Ren demuestra por primera vez que siempre ocultó su verdadero nivel.
-
----
-
-### 63. El Humano Que Mintió
-
-La Arena recalcula todos los datos sobre Ren.
-
-Los jueces comprenden que nunca pudieron medirlo correctamente.
-
----
-
-## ACTO II — EL DESPERTAR
-
-### 64. Resonancia Despierta
-
-Cuando intenta proteger a Aoi y a otros participantes, la Resonancia de Ren despierta por primera vez.
-
----
-
-### 65. Algo Dentro de Ren Cambió
-
-Ren comienza a ver fragmentos de recuerdos que no le pertenecen.
-
----
-
-### 66. La Tierra Tiene Esperanza
-
-Tras la victoria de Ren, la humanidad vuelve a creer que puede competir.
-
----
-
-## ACTO III — LAS CONSECUENCIAS
-
-### 67. La Sonrisa Orgullosa de Aoi
-
-Aoi se siente orgullosa de Ren, aunque teme el precio que pagará por usar ese poder.
-
----
-
-### 68. Esta emoción que no comprendo 
-
-Lyra comprende que ya no solo observa a Ren como parte de una misión. (Lyra Se Enamoró, pero no lo admite)
-
----
-
-### 69. Ecos del Pasado
-
-Ren sueña con una guerra ocurrida miles de años atrás. Ve una Luna destruida y escucha el nombre de un misterioso "Último Observador".
-
----
-
-## ACTO IV — LA TRAICIÓN
-
-### 70. El Traidor Entre Nosotros
-
-El grupo descubre que uno de los elegidos ha estado filtrando información a otra civilización.
-
-No actuaba por maldad, sino porque le prometieron salvar a su familia y garantizar la supervivencia de la Tierra bajo un nuevo orden. Esto añade un conflicto moral en lugar de un villano plano.
-
----
-
-### 71. La Promesa Rota
-
-El traidor hiere gravemente a un aliado y logra escapar con información crítica sobre Ren.
-
-La confianza dentro del grupo queda completamente rota.
-
----
-
-### 72. El Precio del Despertar
-
-Ren derrota al enemigo enviado para recuperar al traidor, pero descubre una verdad inquietante:
-
-> **"La Arena nunca fue un torneo."**
-
-> **"Solo era un método para encontrar al heredero del Último Observador."**
-
-## Final de la Saga 2
-
-Mientras todos celebran la primera gran victoria de la humanidad, una escena final muestra a los líderes de varias civilizaciones reunidos.
-
-Uno de ellos dice:
-
-> **"Si el heredero ya despertó... la Guerra por la Luna es inevitable."**
-
-La cámara se aleja y muestra la Luna iluminándose desde su interior por primera vez.
-
-
-# SAGA 3 — LOS ECOS DEL PASADO
-
-**Capítulos 73–98**
-
-## Tema
-
-La verdad sobre Ren, el origen de la Resonancia y el inicio de la guerra entre civilizaciones.
-
----
-
-# ARCO 7 — ECOS DEL PASADO
-
-### Capítulos 73–84
-
-**Tema:** Investigación, misterio y revelaciones.
-
-### Objetivo
-
-- Investigar la traición.
-- Explicar el origen de la Resonancia.
-- Profundizar en Lyra.
-- Presentar al Último Observador.
-- Preparar la revelación de Ren.
-
----
-
-## ACTO I — LAS RESPUESTAS
-
-### 73. El Archivo Prohibido
-
-Lyra roba información secreta sobre Ren y la Resonancia.
-
----
-
-### 74. El Humano Que No Existe
-
-Los registros muestran que Ren fue eliminado de todas las bases de datos mucho antes de nacer.
-
----
-
-### 75. Ecos de Otra Vida
-
-Ren comienza a tener recuerdos de una guerra espacial ocurrida hace miles de años.
-
----
-
-## ACTO II — LA VERDAD
-
-### 76. El Nombre del Vacío
-
-Aparece por primera vez el nombre del Último Observador.
-
-Nadie sabe si fue un héroe...
-
-...o un destructor.
-
----
-
-### 77. La Verdad de Lyra
-
-Lyra confiesa que su misión siempre fue vigilar a Ren.
-
----
-
-### 78. ¿Me Estabas Usando?
-
-Ren rompe su amistad con Lyra.
-
-El grupo queda dividido.
-
----
-
-## ACTO III — EL PASADO
-
-### 79. El Último Observador
-
-Una antigua inteligencia artificial cuenta la historia del ser que juzgaba civilizaciones.
-
----
-
-### 80. El Fragmento Sellado
-
-Ren descubre que parte del Observador vive dentro de él.
-
----
-
-### 81. El Humano Más Peligroso
-
-La Arena cambia oficialmente la clasificación de Ren.
-
-De:
-
-> Esperanza
-
-A:
-
-> Riesgo Universal.
-
----
-
-## ACTO IV — LA CAZA
-
-### 82. La Orden de Eliminación
-
-Varias civilizaciones votan eliminar a Ren antes de que despierte completamente.
-
----
-
-### 83. La Chica Que Se Quedó
-
-Aoi decide permanecer junto a Ren aunque eso la convierta en enemiga del universo.
-
----
-
-### 84. Antes de la Guerra
-
-Las primeras batallas entre facciones comienzan.
-
-## Final del Arco
-
-Una voz dice:
-
-> "Ya es demasiado tarde."
-
-> "El heredero despertará."
-
----
-
-# ARCO 8 — EL HEREDERO DEL VACÍO
-
-### Capítulos 85–98
-
-**Tema:** Aceptación, sacrificio y preparación para la guerra.
-
----
-
-## ACTO I — EL DESPERTAR
-
-### 85. El Despertar del Vacío
-
-Ren pierde el control durante un combate.
-
----
-
-### 86. La Ciudad del Silencio
-
-El poder del Vacío destruye una colonia espacial.
-
-Ren queda horrorizado.
-
----
-
-### 87. El Precio del Poder
-
-Cada vez que usa la Resonancia pierde parte de sus recuerdos humanos.
-
-Este detalle hace que el conflicto sea más personal: no solo arriesga la vida, también su identidad.
-
----
-
-## ACTO II — EL MIEDO
-
-### 88. No Quiero Perderlos
-
-Ren teme convertirse en el mismo monstruo que todos esperan.
-
----
-
-### 89. La Decisión de Lyra
-
-Lyra rompe definitivamente con su civilización para proteger a Ren.
-
----
-
-### 90. El Mundo Contra Uno
-
-La mayoría de las civilizaciones declaran a Ren como enemigo universal.
-
----
-
-## ACTO III — EL ORIGEN
-
-### 91. La Guerra Olvidada
-
-Ren ve la guerra del pasado desde la perspectiva del Último Observador.
+**Resumen:** Miyako declara un domingo de “normalidad obligatoria”. La familia
+desayuna, juega y va al parque. Ren le dice a Aoi que no quiere irse. Por la
+noche van al festival de verano; entre fuegos artificiales, Aoi le pide que,
+antes de que termine el verano, se vean una vez más, solos. Ren lo promete. Una
+luz geométrica aparece sobre el cielo y desaparece entre el humo. El teléfono
+marca **SINCRONIZACIÓN: 1.7 %**.
 
----
-
-### 92. El Primer Fin del Universo
-
-Descubre que la Arena fue creada después de una guerra que casi destruyó toda la vida inteligente.
-
----
-
-### 93. La Mentira de la Arena
-
-La Arena nunca eligió campeones.
-
-Elegía sucesores.
-
----
-
-## ACTO IV — EL HEREDERO
-
-### 94. El Nombre Verdadero
-
-Ren descubre el nombre del ser cuyos recuerdos heredó.
-
----
-
-### 95. El Último Juicio
-
-La inteligencia de la Arena le ofrece convertirse en el nuevo Observador.
-
----
-
-### 96. El Humano Que Eligió
-
-Ren rechaza convertirse en una herramienta del sistema.
-
----
-
-### 97. El Heredero del Fin
-
-El enemigo revela el propósito real del Vacío: no destruir, sino reiniciar civilizaciones que ya no pueden avanzar.
-
-Esto crea un conflicto moral interesante: ¿el sistema es cruel... o necesario?
-
----
-
-### 98. La Guerra por la Luna
-
-Todas las facciones movilizan sus ejércitos hacia la Luna.
-
-## Final de la Saga 3
-
-Ren observa el cielo.
-
-Miles de naves aparecen alrededor de la Luna.
-
-Una transmisión resuena por todo el universo:
-
-> **"Comienza la Guerra por la Luna."**
-
-
-
-# SAGA 4 — EL FIN DE LA ARENA
-
-**Capítulos 99–150**
-
-## Tema general
-
-La guerra definitiva entre civilizaciones. Ren debe decidir si acepta el destino del Último Observador o rompe el sistema que ha gobernado el universo durante milenios.
-
----
-
-# ARCO 9 — LA GUERRA POR LA LUNA
-
-### Capítulos 99–124
-
-**Tema:** Guerra total, sacrificio y el mayor crecimiento de Ren.
-
-## Objetivo
-
-- Mostrar la guerra entre civilizaciones.
-- Revelar el verdadero propósito de la Luna.
-- Cerrar los conflictos de los personajes secundarios.
-- Llevar a Ren a su máximo poder.
-- Preparar el sacrificio final.
-
----
-
-# ACTO I — LA INVASIÓN
-
-### 99. El Inicio de la Guerra
-
-La votación de las civilizaciones termina. La Luna se convierte oficialmente en el campo de batalla.
-
----
-
-### 100. El Ejército de la Tierra
-
-Las naciones del mundo dejan atrás sus diferencias y forman un ejército unificado.
-
----
-
-### 101. El Camino Hacia la Luna
-
-La primera expedición humana despega. Ren, Aoi, Lyra y Haru viajan juntos.
-
----
-
-## ACTO II — EL VERDADERO ENEMIGO
+**Siembra:** el llavero de estrella, la promesa y la luz que no es un fuego
+artificial.
 
-### 102. La Fortaleza Lunar
+### 8. Algo Se Está Acercando
 
-La Luna despliega su estructura oculta: una gigantesca fortaleza construida hace millones de años.
+**Función:** escalar la crisis, cerrar la trama de la mudanza y preparar la
+llegada de las naves.
 
----
-
-### 103. La Guerra de las Civilizaciones
-
-Decenas de razas participan en el conflicto. La humanidad comprende lo pequeña que es frente al universo.
-
----
-
-### 104. Humanos Contra Dioses
-
-Los guerreros más poderosos del universo entran en combate.
-
----
-
-### 105. La Caída del Rival
-
-El antiguo rival de Ren sacrifica su vida para salvar al grupo, cerrando su arco de redención.
-
----
-
-### 106. El Peso del Liderazgo
-
-Ren deja de luchar solo por sus amigos y acepta ser el símbolo de la humanidad.
-
----
-
-## ACTO III — LAS REVELACIONES
+**Resumen:** La empresa congela la mudanza por la crisis. Los perros ladran,
+los pájaros se van y las comunicaciones caen por zonas. Aoi se queda en casa
+Aizaki porque su madre sigue en el hospital con su abuela. La televisión muestra
+una sombra colosal cruzando las nubes: “No estamos solos”. Ren y Aoi se prometen
+no fingir que nada cambió. El teléfono vibra con **SINCRONIZACIÓN: 1.7 %**.
 
-### 107. La Arena Era una Mentira
+**Siembra:** la presencia que ya está aquí.
 
-Se revela que el torneo nunca buscó campeones; seleccionaba posibles sucesores del Último Observador.
+### 9. El Cielo Se Rompió
 
----
+**Función:** cerrar el arco con la llegada de las naves y el anuncio de la
+evaluación.
 
-### 108. El Corazón del Meteorito
+**Resumen:** Un zumbido grave despierta a Ren. Las naves aparecen sobre las
+ciudades, inmóviles y sin motores visibles. Todas las pantallas se encienden:
+“CIVILIZACIÓN TERRESTRE. CONFIRMACIÓN ACEPTADA. EVALUACIÓN APROBADA.
+PREPÁRENSE PARA LA CLASIFICACIÓN”. Aoi intenta llamar a su madre y no hay señal.
+Ren siente una presión en el pecho, como si algo lo hubiera reconocido. Aoi le
+toma la mano y le pide que no la suelte.
 
-El meteorito contiene el núcleo que alimenta la Arena y mantiene el sistema de evaluación de las civilizaciones.
+**Cierre:** **FIN DEL ARCO 1.** Nadie sabe el nombre de Ren. Ni siquiera el
+cielo.
 
 ---
-
-### 109. La Verdad de la Luna
 
-La Luna fue creada como una prisión y un centro de juicio cósmico.
+## ARCO 2 — LOS VISITANTES DEL CIELO (10–16)
 
----
-
-### 110. Resonancias Evolucionadas
+**Objetivo del arco:** presentar la Arena, explicar las reglas básicas y mostrar
+que la evaluación no solo mide fuerza. Introducir a Mika, Haru, Daichi y Mateo.
 
-Ren, Aoi, Lyra y varios aliados alcanzan nuevas formas de Resonancia.
+**Cronología:** aproximadamente ocho días, desde la espera tras la llegada de
+las naves hasta la primera derrota humana y el anuncio de la fase de
+compatibilidad.
 
----
+### 10. El Día Que el Mundo Se Detuvo
 
-### 111. El Mundo Se Está Rompiendo
+**Función:** mostrar la reacción mundial y la espera antes del primer mensaje.
 
-La guerra llega a la Tierra. Ciudades enteras quedan destruidas.
+**Resumen:** Las naves no atacan; la quietud es peor. La familia se refugia y
+Aoi no puede comunicarse con su madre. A las cinco, todas las pantallas muestran
+“ESPEREN”. Al día siguiente, una figura enmascarada anuncia que no vienen a
+destruir la Tierra, sino a evaluarla. El Protocolo de Arena existe desde antes
+de la humanidad. Al final del día, una plataforma gigantesca desciende del
+cielo: la Arena empieza a construirse.
 
----
+**Siembra:** “Se evaluará a la Tierra por sus individuos”.
 
-## ACTO IV — EL SACRIFICIO
+### 11. La Clasificación del Planeta Tierra
 
-### 112. La Última Sonrisa
+**Función:** explicar la clasificación planetaria y el sistema de posiciones.
 
-Un personaje importante (Haru, Mateo u otro aliado cercano) muere protegiendo al grupo.
+**Resumen:** La Tierra es una civilización emergente con “resonancia irregular,
+baja estabilidad colectiva y alto potencial individual”. El sistema clasifica a
+cada individuo por resonancia, adaptación, voluntad, estrategia y respuesta bajo
+presión. Yui recibe “observación secundaria”; Ren recibe “PENDIENTE”. Las gradas
+se ensamblan sobre las ciudades y Takumi advierte: “Si construyen gradas,
+esperan público”. La coordenada de Ren se activa: **TRASLADO PROGRAMADO: 06:00**.
 
----
+**Siembra:** “La posición indica prioridad de observación”.
 
-### 113. No Me Quiero Ir
+### 12. Error de Selección
 
-Última conversación entre el héroe caído y Ren.
+**Función:** llevar a Ren a la Arena y presentar a Mika como seleccionada.
 
----
+**Resumen:** Ren aparece sentado en **proximidad nivel 2**, demasiado cerca del
+centro. Mika, la mejor amiga de Aoi, está a su lado; también fue seleccionada.
+Ren levanta la mano y dice que cree que hubo un error. La figura enmascarada
+responde que el sistema no comete errores de proximidad. La pantalla marca
+**ANOMALÍA REGISTRADA**. Durante las pruebas de observación, el sistema detecta
+que Ren analiza en silencio: **PATRÓN DE ANÁLISIS DETECTADO**.
 
-### 114. La Confesión de Aoi
+**Siembra:** Mika como aliada y la anomalía con expediente.
 
-En medio de la guerra, Aoi confiesa finalmente que siempre ha amado a Ren.
+### 13. El Primer Combatiente Humano
 
----
+**Función:** mostrar la primera derrota humana y la lectura táctica de Ren.
 
-### 115. La Promesa de Lyra
+**Resumen:** Daichi Moriyama, policía táctico, pelea contra un alienígena que
+lo estudia y lo deja gastarse. Ren predice que perderá no por falta de fuerza,
+sino por no saber cuándo detenerse. Daichi es expulsado del círculo, pero se
+levanta y mira al alienígena a los ojos. La pantalla frente a Ren marca
+**LECTURA TÁCTICA REGISTRADA**. En casa, Takumi dice que el alienígena sabía
+exactamente cuánto resistiría Daichi.
 
-Lyra promete encontrar a Ren sin importar el destino de la batalla.
+**Siembra:** “¿Si sabías cuándo detenerte?”.
 
----
+### 14. No Todo Es Pelear
 
-### 116. El Último Combate de la Tierra
+**Función:** ampliar la evaluación a estrategia, empatía y creatividad. Presentar
+a Haru Senda como competidor.
 
-Los ejércitos humanos resisten el último ataque antes del enfrentamiento decisivo.
+**Resumen:** La Arena anuncia que la fuerza física es una variable menor. En una
+simulación táctica, Haru Senda pregunta por el tutorial, juega mal la primera
+oleada, reordena todo en la segunda y gana la quinta con una trampa. La
+humanidad celebra. Una pantalla frente a Ren muestra que su patrón de predicción
+coincidió en un **87 %** con el de Haru. El sistema lo marca como candidato para
+evaluación cognitiva.
 
----
+**Siembra:** Haru como aliado y el patrón de Ren.
 
-### 117. Resonancia Total
+### 15. Aoi También Fue Seleccionada
 
-Ren alcanza el nivel máximo de su Resonancia.
+**Función:** dar a Aoi un papel activo y una prueba emocional que la define.
 
----
+**Resumen:** Aoi recibe “SELECCIONADA” con la categoría **Resonancia emocional /
+análisis social**. En la Arena, identifica a la figura que no hace ruido, la que
+sonríe cuando nadie la mira. La segunda prueba le muestra una simulación de Ren
+alejándose sin despedirse; Aoi la rechaza y explica por qué: Ren se iría porque
+cree que así duele menos. El sistema registra **LECTURA PROFUNDA DETECTADA**.
+Ren le dice: “No me dejes solo aquí”.
 
-### 118. El Humano Que Rompió las Reglas
+**Siembra:** la lectura emocional de Aoi y la promesa de quedarse.
 
-El sistema deja de reconocer a Ren como un simple participante.
+### 16. La Primera Derrota Humana
 
----
+**Función:** cerrar el arco con Mateo Cruz y anunciar la siguiente fase.
 
-### 119. El Último Observador Despierta
+**Resumen:** Mateo Cruz, soldado de veintidós años, pelea contra un alienígena
+que no lo vence con fuerza, sino con el recuerdo de su familia. Mateo baja la
+guardia por amor y el sistema lo registra como **RENDICIÓN EMOCIONAL**. La
+transmisión se corta antes de que termine su mensaje a su hermano. La humanidad
+entiende que la Arena ataca lo que más importa. Esa noche, el teléfono de Ren
+muestra **PRÓXIMA FASE: COMPATIBILIDAD**.
 
-La entidad del Último Observador se manifiesta completamente dentro de Ren.
+**Cierre:** **FIN DEL ARCO 2.** Aoi pregunta qué significa; Ren responde que no
+lo sabe.
 
 ---
-
-### 120. El Fin de la Arena
 
-Ren derrota al administrador principal de la Arena y llega al núcleo del sistema.
+## ARCO 3 — LA CHICA DEL FONDO DE LA ARENA (17–24)
 
----
+**Objetivo del arco:** presentar a Lyra, desarrollar el triángulo Ren/Aoi/Lyra
+sin resolverlo y convertir la curiosidad de Lyra en el primer peligro real para
+el secreto de Ren.
 
-### 121. El Precio de Salvarlo Todo
+**Cronología:** desde tres días después de la derrota de Mateo hasta la
+infiltración de Lyra en el archivo restringido.
 
-Para destruir la Arena, Ren debe renunciar a su existencia como humano.
+### 17. El Asiento Más Lejano
 
----
+**Función:** mostrar el nuevo estatus de Ren tras la derrota de Mateo y llevarlo
+al asiento más alejado de la Arena.
 
-### 122. Hasta Volver a Verte
+**Resumen:** Tres días después de la derrota de Mateo, Ren decide sentarse lo
+más lejos posible del centro. En el último asiento encuentra a Lyra, una
+observadora alienígena que lo mira como si ya lo conociera. Ren intenta cambiar
+de asiento, pero el sistema responde **UBICACIÓN REGISTRADA**. La familia y Aoi
+reaccionan a la nueva fama de Ren; él solo quiere desaparecer.
 
-Ren se despide de Aoi y Lyra.
+**Siembra:** Lyra y el asiento que el sistema no le permite abandonar.
 
----
+### 18. La Chica Que No Sabía Fumar
 
-### 123. El Silencio de la Luna
+**Función:** presentar a Lyra, su torpeza social y su curiosidad por Ren.
 
-La Arena colapsa y Ren desaparece junto con ella.
+**Resumen:** Lyra intenta fumar un cigarrillo apagado y no sabe sostenerlo. Ren
+le explica mal, ella lo imita peor y ambos terminan discutiendo sobre orejas
+humanas. Lyra le dice que finge ser débil y que eso la intriga. Mika los
+interrumpe y el sistema marca **CONTACTO REGISTRADO**. Lyra no entiende por qué
+Ren se esfuerza tanto en pasar desapercibido.
 
----
+**Siembra:** el contacto registrado y la lectura que Lyra intenta hacer.
 
-### 124. El Último Latido
+### 19. Por Qué Eres Diferente
 
-La guerra termina. La Luna queda inerte y la humanidad celebra la paz, aunque el destino de Ren es desconocido.
+**Función:** profundizar en la anomalía de Ren y en la imposibilidad de leerlo.
 
-## Final del Arco
+**Resumen:** Lyra sigue a Ren por la Arena y lo interroga sobre su forma de
+pelear. Cuando intenta leer su Resonancia, el sistema devuelve una pantalla
+vacía: **LECTURA BLOQUEADA**. Lyra se queda quieta, por primera vez sin sonreír.
+“Alguien te escondió”, le dice. Ren hace una predicción sobre el siguiente
+movimiento de un grupo de seleccionados y acierta antes de que ocurra.
 
-Aoi mira el cielo nocturno y susurra:
+**Siembra:** el bloqueo, la frase “alguien te escondió” y la pregunta de quién.
 
-> **"Prometiste que volverías..."**
+### 20. Celos Innecesarios
 
----
+**Función:** mostrar los celos de Aoi, su miedo real a perder a Ren y la soledad
+de Lyra.
 
-# ARCO 10 — EL ÚLTIMO ASIENTO FRENTE A LA ARENA
+**Resumen:** Aoi vigila a Ren y Lyra desde la grada. Mika la provoca y la ayuda a
+nombrar lo que siente: no es desconfianza, es miedo. Abajo, Lyra habla de su
+mundo y de por qué las promesas le pesan como deudas. Aoi y Ren conversan; ella
+le dice que las promesas son deudas. Mika vuelve junto a Aoi para cerrar la
+escena.
 
-### Capítulos 125–150
+**Siembra:** el miedo de Aoi y la soledad de Lyra.
 
-**Tema:** El significado del título, el cierre emocional y el nacimiento de una nueva era.
+### 21. El Humano Más Cobarde
 
-## Objetivo
+**Función:** mostrar la compasión de Ren y el costo social de evitar el combate.
 
-- Explicar el verdadero significado del Último Asiento.
-- Resolver el triángulo Ren–Aoi–Lyra.
-- Dar un final emotivo.
-- Dejar abierta una posible secuela.
+**Resumen:** Ren rescata a Tomo, un chico humano, durante una prueba. Un
+alienígena menor lo llama cobarde frente a media grada. La grada se divide entre
+risas y murmullos. La Arena marca **EVASIÓN ACTIVA REGISTRADA**, pero algunos
+observadores empiezan a fijarse en él. Takumi le cuenta a Ren parte de su propio
+pasado: también él perdió algo que no supo recuperar.
 
----
+**Siembra:** Tomo, la reputación de Ren y el pasado de Takumi.
 
-## ACTO I — DESPUÉS DE LA GUERRA
+### 22. La Competencia Gamer
 
-### 125. El Lugar Donde Terminó Todo
+**Función:** recuperar a Haru, elevar la sospecha del sistema y presentar al
+“sujeto R”.
 
-Han pasado varios años. La humanidad vive una nueva era de cooperación con otras civilizaciones.
+**Resumen:** La Arena abre una simulación táctica. Yui convoca a Haru, que
+compite contra una civilización de estrategia. Ren anticipa las jugadas desde la
+grada. El sistema marca **SU PATRÓN DE PREDICCIÓN ANTICIPÓ EL 91 % DE LAS
+JUGADAS GANADORAS**. Después aparece una etiqueta nueva: **PATRÓN DE PREDICCIÓN:
+SUJETO R**. El consejo de observadores empieza a investigar.
 
----
+**Siembra:** el “sujeto R” y el interés del consejo.
 
-### 126. La Tierra Después de la Guerra
+### 23. Compatibilidad Anormal
 
-La tecnología y la sociedad han cambiado gracias al conocimiento compartido.
+**Función:** realizar la prueba de compatibilidad Ren/Lyra y abrir el conflicto
+del consejo.
 
----
+**Resumen:** La palabra “compatibilidad” aparece sobre ambos como un diagnóstico.
+La prueba exige no hablar, pero Ren y Lyra se comunican igual; el sistema marca
+**COMUNICACIÓN VERBAL: INFRACCIÓN** y Lyra sonríe: “Vale la pena”. La sincronía
+sube al **97–99 %** y la pantalla muestra **COMPATIBILIDAD: FUERA DE RANGO**. El
+consejo de observadores debate si estudiarlo o eliminarlo. Se menciona el
+expediente **R-0001**.
 
-### 127. La Chica Que Sigue Esperando
+**Siembra:** la compatibilidad imposible y el expediente.
 
-Aoi continúa esperando el regreso de Ren, sin perder la esperanza.
+### 24. Expediente Restringido
 
----
+**Función:** cerrar el arco con la infiltración de Lyra y la advertencia que
+cambia el tablero.
 
-### 128. El Mensaje Imposible
+**Resumen:** Lyra espera a que la Arena quede en silencio y entra al archivo
+restringido con su designación **L-07**. Encuentra el expediente **R-0001**,
+vinculado a Ren desde antes de que naciera. La observación final dice: “Si este
+individuo despierta, la Arena dejará de existir”. La vinculación permanece
+**BLOQUEADA**. El consejo prepara la contención y la Arena emite un pulso rojo.
+Ren duerme sin saber nada.
 
-Una señal desconocida llega desde un punto lejano del universo.
+**Cierre:** **FIN DEL ARCO 3.** Lyra ya sabe que Ren no es un participante
+normal; el lector todavía no sabe quién es.
 
 ---
 
-### 129. Ecos del Vacío
+## ARCO 4 — EL METEORITO DE LA LUNA (25–32)
 
-Descubren que la energía de Ren aún existe.
+**Estado:** completo (8 capítulos, 25–32).
 
----
+### 25. Zona Restringida
 
-## ACTO II — LA VERDAD FINAL
+**Función:** mostrar que la Arena tiene capas ocultas y que el consejo esconde
+un proyecto relacionado con la Luna.
 
-### 130. El Mundo Más Allá de la Luna
+**Resumen:** Lyra lleva a Ren a un sector restringido. Descubren pasillos y
+tecnología que no aparecen en los mapas oficiales y escuchan a altos
+observadores hablar del **Proyecto Luna**, de **el núcleo**, de **el sujeto R** y
+de la **contención**. Ren empieza a desconfiar de la Arena. Al volver, Aoi lo
+confronta y el sistema anuncia que la **FASE 02** se ha anticipado.
 
-Ren despierta en un lugar donde nacen y mueren las civilizaciones.
+**Siembra:** “los que nunca regresaron”, el núcleo, la contención y la prioridad
+del sujeto R.
 
----
+### 26. El Meteorito Fantasma
 
-### 131. La Verdad del Último Asiento
+**Función:** revelar que la Luna no es un satélite natural y que el meteorito
+fue dirigido; introducir el núcleo que puede alterar la Resonancia.
 
-El "Último Asiento" no era un lugar físico: era el puesto reservado para quien decidiría el destino del universo cuando el sistema fallara.
+**Resumen:** Lyra lleva a Ren a un archivo antiguo en el nivel -3. Los registros
+muestran que un objeto enorme impactó la Luna hace miles de años y **frenó antes
+de caer**. El archivo habla del **Corazón del Meteorito**, un núcleo capaz de
+amplificar, alterar o bloquear la Resonancia. Varias civilizaciones lo buscan;
+una entrada está tachada y, antes de que la pantalla se apague, deja ver la
+palabra **“OBSERVADOR”**. Aoi le escribe a Ren y él le miente; Lyra lo confronta.
+El sistema detecta el acceso y los obliga a huir.
 
----
+**Siembra:** el núcleo, el nombre tachado, el título “Observador” y la
+sincronización al 2,3 %.
 
-### 132. El Juez de las Civilizaciones
+### 27. El Humano de Resonancia Anómala
 
-Ren conoce a los antiguos Observadores y descubre por qué crearon la Arena.
+**Función:** revelar que el expediente de Ren fue clasificado antes de su
+nacimiento y que Lyra fue enviada por su familia a investigarlo.
 
----
+**Resumen:** Lyra abre R-0001: **“CLASIFICACIÓN: ANOMALÍA”**, **“RESONANCIA:
+BLOQUEADA”**, **“VINCULACIÓN: [BLOQUEADO]”** y una fecha de registro anterior al
+nacimiento de Ren. Lyra confiesa que su familia tiene peso en el consejo y que
+la enviaron a investigarlo. Aoi los descubre, exige la verdad y le recuerda a
+Ren que su abuela también dice cosas que no entiende. En la cámara de
+sincronización, el sistema muestra el símbolo y la frase **“EL SUJETO NO FUE
+CREADO. FUE ESPERADO.”**
 
-### 133. El Niño del Último Asiento
+**Siembra:** el símbolo, la vinculación bloqueada, la familia de Lyra y la
+pregunta “¿quién soy?”.
 
-Recuerda su vida en la Tierra y comprende qué lo hace diferente de sus predecesores.
+### 28. Quiero Llevarte a Mi Planeta
 
----
+**Función:** poner a prueba la lealtad de Ren y mostrar el costo del bloqueo de
+Lyra.
 
-### 134. La Arena Infinita
+**Resumen:** Lyra ofrece sacar a Ren de la Tierra con una nave de su familia.
+Ren se niega a abandonar a sus padres, a Yui y a Aoi. Lyra intenta revelar la
+verdad completa, pero el bloqueo biológico la hace sangrar y desmayarse; solo
+alcanza a escribir **“LUNA”** en el suelo. Aoi y Mika llegan, y Aoi ve la escena
+antes de entenderla. En la enfermería, Lyra despierta sin recordar lo que
+escribió; Ren guarda la palabra. Aoi le pide que no haga algo estúpido y Ren
+admite que no puede prometerlo.
 
-Existen otras Arenas repartidas por el universo.
+**Siembra:** “LUNA”, el bloqueo como castigo, la abuela de Aoi y la
+sincronización al 2,8 %.
 
----
+### 29. Los Que Nunca Regresaron
 
-### 135. Civilizaciones Perdidas
+**Función:** revelar el patrón de desapariciones de participantes con Resonancia
+alta y convertir la investigación en una carrera contra el sistema.
 
-Ren contempla mundos que desaparecieron por decisiones equivocadas del sistema.
+**Resumen:** Ren y Haru acceden a registros históricos y descubren listas de
+participantes marcados como “reintegrados”, “sin continuidad” o “archivados”.
+Todos comparten Resonancia alta y desaparecen en intervalos de doce años, tres
+meses y siete días. El último registro coincide con el día de hoy. Aoi y Mika se
+suman; encuentran el símbolo de R-0001 y la frase **“El primero no regresó. El
+segundo tampoco. El tercero está en camino”**. El sistema detecta el acceso y
+una voz dice: **“Te estábamos esperando”**.
 
----
+**Siembra:** el tercer registro, el símbolo, la voz y la posibilidad de que el
+primero siga vivo.
 
-## ACTO III — LA DECISIÓN
+### 30. El Último Asiento
 
-### 136. El Precio de Ser el Observador
+**Función:** confrontar a Ren con su pasividad y hacer que el sistema lo saque
+de su escondite.
 
-Ren puede ocupar el puesto del Último Observador… pero nunca volver a la Tierra.
+**Resumen:** Ren vuelve al último asiento. Aoi lo encuentra y le dice que lleva
+toda la vida sentándose al final para no tener que elegir. Ren admite que no
+teme morir, sino convertirse en alguien que lastima a los demás. Mika y Haru se
+suman con comida y datos; Haru revela que el sistema lleva registrando a Ren
+desde el primer día. El asiento se ilumina: **“OBSERVADOR DETECTADO”** y
+**“REUBICACIÓN AUTORIZADA: NIVEL 1”**. La grada lo lleva al centro de la Arena.
+Al final, Haru descubre que el nivel 1 no es una grada, sino una puerta.
 
----
+**Siembra:** la reubicación al nivel 1, la puerta bajo la plataforma y la frase
+“BIENVENIDO AL CENTRO, SUJETO R”.
 
-### 137. La Chica de las Estrellas
+### 31. La Decisión
 
-Lyra encuentra la forma de llegar hasta donde está Ren.
+**Función:** convertir a Ren de observador pasivo en alguien que decide actuar
+y consolidar el grupo.
 
----
+**Resumen:** Aoi y Lyra discuten sobre qué hacer con Ren. Ren decide investigar
+la Luna, no por heroísmo, sino porque no quiere que otros paguen por su
+silencio. Pone una condición: no más secretos dentro del grupo. Haru traza la
+ruta, Mika prepara una distracción y Aoi vigila las trampas. Antes de entrar,
+Aoi le presta el llavero de gato y le hace prometer que volverá. En el nivel -5,
+la puerta se abre sola: **“ACCESO CONCEDIDO, SUJETO R.”**
 
-### 138. Aún No He Terminado
+**Siembra:** la cámara de resonancia, el llavero de gato y la puerta que
+reconoce a Ren.
 
-Ren rechaza repetir los errores del pasado.
+### 32. La Puerta Prohibida
 
----
+**Función:** cerrar el Arco 4 con la revelación del propósito de la Arena y la
+primera manifestación física del símbolo de Ren.
 
-### 139. El Regreso del Último Asiento
+**Resumen:** El grupo entra en la cámara de resonancia. En el centro hay un
+mecanismo gigantesco que apunta a la Luna. La inscripción traducida revela:
+**“La Arena nunca fue creada para elegir al más fuerte. Fue creada para
+encontrar al Último Observador.”** Ren siente la presión en el pecho y el
+símbolo aparece por primera vez en su mano. La cámara le muestra visiones de una
+guerra y un trono vacío; una voz dice **“Por fin”**. El consejo activa la
+contención, el grupo huye y las pantallas muestran: **“SUJETO R — VINCULACIÓN
+CONFIRMADA.”** En privado, el consejo lo nombra: **“Es el heredero.”**
 
-Aoi recibe una nueva señal procedente del espacio profundo.
+**Cierre:** **FIN DEL ARCO 4.** El consejo moviliza a las civilizaciones y la
+Luna responde.
 
 ---
-
-### 140. El Último Examen
 
-Los antiguos Observadores someten a Ren a una última prueba: demostrar que la compasión puede ser más fuerte que el miedo.
+# SAGA 2 — EL DESPERTAR DE LA HUMANIDAD (ARCOS 5–6)
 
----
+## ARCO 5 — EL ÚLTIMO ASIENTO (33–40)
 
-## ACTO IV — EL FUTURO
+**Estado:** prompts listos; pendiente de escritura.
 
-### 141. El Mundo Que Quiero Proteger
+1. Me Quitaron Mi Lugar
+2. Ver Perder a los Fuertes
+3. ¿Por Qué No Peleas?
+4. La Última Prueba
+5. El Peso del Líder
+6. No Quiero Seguir Huyendo
+7. Una Sombra Entre Nosotros
+8. Esta Vez Sí Voy a Pelear
 
-Ren decide crear un sistema donde las civilizaciones sean guiadas, no juzgadas.
+> Los prompts están en `ARCO 5 - EL ULTIMO ASIENTO/_prompts/`.
 
 ---
-
-### 142. La Arena Frente a Ren
 
-Destruye el antiguo mecanismo que mantenía el ciclo de sacrificios.
+## ARCO 6 — EL DESPERTAR (41–48)
 
----
+**Estado:** prompts listos; pendiente de escritura.
 
-### 143. El Humano Que Eligió el Futuro
+1. El Elegido de Emergencia
+2. El Humano Que Mintió
+3. Resonancia Despierta
+4. La Tierra Tiene Esperanza
+5. Esta Emoción Que No Comprendo
+6. El Sueño de la Guerra
+7. El Traidor Entre Nosotros
+8. El Precio del Despertar
 
-Las civilizaciones aceptan un nuevo comienzo sin la Arena.
+> Los prompts están en `ARCO 6 - EL DESPERTAR/_prompts/`.
 
 ---
 
-### 144. Adiós, Arena
+# SAGA 3 — LOS ECOS DEL PASADO (ARCOS 7–8)
 
-El sistema desaparece para siempre.
+## ARCO 7 — ECOS DEL PASADO (49–56)
 
----
+**Estado:** prompts listos; pendiente de escritura.
 
-### 145. El Cielo de Aquella Noche
+1. El Archivo Prohibido
+2. El Nombre del Vacío
+3. ¿Me Estabas Usando?
+4. El Último Observador
+5. El Fragmento Sellado
+6. El Humano Más Peligroso
+7. La Chica Que Se Quedó
+8. Antes de la Guerra
 
-Ren recuerda el festival de verano del primer arco, cerrando el ciclo narrativo.
+> Los prompts están en `ARCO 7 - ECOS DEL PASADO/_prompts/`.
 
 ---
 
-### 146. La Promesa Bajo la Luna
+## ARCO 8 — EL HEREDERO DEL VACÍO (57–65)
 
-Aoi y Lyra nunca dejaron de creer en su regreso.
+**Estado:** prompts listos; pendiente de escritura.
 
----
-
-### 147. La Voz en el Viento
+1. El Despertar del Vacío
+2. El Precio del Poder
+3. La Decisión de Lyra
+4. El Mundo Contra Uno
+5. La Guerra Olvidada
+6. La Mentira de la Arena
+7. El Nombre Verdadero
+8. El Humano Que Eligió
+9. Comienza la Guerra
 
-Aoi escucha una voz familiar mientras observa el cielo.
+> Los prompts están en `ARCO 8 - EL HEREDERO DEL VACIO/_prompts/`.
 
 ---
 
-### 148. Perdón por Tardar
+# SAGA 4 — EL FIN DE LA ARENA (ARCOS 9–10)
 
-Ren finalmente regresa a la Tierra.
+## ARCO 9 — LA GUERRA POR LA LUNA (66–81)
 
----
+**Estado:** prompts listos; pendiente de escritura.
 
-### 149. El Último Asiento
+1. El Inicio de la Guerra
+2. El Camino Hacia la Luna
+3. La Fortaleza Lunar
+4. La Guerra de las Civilizaciones
+5. La Caída del Rival
+6. El Peso del Liderazgo
+7. El Corazón del Meteorito
+8. La Verdad de la Luna
+9. Resonancias Evolucionadas
+10. La Última Sonrisa
+11. La Confesión de Aoi
+12. La Promesa de Lyra
+13. Resonancia Total
+14. El Último Observador Despierta
+15. El Precio de Salvarlo Todo
+16. El Silencio de la Luna
 
-Ren vuelve al salón de clases. Se sienta, por última vez, en el asiento del fondo donde comenzó toda su historia.
+> Los prompts están en `ARCO 9 - LA GUERRA POR LA LUNA/_prompts/`.
 
 ---
-
-### 150. Frente a la Arena
 
-Ren, Aoi y Lyra contemplan el cielo. Ya no existe una Arena que juzgue a las civilizaciones, pero el universo sigue siendo inmenso y está lleno de nuevos desafíos.
+## ARCO 10 — EL ÚLTIMO ASIENTO FRENTE A LA ARENA (82–88)
 
-## Epílogo
+**Estado:** prompts listos; pendiente de escritura.
 
-Meses después, Ren recibe una transmisión de una civilización desconocida:
+1. La Tierra Después de la Guerra
+2. Ecos del Vacío
+3. El Mundo Más Allá de la Luna
+4. El Precio de Ser el Observador
+5. La Chica de las Estrellas
+6. El Mundo Que Quiero Proteger
+7. El Último Asiento
 
-> **"Si tú destruiste la Arena..."**
+> Los prompts están en
+> `ARCO 10 - EL ULTIMO ASIENTO FRENTE A LA ARENA/_prompts/`.
 
-> **"...¿quién protegerá el universo ahora?"**
-
-Ren sonríe mientras mira a Aoi y Lyra.
-
-**FIN**
-
 ---
-
-## Mi recomendación final
-
-Con esta estructura de **150 capítulos**, la novela tiene una progresión muy marcada:
 
-- **Saga 1:** Descubrimiento (¿Qué está pasando?).
-- **Saga 2:** Crecimiento (¿Quién soy y por qué debo luchar?).
-- **Saga 3:** Revelación (¿Cuál es la verdad detrás de la Arena y de Ren?).
-- **Saga 4:** Resolución (¿Qué futuro merece el universo?).
+# CIERRE DE LA ESTRUCTURA
 
-Además, el título **"RESONANCIA: El Último Asiento Frente a la Arena"** adquiere un doble significado: empieza siendo el lugar donde un estudiante tímido intenta pasar desapercibido y termina representando la posición única desde la que Ren decide el destino de todas las civilizaciones sin dejar de lado aquello que lo hizo humano.
+> La novela queda completa en **88 capítulos**: 1–32 escritos y 33–88 con
+> prompts listos. El plan original de 150 capítulos quedó archivado en
+> `10 - Indice antiguo (plan original).md`.
+>
+> Prompts por arco:
+> - `ARCO 5 - EL ULTIMO ASIENTO/_prompts/` (33–40)
+> - `ARCO 6 - EL DESPERTAR/_prompts/` (41–48)
+> - `ARCO 7 - ECOS DEL PASADO/_prompts/` (49–56)
+> - `ARCO 8 - EL HEREDERO DEL VACIO/_prompts/` (57–65)
+> - `ARCO 9 - LA GUERRA POR LA LUNA/_prompts/` (66–81)
+> - `ARCO 10 - EL ULTIMO ASIENTO FRENTE A LA ARENA/_prompts/` (82–88)

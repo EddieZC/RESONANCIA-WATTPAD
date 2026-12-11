@@ -361,7 +361,7 @@ Cada facción defiende una visión distinta del universo.
 
 # REGLAS DEL MISTERIO
 
-Para mantener el interés del lector durante los 150 capítulos:
+Para mantener el interés del lector durante los 88 capítulos:
 
 - Nunca revelar toda la verdad en un solo arco.
 - Cada respuesta debe generar al menos una nueva pregunta.
@@ -372,3 +372,100 @@ Para mantener el interés del lector durante los 150 capítulos:
 - Ningún personaje, ni siquiera Lyra, conoce toda la verdad desde el inicio.
 
 Esta versión se siente mucho más como la biblia de un universo de novela ligera o manga, porque no solo define conceptos, sino que establece reglas consistentes que sostienen toda la historia y evitan contradicciones conforme avance la trama.
+
+---
+
+# AMPLIACIÓN CANÓNICA (ARCOS 5–10)
+
+Esta sección fija las reglas que los prompts de los arcos 5–10 necesitan para no contradecirse.
+
+## EL VACÍO
+
+No es una facción ni un villano con ejército. Es una fuerza primordial de aniquilación y reinicio: borra civilizaciones estancadas y deja espacio para que otras nazcan. No se puede destruir, solo contener o redirigir.
+
+- Está sellado en el Corazón del Meteorito.
+- Un fragmento del Primer Observador fue sellado dentro de Ren antes de que naciera; ese fragmento es la única barrera entre el Vacío y su conciencia.
+- Cuando el fragmento se activa, el Vacío se manifiesta como silencio, ausencia de luz y desintegración de la materia.
+- Cada uso consume recuerdos de Ren. Cuanto más poder, más humanidad pierde.
+- El Vacío no tiene representantes ni comandantes. Quienes dicen hablar por él lo interpretan; el Administrador es uno de ellos.
+
+## RESONANCIA TOTAL
+
+Estado extremadamente raro. Requiere tres condiciones:
+
+1. Un fragmento del Observador.
+2. Un vínculo emocional que funcione como ancla.
+3. Una decisión consciente de proteger, no de destruir.
+
+Coste: el usuario pierde recuerdos y parte de su humanidad. Ren la alcanza en el capítulo 78 y paga con memoria.
+
+## EL CORAZÓN DEL METEORITO
+
+No es solo una fuente de energía. Es una prisión y un motor.
+
+- Alimenta la Arena y mantiene el sello del Vacío.
+- Se alimenta de Resonancia y de vidas.
+- Los participantes desaparecidos del Arco 4 fueron parte de ese combustible.
+- Reconoce al heredero.
+- Destruirlo libera el Vacío; controlarlo convierte al heredero en su prisionero.
+
+## LA LUNA
+
+Fortaleza artificial, prisión y centro de juicio.
+
+- Contiene laboratorios, archivos, sistemas de evaluación, puertas y el Corazón.
+- Conserva las salas donde el Observador juzgaba civilizaciones.
+- No es un satélite natural; el público lo ignora hasta el Arco 9.
+
+## EL ADMINISTRADOR
+
+Cabeza del consejo de observadores y antagonista final. No es el representante enmascarado: este es su voz pública. El Administrador cree que el reinicio del Vacío es necesario y que Ren es un candidato defectuoso porque conserva su humanidad.
+
+## EL PRIMER OBSERVADOR Y EL ÚLTIMO OBSERVADOR
+
+No son la misma persona.
+
+- El **Primer Observador** contuvo el Vacío y creó el sello. Su fragmento vive en Ren.
+- El **Último Observador** fue el último de la orden; desapareció y dejó el puesto vacante. Ren es su heredero.
+- Del Último solo se conserva el título: “El Observador del Vacío”. Su nombre propio fue borrado.
+
+## FASES DE LA ARENA
+
+- **Fase 01 — Clasificación:** pruebas individuales, fuerza, adaptación, estrategia.
+- **Fase 02 — Compatibilidad:** parejas, sincronía, lectura de intenciones.
+- **Fase 03 — Resistencia:** pruebas de liderazgo, prioridades y recursos.
+- **Fase 04 — Despertar:** vínculo de combate y sincronía profunda.
+- **Fase 05 — Guerra:** la Luna como escenario.
+
+Las pruebas combinan simulación y realidad. El dolor y las heridas pueden ser reales; los civiles simulados pueden sangrar si la Arena lo decide.
+
+## EVALUACIÓN DE FAMILIARES
+
+La Arena puede incluir a familiares de los seleccionados en listas secundarias como palanca emocional. No los evalúa directamente al principio: los usa para presionar.
+
+## COMPATIBILIDAD REN/LYRA
+
+El 97–99 % no es una medida romántica. Es una señal de que la civilización de Lyra estuvo vinculada al Observador. La compatibilidad es una pista sobre el origen de Ren y sobre el papel de Lyra, no una promesa de pareja. En el capítulo 86, Lyra usa esa compatibilidad como ancla para que Ren resista el juicio de los Observadores sin que el fragmento lo consuma.
+
+## SINCRONIZACIÓN
+
+La tabla I.R. y el teléfono de Ren registran una sincronización que sube del 0,9 % al 1,7 % en el Arco 1. Es una medida de la Arena, no un poder. Llega al 100 % cuando la Resonancia de Ren despierta en el capítulo 43.
+
+## EL SÍMBOLO
+
+Marca del fragmento del Observador.
+
+- Aparece por primera vez en el capítulo 32.
+- Se apaga al salir de la cámara y se vuelve una marca opaca.
+- Brilla cuando el fragmento del Observador se agita, el Vacío actúa o la Resonancia de Ren despierta.
+- No es un poder gratuito: cada manifestación tiene un costo.
+- Al final de la novela queda como una cicatriz, sin brillo.
+
+## EL ÚLTIMO ASIENTO
+
+Doble significado:
+
+- El asiento físico del fondo del salón, desde donde Ren observa sin ser visto.
+- El puesto del Observador, desde donde se decide el destino de las civilizaciones.
+
+Ren rechaza el segundo para no repetir el sistema antiguo; el primero queda como símbolo de su origen humano.
