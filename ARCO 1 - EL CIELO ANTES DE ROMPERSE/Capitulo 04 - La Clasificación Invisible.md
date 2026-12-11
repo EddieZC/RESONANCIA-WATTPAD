@@ -2,7 +2,9 @@
 
 ## ARCO 1 — EL CIELO ANTES DE ROMPERSE
 
-### Capítulo 04 - La Clasificación Invisible
+## Capítulo 04 - La Clasificación Invisible
+
+---
 
 No abrió con gritos ni peleas.
 
@@ -116,45 +118,77 @@ Ren asintió lentamente.
 
 ---
 
-En el colegio había aparecido una palabra nueva.
+En el colegio, el video ya tenía nombre: "El humano que no pelea".
 
-Nadie sabía quién la había inventado.
+Aoi se lo mostró a la hora del recreo, con el teléfono apretado entre las manos y la cara de quien no sabía si reír o esconderse.
 
-Ningún profesor la mencionaba.
+—Cuarenta mil visitas —dijo—. Y subiendo.
 
-Ninguna autoridad la reconocía.
+Ren miró la pantalla.
 
-Y aun así...
+Se vio a sí mismo, inmóvil, con la mano abierta. El chico de primer año temblaba detrás de él. Los tres agresores se alejaban sin mirar atrás.
 
-estaba en todas partes.
+La cámara temblaba. En un momento se veía el suelo.
 
-Pizarras.
+—No es tan grave —dijo Ren.
 
-Historias de Instagram.
+—Los comentarios dicen que eres un androide.
 
-Videos.
+—Eso es peor.
 
-Memes.
+Aoi no se rió.
 
-Foros.
+—También dicen que te moviste antes de que el otro lanzara el golpe.
 
-Chats.
+Ren se quedó callado.
 
-Siempre acompañada por las mismas dos letras.
+—¿Cómo se llama el video? —preguntó.
+
+—"El humano que no pelea" —dijo Aoi.
+
+—Creativo.
+
+—Cuarenta mil personas te vieron, Ren.
+
+—Lo sé.
+
+—Y no todas preguntan si es falso.
+
+Ren apartó la vista de la pantalla.
+
+En el pasillo, dos alumnos lo miraban de reojo. Cuando él los miró, fingieron hablar de otra cosa.
+
+—¿Y tú qué crees? —preguntó Aoi.
+
+—Que alguien lo subió anoche.
+
+—El chico de primer año.
+
+—Probablemente.
+
+—¿Lo conoces?
+
+Ren negó con la cabeza.
+
+—No sabía su nombre.
+
+Aoi guardó el teléfono.
+
+—Ahora medio colegio sabe el tuyo.
+
+---
+
+Cuando volvieron al aula, Aoi abrió otra cosa.
+
+Una tabla llena de colores, niveles y símbolos, como el ranking de un videojuego competitivo.
+
+—Esto apareció anoche —dijo—. En todos lados.
+
+Ren leyó la sigla.
 
 **I.R.**
 
-Aoi dejó su celular sobre el escritorio.
-
-—Mira.
-
-Era una tabla llena de colores, niveles y símbolos, como el ranking de un videojuego competitivo.
-
-Abajo solo aparecía una sigla.
-
-**I.R.**
-
-—Falso —dijo Ren.
+—Falso —dijo.
 
 —Lo sé.
 
@@ -167,6 +201,36 @@ Abajo solo aparecía una sigla.
 Ren frunció el ceño.
 
 —Eso es justamente lo raro.
+
+Aoi bajó el dedo por la pantalla. Nombres. Números. Niveles. Una fila detrás de otra.
+
+—Todos tienen una clasificación —dijo—. Todos.
+
+—¿Y?
+
+—Que tú no.
+
+Ren se quedó quieto.
+
+—¿Qué?
+
+Aoi le dio la vuelta al teléfono.
+
+En la última fila, donde debería estar su nombre, solo había una línea vacía.
+
+**AIZAKI, REN — SIN CLASIFICAR**
+
+—Eso puede ser un error —dijo Ren.
+
+—Puede.
+
+—O puede que no exista.
+
+Aoi lo miró.
+
+—¿Tú qué crees?
+
+Ren no respondió.
 
 Aoi guardó silencio unos segundos.
 
@@ -212,9 +276,7 @@ Antes de que pudiera responder, el profesor entró al salón.
 
 Las conversaciones murieron de golpe.
 
-Y, por primera vez,
-
-Ren agradeció que empezara la clase.
+Y, por primera vez, Ren agradeció que empezara la clase.
 
 ---
 
@@ -230,11 +292,13 @@ Una libreta llena de flechas.
 
 Y una enorme bolsa de snacks oficialmente declarada como "combustible científico".
 
-—Reporte número uno.
+—Reporte cero —dijo Yui, levantando el dedo—. El video del callejón ya tiene más visitas que la final del torneo regional.
 
-Levantó un dedo.
+Ren se tensó.
 
-—Observatorios ciudadanos detectaron pulsos repetidos alrededor de la órbita lunar.
+—Eso no es un reporte.
+
+—Es el reporte más importante.
 
 —Tienes trece años.
 
@@ -245,6 +309,20 @@ Levantó un dedo.
 Ren soltó una risa.
 
 —Eso sigue en discusión.
+
+—Reporte uno.
+
+Levantó otro dedo.
+
+—Observatorios ciudadanos detectaron pulsos repetidos alrededor de la órbita lunar.
+
+—¿Otra vez?
+
+—Otra vez. Y esta vez no son tres pulsos. Son cuarenta y siete.
+
+Miyako dejó una bandeja con té.
+
+—Eso sí me preocupa.
 
 —Reporte dos.
 
@@ -259,10 +337,6 @@ Micrófono.
 Patrones de sueño.
 
 Actividad física.
-
-Miyako dejó una bandeja con té.
-
-—Eso sí me preocupa.
 
 —Reporte tres.
 
@@ -316,6 +390,12 @@ El silencio cayó sobre la mesa.
 
 Nadie preguntó nada más.
 
+Takumi miró la tablet. El video de Ren seguía reproduciéndose en silencio.
+
+Su rostro no cambió.
+
+Pero sus dedos se cerraron alrededor del borde de la mesa.
+
 ---
 
 Cerca de medianoche, Ren abrió su foro privado de jugadores tácticos.
@@ -352,17 +432,23 @@ Después empezó a leer.
 
 > **México:** "Reaccioné antes de ver caer un vaso. Fue como si mi cuerpo ya supiera lo que iba a pasar."
 
-> **Alemania:** "Sentí que el tiempo se detuvo por una fracción de segundo."
-
 > **Japón:** "No somos los únicos."
 
 Ren siguió bajando.
 
-Cuanto más leía...
-
-menos parecían teorías de internet.
+Cuanto más leía, menos parecían teorías de internet.
 
 Parecían testimonios.
+
+Y entonces vio su propio video.
+
+Alguien lo había compartido en el hilo.
+
+Debajo, un usuario anónimo había escrito:
+
+> **"Este es el que no se movió."**
+
+Ren sintió que el estómago se le cerraba.
 
 Un usuario escribió:
 
@@ -378,9 +464,7 @@ La respuesta apareció unos segundos después.
 
 > **"Es una prueba."**
 
-Ren sintió un nudo en el estómago.
-
-Siguió leyendo.
+Ren siguió leyendo.
 
 El último comentario del hilo acababa de publicarse.
 
@@ -476,7 +560,7 @@ No había ventanas.
 
 Solo letras blancas sobre un fondo negro.
 
-**PERFIL CONFIRMADO**
+**PERFIL REGISTRADO**
 
 **SINCRONIZACIÓN: 0.9 %**
 
@@ -484,8 +568,14 @@ Solo letras blancas sobre un fondo negro.
 
 La pantalla se apagó.
 
+En el reflejo del vidrio, la Luna seguía inmóvil.
+
+Demasiado inmóvil.
+
+Como si estuviera esperando.
+
 Ren ya estaba dormido.
 
 Nunca llegó a verlo.
 
-**Continuará...**
+Continuará…

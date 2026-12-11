@@ -1,8 +1,8 @@
-### RESONANCIA: El Último Asiento Frente a la Arena
+# RESONANCIA: El Último Asiento Frente a la Arena
 
-### ARCO 1 — EL CIELO ANTES DE ROMPERSE
+## ARCO 1 — EL CIELO ANTES DE ROMPERSE
 
-### Capítulo 01 - El Chico del Último Asiento
+## Capítulo 01 - El Chico del Último Asiento
 
 ---
 
@@ -26,7 +26,7 @@ Del otro lado de la calle, otra ventana se abrió.
 
 La habitación de Aoi Kanzaki estaba justo enfrente de la suya. Apenas unos metros separaban ambas casas, lo suficiente para que desde pequeños hubieran convertido aquellas ventanas en una puerta más.
 
-Su madre decía que era una pésima costumbre.
+La madre de Aoi decía que era una pésima costumbre.
 
 Miyako Aizaki decía que era más fácil dejarla pasar que convencerla de usar la escalera.
 
@@ -48,17 +48,17 @@ Ren abrió un ojo.
 
 —¿Qué hora es?
 
-—6:41.
+—6:41 a.m.
 
 —...
 
-—El examen es a las 7:30, Ren.
+—El examen es a las 7:30 a.m., Ren.
 
 Se incorporó tan rápido que estuvo a punto de caerse de la cama.
 
 —¿Por qué no me despertaste antes?
 
-—Llevo quince minutos intentándolo. Primero te grité desde mi cuarto. Después vine por la puerta. Luego te hablé. Después te empujé. Y al final tuve que amenazar con publicar las fotos de tu infancia.
+—Llevo más de treinta minutos intentándolo. Primero te grité desde mi cuarto. Después vine por la puerta. Luego te hablé. Después te empujé. Y al final tuve que amenazar con publicar las fotos de tu infancia.
 
 —Eso es terrorismo.
 
@@ -72,11 +72,11 @@ En la cocina, Miyako Aizaki los recibió con una sonrisa que solo podía signifi
 
 —Mamá, tienes la culpa. Dejaste entrar a un ente hostil.
 
-—Le dije que usara la escalera. Ella eligió el camino de siempre. 
+—Le dije que usara la escalera. Ella eligió el camino de siempre.
 
 —Es una tradición —dijo Aoi con total naturalidad—. Si dejo de entrar por la ventana, Ren va a pensar que me pasó algo.
 
-—Yo pensaría que por fin maduraste. 
+—Yo pensaría que por fin maduraste.
 
 —Qué poca fe me tienes.
 
@@ -118,7 +118,7 @@ Miyako puso una lonchera frente a Ren, otra frente a Aoi, y las contempló con l
 
 —Sigo aquí —protestó Ren.
 
-Takumi se levantó, tomó su maletín. Antes de salir, pasó junto a Yui que estaba quitándose una mota del uniforme. Dejó caer su pluma sobre la mesa sin hacer gesto alguno.
+Takumi se levantó, tomó su maletín. Antes de salir, pasó junto a Yui, que estaba quitándose una mota del uniforme. Dejó caer su pluma sobre la mesa sin hacer gesto alguno.
 
 Yui extendió la mano para atraparla.
 
@@ -132,17 +132,29 @@ Luego, colocó una mano firme en el hombro de Ren.
 
 —Sí, papá.
 
-Era una frase que Ren había escuchado tantas veces que ya no necesitaba explicación. Era una despedida y un recordatorio al mismo tiempo.
+Era una frase que Ren había escuchado tantas veces que ya no necesitaba explicación. Pero esa mañana, por primera vez en años, sonó como una advertencia.
 
 ---
 
-Caminaron al colegio discutiendo, como siempre.
+Caminaron al colegio discutiendo, como siempre. En la esquina, Mika los esperaba con la mochila colgada de un hombro y el uniforme mal abrochado.
 
-—Le pusiste azúcar al arroz.
+—Llegaron tarde —dijo.
+
+—Son las 7:05 a.m. —respondió Aoi.
+
+—Tarde para ustedes.
+
+Se pusieron a caminar los tres.
+
+—Le pusiste azúcar al arroz —dijo Aoi.
 
 —Fue un experimento culinario.
 
 —Fue un crimen contra la humanidad, Ren. Mi lengua aún lo recuerda.
+
+—Yo solo lo vi —dijo Mika—. Y me arrepiento.
+
+Ren suspiró.
 
 En el camino, Ren notó que el cielo estaba más pálido de lo normal. No gris. Pálido. Como si algo hubiera absorbido el azul durante la noche.
 
@@ -170,7 +182,11 @@ En el colegio, los rumores del día no eran sobre exámenes ni sobre el equipo d
 
 —Internet y sus teorías.
 
-Ren dejó caer la mochila junto al pupitre. Aoi se sentó a su lado, apoyando el codo sobre el escritorio, observándolo con ese radar que tenía especial para cuando Ren fingía que todo estaba bien.
+Ren dejó caer la mochila junto a su pupitre.
+
+El suyo seguía en la última fila, junto a la ventana. Un lugar desde el que se veía el patio entero y no se veía a nadie. Lo había elegido el primer día de clases y nunca lo había cambiado.
+
+Aoi se sentó en el pupitre de delante y giró el cuerpo para mirarlo, apoyando el codo sobre el escritorio de él.
 
 —¿Estás bien?
 
@@ -182,19 +198,37 @@ Ren dejó caer la mochila junto al pupitre. Aoi se sentó a su lado, apoyando el
 
 —Para que practiques.
 
-El profesor entró antes de que continuara. El aula se llenó del ruido ordinario de sillas, bostezos y un examen sorpresa que nadie había pedido.
+El profesor entró antes de que continuara. El aula se llenó del ruido ordinario de sillas, bostezos y el examen anunciado que nadie quería hacer.
 
 Durante el examen, Ren escribía respuestas sin pensar demasiado. Su mano sabía qué hacer. Su cabeza estaba en otro lado.
 
-Un pájaro voló afuera, en dirección contraria a todas las otras aves. Hacia el norte. Todos los otros volaban hacia el oeste.
+Dos pupitres más allá, alguien tiró de la cremallera de su mochila con demasiada fuerza. El estuche salió despedido, abierto, y una lluvia de lápices cruzó el pasillo.
 
-Ren lo observó hasta que desapareció.
+Ren levantó la mano sin mirar y atrapó el estuche en el aire. Un lápiz le pasó a un centímetro de la oreja. Ni siquiera parpadeó.
 
-Nadie más lo notó.
+El aula se quedó en silencio un segundo.
+
+—¿Cómo...? —empezó el chico del estuche.
+
+Ren se lo devolvió.
+
+—Solo estaba cerca.
+
+Se sentó.
+
+La mano le temblaba.
+
+No por el esfuerzo. Por el recuerdo.
+
+Respiró. Contó hasta cuatro. La voz de su padre apareció, puntual:
+
+*Control antes que fuerza.*
+
+El profesor carraspeó. El examen continuó.
 
 ---
 
-Al mediodía, en el comedor, un profesor entró rápidamente y se dirigió hacia la sala de maestros. Ren lo vio revisar su teléfono. Su rostro cambió. No de pánico. De reconocimiento.
+Al mediodía, en el comedor, un profesor entró rápidamente con el teléfono pegado al oído y se dirigió hacia la sala de maestros. Ren lo vio. Su rostro cambió. No de pánico. De reconocimiento.
 
 Como si hubiera estado esperando malas noticias y finalmente hubieran llegado.
 
@@ -207,6 +241,8 @@ Luego cerró la puerta.
 El comedor siguió bullendo como si nada. Pero Ren notó que al menos otros tres estudiantes habían escuchado lo mismo. Uno de ellos, un tercero, apagó rápidamente su celular cuando notó que lo miraban.
 
 ---
+
+Las clases terminaron a las 4:30 p.m.
 
 Al salir del colegio, Ren tomó los callejones.
 
@@ -232,7 +268,11 @@ Cuarto callejón: el más estrecho. Solo dos metros de ancho. Paredes de ladrill
 
 Ren bajó la cabeza, aumentó la velocidad, pasó bajo sin tocarla.
 
-Quinto: un estacionamiento subterráneo de un edificio. Bajó, cruzó, subió por la otra salida.
+Quinto: el callejón que nunca tomaba.
+
+No era más largo. No era más oscuro. Era el lugar donde, dos años atrás, alguien había salido lastimado.
+
+Ren lo rodeó sin reducir la velocidad.
 
 La gente que lo vio pasar quedó confundida. Un chico en uniforme escolar, corriendo con la velocidad de alguien siendo perseguido. Pero no había nadie detrás. Solo aire.
 
@@ -240,15 +280,15 @@ Sexto callejón: junto a la estación. Esquivó a dos trabajadores que cargaban 
 
 Ya estaba cerca.
 
-Ultimo tramo recto.
+Último tramo recto.
 
 Aceleró una última vez.
 
-Su casa apareció como destino. Las 16:47 en su reloj.
+Su casa apareció como destino. Las 4:47 p.m. en su reloj.
 
-Llegó en el tiempo récord.
+Llegó en tiempo récord.
 
-***
+---
 
 Yui estaba en la sala con la consola, y cuando escuchó la puerta, no levantó la vista.
 
@@ -270,33 +310,53 @@ Ren no quiso apostar.
 
 Encendió su computadora. La partida seguía en pausa. Rango: Bronce 3.
 
+La pantalla parpadeó.
+
+Por un segundo, el juego desapareció. En su lugar quedó un fondo blanco, unas gradas enormes y una voz que decía algo en un idioma que no era humano.
+
+Luego volvió la partida, como si nada.
+
+—¿Viste eso? —gritó Yui desde abajo—. Se me cayó el internet.
+
+Ren miró la pantalla.
+
+—No vi nada.
+
+Mentira.
+
 Necesitaba volver a Plata.
 
 Necesitaba... ganar.
 
-***
+---
 
-Más tarde, cuando finalmente salió, pasó por la ventana.
+A las 5:15 p.m., cuando salió, lo hizo por la puerta principal.
 
-En la casa de al lado, Aoi estaba en la entrada.
+En la entrada de la casa de al lado, Aoi estaba con Mika, su mejor amiga. Mika vivía dos calles más abajo y tenía la costumbre de aparecer sin avisar, como si el barrio fuera una extensión de su habitación.
 
-Ella levantó la mano.
+—Ahí está el novio —dijo Mika, silbando.
 
-Ren la miró desde la calle y levantó la suya también.
+—No es mi novio —respondió Aoi, y le dio un codazo sin apartar la vista de Ren.
 
-Mika, al lado de Ren, silbó.
+—Pero no has dicho que no te gustaría.
 
-—¿Novia?
+—Mika.
 
-Ren casi se atragantó.
+—Ya me callo. —Levantó las manos—. Pero que conste que te delataste.
 
-—No.
+Ren levantó la mano desde la calle. Aoi hizo lo mismo, con una sonrisa que intentó parecer molesta y no le salió.
 
-—Entonces considera mi amenaza como motivación preventiva —dijo Aoi desde la distancia, como si pudiera leer sus labios.
+Mika la miró de reojo.
 
-Ren sonrió a pesar del cansancio.
+—Eres pésima mintiendo.
 
-***
+—Cállate.
+
+—Soy tu mejor amiga. Es mi trabajo.
+
+Ren siguió caminando, y aun así escuchó a Aoi reírse a su espalda. Sonrió a pesar del cansancio.
+
+---
 
 A las 7:15 p.m., cuando el cielo empezaba a ponerse naranja-gris, Aoi cruzó a la casa Aizaki.
 
@@ -320,7 +380,7 @@ Aoi lo miró con esa paciencia que solo ella tenía.
 
 —Ren.
 
-—Baje de rango —murmuró.
+—Bajé de rango —murmuró.
 
 Aoi esperó el resto.
 
@@ -338,9 +398,9 @@ Aoi soltó una risa.
 
 Aoi se fue a la cocina, donde Miyako ya estaba preparando la cena.
 
-***
+---
 
-Esa noche, en la azotea, mirando hacia la luna, Aoi preguntó:
+Al anochecer, en la azotea, mirando hacia la luna, Aoi preguntó:
 
 —¿Tuviste algún sueño raro anoche?
 
@@ -358,13 +418,13 @@ No preguntó qué tipo de sueño. Aoi tampoco preguntó.
 
 Simplemente estuvieron ahí.
 
-La tarde se hacía más oscura.
+El cielo se hacía más oscuro.
 
 El barrio seguía siendo el mismo barrio.
 
 Pero algo en el aire había cambiado. Como si el mundo estuviera reteniendo la respiración.
 
-A las 7:31 p.m., Aoi vio que Ren se tensaba.
+A las 7:40 p.m., Aoi vio que Ren se tensaba.
 
 No era movimiento brusco. Era la rigidez de alguien que acaba de ver algo imposible.
 
@@ -394,37 +454,33 @@ Aoi apoyó su mano sobre la de él, en la baranda.
 
 Ren no la apartó.
 
-***
+---
 
-Más tarde, en su cuarto, Aoi escribió un mensaje.
+Más tarde, en su cuarto, Ren miró el teléfono.
 
-Aoi: "Creo que sé lo que vi."
+El mensaje de Aoi seguía en la pantalla.
+
+**Aoi:** _Creo que sé lo que vi._
 
 Ren tardó tres minutos en responder.
 
-Ren: "¿Qué viste?"
+**Ren:** _¿Qué viste?_
 
-Aoi: "Porque si te lo cuento, todo se vuelve real."
+La respuesta de Aoi apareció casi de inmediato.
 
-Ren respondió casi de inmediato.
+**Aoi:** _Porque si te lo cuento, todo se vuelve real._
 
-Ren: "Ya es real."
+Ren escribió sin apartar la vista de la ventana de enfrente.
 
-Aoi se quedó mirando esa frase.
+**Ren:** _Ya es real._
 
-Porque tenía razón.
-
-Y eso era lo que más miedo le daba.
-
-Se acercó a la ventana.
-
-En la casa de al lado, la luz del cuarto de Ren seguía encendida.
+Del otro lado de la calle, la luz del cuarto de Aoi seguía encendida.
 
 Ambas luces brillaban en la oscuridad del barrio.
 
 Como dos puntos esperando que algo sucediera.
 
-***
+---
 
 **Muy lejos de la Tierra.**
 
@@ -434,11 +490,9 @@ Sus superficies reflejaban luz que no provenía del sol.
 
 En algún lugar dentro de esa estructura, un protocolo se activó. No era una conversación. Era un proceso. Sistemático. Frío.
 
-_Compatibilidad detectada._
+_Sujeto detectado._
 
 _Patrón anómalo._
-
-_Resonancia irregular._
 
 _Confirmación requerida._
 

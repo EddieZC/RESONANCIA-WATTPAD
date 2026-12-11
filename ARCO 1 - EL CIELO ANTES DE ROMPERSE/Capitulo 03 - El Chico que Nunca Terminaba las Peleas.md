@@ -2,19 +2,21 @@
 
 ## ARCO 1 — EL CIELO ANTES DE ROMPERSE
 
-## Capítulo 03 – El Chico que Nunca Terminaba las Peleas
+## Capítulo 03 - El Chico que Nunca Terminaba las Peleas
 
 ---
 
-**Al día siguiente**, un chico de primer año llegó a la escuela con los nervios ya rotos.
+Al día siguiente, un chico de primer año llegó a la escuela con los nervios ya rotos.
 
 No sabía por qué.
 
 Los martes nunca le habían gustado.
 
-Había algo en ellos que hacía que el colegio pareciera más grande, los pasillos más largos y las risas mucho más fuertes.
+Era la tercera vez esa semana.
 
-Entró por la puerta principal con la mochila apretada contra el pecho como si pudiera protegerlo.
+La primera le habían quitado el dinero del almuerzo. La segunda, los audífonos. La tercera todavía no sabía qué querían.
+
+Entró por la puerta principal con la mochila apretada contra el pecho.
 
 En el patio, tres estudiantes de último año reían a carcajadas.
 
@@ -23,10 +25,6 @@ No lo estaban mirando.
 Todavía.
 
 Bajó la cabeza y siguió caminando.
-
-Era mejor pasar desapercibido.
-
-Siempre era mejor.
 
 ---
 
@@ -202,6 +200,10 @@ Siempre era el mismo callejón.
 
 Siempre el mismo problema.
 
+Todo el colegio sabía que Aizaki no empezaba peleas.
+
+Lo raro era que tampoco las terminaba.
+
 —Oigan.
 
 Los tres giraron.
@@ -258,9 +260,9 @@ Siempre estaba donde el golpe no llegaba.
 
 El líder retrocedió un paso.
 
-Por primera vez sintió miedo.
+Ren vio el miedo en la cara del líder.
 
-No porque Ren golpeara fuerte.
+No porque golpeara fuerte.
 
 Sino porque ni siquiera parecía necesitar hacerlo.
 
@@ -268,7 +270,7 @@ Ren respiró una sola vez.
 
 —Ya está.
 
-Nadie ganó nada.
+No hay nada que ganar aquí.
 
 Váyanse.
 
@@ -292,11 +294,15 @@ Ren recogió la mochila del suelo y se la devolvió.
 
 —Nada.
 
-Le dio una ligera palmada en el hombro.
+El chico bajó la vista. Tenía el teléfono en la mano, todavía grabando.
 
-Después siguió caminando.
+Ren lo vio.
 
-Como si acabara de esquivar la lluvia.
+No dijo nada.
+
+Le dio una ligera palmada en el hombro y siguió caminando, como si acabara de esquivar la lluvia.
+
+A sus espaldas, la pantalla siguió encendida.
 
 ---
 
@@ -350,7 +356,9 @@ dejo de defender a alguien.
 
 Empiezo a pelear por mí.
 
-Y no quiero convertirme en esa persona.
+Y ya vi lo que pasa cuando alguien no sabe cuándo detenerse.
+
+No quiero convertirme en esa persona.
 
 Aoi permaneció callada.
 
@@ -434,6 +442,6 @@ Como si estuviera esperando.
 
 Y, por primera vez desde que todo comenzó...
 
-Ren sintió que él también.
+Ren sintió que él también estaba esperando.
 
 **Continuará…**
