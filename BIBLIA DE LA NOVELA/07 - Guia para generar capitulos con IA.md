@@ -130,8 +130,18 @@ Nunca terminar simplemente con:
 
 # LONGITUD
 
-Estos rangos reflejan el estilo Wattpad y la práctica actual de la novela.
-Los capítulos 1–32 promedian 1.600 palabras.
+Estos rangos son **referencias de ritmo**, no quotas. La longitud la decide
+la escena que hay que contar, no una cifra.
+
+> **Revisión de la Fase 0/3 (arcos 1–4):** el proyecto convirtió un mínimo
+> de 1.500 palabras en objetivo, y a partir de ahí se rellenó. El problema
+> real de los capítulos 10–16 no eran las 200–400 palabras que les faltaban:
+> era que dos capítulos contaban el mismo episodio y tres cerraban con el
+> mismo dispositivo. **Antes de alargar un capítulo, pregúntese si algo se
+> está contando dos veces.**
+
+**Regla:** un capítulo corto está bien si contiene un episodio completo. Un
+capítulo largo está mal si repite.
 
 Capítulo normal
 

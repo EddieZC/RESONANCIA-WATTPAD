@@ -298,37 +298,58 @@ repetirse**, es un motivo)
 
 ### D. ESTRUCTURA (P1)
 
-#### D1. Arco 1: el cap. 2 repite el cap. 1
+#### D1. Arco 1: el cap. 2 y el cap. 1 comparten día — **revisado: NO hace falta reescribirlo**
 
-El cap. 2 es el POV de Aoi del mismo día, y **re-presenta** cinco escenas ya
-vistas:
+> **Corrección posterior a la Fase 0.** En la primera versión de este plan
+> afirmé que "el 37 % del cap. 2 es material ya visto" y propuse reescribirlo.
+> **Era una afirmación sin medir, y es falsa.** Al cotejar los dos capítulos
+> línea a línea, el solapamiento real es de **un solo episodio**.
 
-| Escena | Cap. 1 | Cap. 2 | Nota |
-|---|---|---|---|
-| Examen + estuche + temblor de la mano | 201–225 | 251–271 | almost identical |
-| Profesor al teléfono ("Otra vez...") | 231–241 | 339–361 | idéntico |
-| Mika en la esquina + broma del pan | 139–157 | 113–121 | solapado |
-| Aoi cruzando a las 7:15 p.m. | 361–399 | 455–479 | solapado |
-| Despedida / "no me sueltes" | 453 | 461–479 | solapado |
+Los caps. 1 y 2 pasan **el mismo día (lunes, Día 1)** con dos puntos de vista:
+Ren en el cap. 1, Aoi en el cap. 2. Eso ya está fijado en el canon (`08` §9.2)
+y es una decisión de estructura, no un descuido.
 
-**Diagnóstico:** el cap. 1 tiene 2.313 palabras y el cap. 2 tiene 2.169. **Un
-37 % del cap. 2 es material ya visto.** En Wattpad esto se lee como relleno.
+**Cotejo de los cinco episodios compartidos:**
 
-**Fix propuesto (sin perder nada del canon):**
-1. El cap. 1 **es dueño** del examen, el estuche, el temblor y el profesor.
-2. El cap. 2 **se queda** con lo que sólo Aoi puede dar: la abuela, los tres
-   satélites, Mika, la silla junto a la ventana, la cama de Aoi a las 3:47 a.m.
-   y el "otra vez se sentó al final".
-3. Reescribir el cap. 2 desde `251` (línea del examen) hasta `361` (el
-   "Otra vez...") sustituyéndolo por:
-   - la reacción **interna** de Aoi al estuche (she sees the hand tremble —
-   es su semilla, no una repetición), y
-   - una escena nueva: **Aoi y Mika descubren la tabla I.R. antes que Ren**
-   (adelantando el cap. 4) o **Aoi llama a su madre y el hospital no explica**
-   (semilla para el cap. 6).
-4. Añadir una escena que fije su relación con elLaurent (la abuela) con un
-   recuerdo concreto (p. ej. la silla, una carta).
-   **Ganancia estimada:** +200–300 palabras nuevas, −600 de repetición.
+| Episodio | cap. 1 | cap. 2 | Cómo lo trata el cap. 2 | Veredicto |
+|---|---:|---:|---|---|
+| Mañana en casa | 25–135 | 105–110 | **resumido en 5 líneas** ("no repitió el discurso de siempre") | ✅ |
+| Camino con Mika | 139–157 | 113–181 | 45 líneas **nuevas**: "vigilancia", el pelo, "¿y si no siento nada?" | ✅ |
+| Examen y estuche | 201–227 | 251–271 | la observación de Aoi + "ya la había visto temblar así una vez. La noche del accidente" | ✅ **correcto** |
+| Comedor: el profesor | 231–241 | 339–361 | el mismo hecho contado dos veces | ⚠️ **el único problema** |
+| Cruce de las 7:15 p.m. | 361–399 | 455–479 | complementario: ella duda, él conversa | ✅ |
+
+**El estuche es el ejemplo de cómo se hace bien.** El cap. 1 da el interior de
+Ren ("La mano le temblaba. No por el esfuerzo. Por el recuerdo."). El cap. 2
+da el exterior de Aoi ("Vio lo que nadie más vio: la mano de Ren temblando un
+segundo antes de cerrarse sobre el estuche") y su recuerdo ("La noche del
+accidente"). El lector ve el mismo hecho desde dos conciencia distintas y
+gana información en las dos direcciones. **No se toca.**
+
+**La regla general, y por qué funciona:** en un capítulo en doble punto de
+vista, un episodio compartido se cuenta una vez a fondo y la segunda vez se
+corta al ángulo del otro personaje. Cuando la segunda versión **vuelve a
+contar el hecho**, el lector lee dos veces.
+
+**El único arreglo que necesita el cap. 2** (35 líneas → 4):
+
+- `2:339-361` — el profesor que entra al comedor. En el cap. 1 son 11 líneas
+  (`1:231-241`); en el cap. 2 son 23 para el mismo hecho.
+  **Cortar a una línea desde el ángulo de Aoi:**
+  > También lo oyó. Y esta vez no fue el único que se quedó quieto.
+
+  Se conservan las reacciones que aportan algo (Haru, Mika, Aoi viendo a Ren
+  al otro lado del comedor) y se elimina la renarración.
+
+**Lo que sí hay que revisar en el cap. 2**, por calidad y no por repetición:
+
+- `2:105` — "no repitió el discurso de siempre" funciona, pero el cap. 1 ya
+  cuenta el discurso entero. Una línea más bastaría.
+- `2:253-261` — las tres primeras líneas del examen re-describen lo que el
+  cap. 1 ya mostró. Se pueden comprimir a una.
+- `2:339-361` — el corte indicado arriba.
+- Longitud: **no importa**. El cap. 2 tiene arco propio (el sobresalto de Aoi)
+  y puede bajar o subir según lo que la escena necesite.
 
 #### D2. Arco 2: 7 capítulos demasiado cortos y con una estructura repetitiva
 
@@ -746,25 +767,82 @@ bien, no para proteger el orden cronológico.
 
 ---
 
-### FASE 3 — Reestructuración: Arco 1 (cap. 2) y Arco 2 (caps. 11–15) · 3 sesiones
+### FASE 3 — Reestructuración · 2–3 sesiones
 
-**Objetivo:** devolver ritmo de novela a los capítulos que hoy son resúmenes.
+> **Alcance revisado.** En la primera versión, esta fase era "ampliar el cap. 2
+> y los caps. 11–15 hasta 1.500 palabras". Con la decisión del autor de que
+> **el número de palabras no es un objetivo**, la fase deja de ser de relleno
+> y pasa a ser **puramente estructural**: eliminar repeticiones de estructura
+> y dar espacio a lo que hoy está comprimido.
+>
+> Los objetivos de palabras de abajo son **referencias**, no requisitos: si
+> la escena crece o se recorta, la escena manda.
 
-3.1. **Reescribir el cap. 2** según D1 (quitar la repetición del examen, el
-     estuche y el profesor; añadir 2 escenas nuevas: el recuerdo de la abuela y
-     la llamada al hospital). **Target: 2.000–2.200 palabras, 0 % de repetición
-     literal con el cap. 1.**
-3.2. **Ampliar el cap. 11** con una escena callejera + repartir la info-dump.
-     **Target: 1.500–1.700.**
-3.3. **Añadir la escena de prueba de Ren en el cap. 12** (D2).
-     **Target: 1.800–2.000.**
-3.4. **Añadir el POV alienígena en el cap. 13** (D2).
-     **Target: 1.600–1.800.**
-3.5. **Ampliar el cap. 15** (la prueba de Aoi). **Target: 1.600–1.800.**
-3.6. Revisar el cap. 14: queda como la versión original del "reto de Haru".
+**Objetivo:** que la novela avance por escenas y no por resúmenes, sin
+inflarla.
 
-**Criterio de aceptación:** ningún capítulo de los arcos 1–2 por debajo de
-1.500 palabras; el cap. 2 no comparte ninguna escena con el cap. 1.
+**3.1. Cap. 2 — un solo corte, no una reescritura (D1 revisado).**
+Recortar `2:339-361` (el profesor en el comedor) a una línea desde el ángulo
+de Aoi. Comprimir `2:253-261`. **El estuche y la escena de la abuela no se
+tocan: están bien.**
+
+**3.2. Arco 2 — desdoblar el esquema de las dos derrotas (D6).**
+Los caps. 13 (Daichi) y 16 (Mateo) usan la misma estructura: el alien no
+ataca, espera → el comentario de Ren/Mika cada 10–15 líneas → Ren lee el
+fallo en voz alta. El cap. 16 debe respirar: **1–2 intercambios largos sin interrupción** antes
+del cierre emocional, y el esquema del cap. 13 debe quedarse como el modelo.
+
+**3.3. Arco 2 — espacio físico para las peleas (D7).**
+Ninguno de los dos combates describe la superficie, la altura, el sonido ni
+dónde está la grada. Describir el terreno en el cap. 13 (que establece el
+espacio) y reutilizarlo en el 16 con una variación.
+
+**3.4. Arco 2 — un solo cierre con el dispositivo de la Arena (D5).**
+Los caps. 13, 15 y 16 cierran con "La Arena brilló como si…". Dejarlo en el 16
+(cierre de arco) y reescribir los cierres de 13 y 15.
+
+**3.5. Arco 2 — el POV alienígena (D2, opcional).**
+Un breve corte desde el observador que evalúa a Daichi explica por qué los
+humanos son "interesantes" y absorbe el peso del cap. 13. *Opcional: depende
+de si se quiere abrir el enemigo antes del Arco 3.*
+
+**3.6. Arco 3 — el cap. 19 deja de reescenar el cap. 18 (D9).**
+El cap. 19 abre reproduciendo la escena del cigarrillo del cap. 18 (90
+líneas del mismo gag). Es el calco real que queda en el texto. Reescribir el
+cap. 19 sobre su premisa: Lyra interroga a Ren sobre cómo pelea, la lectura
+devuelve una pantalla vacía, Lyra dice "alguien te escondió".
+
+**3.7. Arco 3 — una sola escena de consejo (D11).**
+Los caps. 22, 23 y 24 repiten la "sala del consejo" con la misma estructura.
+Dejar una (la del cap. 23, que es la que sube la tensión). En el 24, el
+consejo se ve en un solo corte y la tensión la pone la decisión de Lyra. En
+el 22, sustituirla por un rumor o un mensaje interceptado.
+
+**3.8. Arco 3 — el bloque de 40 líneas de info-dump del cap. 23 (E32).**
+Romperlo con acciones y con una decisión visible del consejo.
+
+**3.9. Arco 4 — un solo set piece de terminal (D4).**
+El cap. 29 repite el dispositivo del cap. 26 (descarga + purga). En el 29,
+eliminar la barra de estados y dramatizar **una sola entrada** de la lista.
+
+**3.10. Arco 4 — el reparto de roles del cap. 31 (E10).**
+"Tú conoces la Arena / —Sí. / ¿Puedes llevarnos…?" ×5. Que el reparto surja
+de la fricción: Aoi no acepta, Haru negocia, Lyra impone.
+
+**Criterio de aceptación:**
+
+```
+✔ Ningún episodio se cuenta dos veces a fondo (el cap. 2 es el caso piloto)
+✔ El cap. 19 no reproduce la escena del cap. 18
+✔ Una sola escena de consejo en el Arco 3
+✔ Un solo dispositivo de terminal en el Arco 4
+✔ Los dos combates tienen espacio físico descrito
+✔ 09 sincronizado
+```
+
+**Fuera de alcance de esta fase:** padding. Si un capítulo queda corto porque
+la escena lo exige, se queda corto. La biblia debe dejar de fijar un mínimo
+de palabras como si fuera una meta (`07` §LONGITUD) y hablar de **ritmo**.
 
 ---
 
@@ -843,21 +921,21 @@ Problemas de formato: 21
 | Cap | P0 | P1 | P2 | Target palabras |
 |---|---|---|---|---:|
 | 1 | — | F3 | E1, E3, E4 | 2.313 ✓ |
-| 2 | — | **D1 (reescritura)** | E1 | 2.000–2.200 |
+| 2 | — | **D1 (un corte, no reescritura)** | E1 | 2.169 → ~2.100 (la escena manda) |
 | 3 | — | F6 (3 diálogos partidos) | E1, E2 | 1.500–1.700 |
 | 4 | — | F6, F3 | E1, E4 | 1.600–1.800 |
 | 5 | — | F3 | E1 | 1.541 ✓ |
 | 6 | — | F7 | E1, E2 | 1.500–1.700 |
-| 7 | — | F3 | E1 | 1.497 → 1.600 |
+| 7 | — | F3 | E1 | 1.497 ✓ |
 | 8 | — | F3 | E1, E4 | 1.601 ✓ |
-| 9 | F8 | — | E1, E3 | 1.156 → 1.500 |
-| 10 | — | F3 | E1 | 1.315 → 1.500 |
-| 11 | — | **D2 (ampliar)**, B15, B19 | E1, E7 | 1.145 → 1.600 |
-| 12 | **A5 (bloque duplicado)** | **D2 (nueva escena)**, B17 | E1, E7 | 1.325 → 1.900 |
-| 13 | — | **D2 (POV alienígena)**, B18, D6, D7 | E1 | 1.295 → 1.700 |
-| 14 | — | C3 (origen del bloque), B16, D5 | E1, E18 | 1.268 → 1.500 |
-| 15 | — | **D2 (ampliar)**, B17, D5 | E1, E23, E24 | 1.088 → 1.700 |
-| 16 | — | C4, D5, D6, D7, **B20 (título)** | E1, E22 | 1.271 → 1.500 |
+| 9 | F8 | — | E1, E3 | 1.156 ✓ |
+| 10 | — | F3 | E1 | 1.315 ✓ |
+| 11 | — | E7 (info-dump) | E1 | 1.145 ✓ |
+| 12 | — | **D2 (nueva escena, opcional)**, B17 | E1, E7 | 1.304 ✓ |
+| 13 | — | **D2 (POV alienígena, opcional)**, B18, **D6, D7** | E1 | 1.298 ✓ |
+| 14 | — | C3 (origen del bloque), B16, D5 | E1, E18 | 1.268 ✓ |
+| 15 | — | **D5 (cierre)**, B17 | E1, E23, E24 | 1.088 ✓ |
+| 16 | — | C4, **D5, D6, D7**, B20 | E1, E22 | 1.271 ✓ |
 | 17 | F1 | B21, B22, **B23**, B31 | E1, E30, E33, E34 | 1.688 ✓ |
 | 18 | F1 | **C2 (origen del bloque)**, D8 | E1 | 1.520 ✓ |
 | 19 | F1 | **C2, C13, C15, C18 (reescritura)**, B24, B31 | E1, E27, E35 | 1.532 ✓ |
