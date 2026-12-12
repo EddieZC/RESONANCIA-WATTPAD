@@ -31,9 +31,9 @@ en `06 - Indice de capitulos.md`.
 | 13 | El Primer Combatiente Humano | 1.295 | Daichi pierde por no saber detenerse. |
 | 14 | No Todo Es Pelear | 1.268 | Haru gana; el patrón de Ren al 87 %. |
 | 15 | Aoi También Fue Seleccionada | 1.088 | La prueba de lectura emocional de Aoi. |
-| 16 | La Primera Derrota Humana | 1.271 | Mateo cae por amor; “COMPATIBILIDAD”. |
+| 16 | La Derrota que Duele de Verdad | 1.273 | Mateo cae por amor; “COMPATIBILIDAD”. |
 
-**Total del arco:** 8.707 palabras.
+**Total del arco:** 8.709 palabras.
 
 ## Arco 3 — La Chica del Fondo de la Arena (17–24)
 

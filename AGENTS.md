@@ -18,6 +18,11 @@ organizados en carpetas por arco.
   · 06 índice de capítulos · 07 guía para generar capítulos con IA ·
   08 continuidad y pendientes.
 - `ARCO 1 … ARCO 10/` → capítulos en Markdown, un archivo por capítulo.
+- `Utilidades/` → scripts de QA: `auditar-duplicados.ps1` (detecta calcos y
+  desajustes de formato) y `contar-palabras.ps1` (recuentos y sincronía con
+  `09`). Ejecutar el primero **antes** de dar por publicado un capítulo.
+- `PLAN DE REVISION E IMPLEMENTACION - ARCOS 1 A 4.md` → auditoría completa de
+  los capítulos 1–32 con 109 hallazgos y el plan de corrección por fases.
 - Imágenes PNG sueltas en la raíz (referencias visuales).
 
 ## Canon esencial
@@ -45,6 +50,33 @@ organizados en carpetas por arco.
   vínculos; siempre tiene un costo.
 - **Estructura**: 10 arcos / 88 capítulos / 4 sagas, con epílogo que abre una
   secuela en la Universidad Intergaláctica de Resonancia.
+
+## Canon congelado (Fase 0 de revisión, arcos 1–4)
+
+Decisiones tomadas y **cerradas**. El detalle está en `08` §8 y `04`. No
+reabrir sin registrar el motivo.
+
+- **Llavero**: Aoi conserva el gato y Ren la estrella desde el festival (cap. 7).
+  En el cap. 31 hay un traspaso explícito en página (Aoi le da la estrella a
+  Ren y se queda el gato).
+- **Título del cap. 16**: "La Derrota que Duele de Verdad" (la primera derrota
+  ya fue la de Daichi, cap. 13). Actualizado en `05`, `06`, `09` y en el nombre
+  del archivo.
+- **Comillas**: siempre rectas `"`. Las tipográficas `“ ”` quedan prohibidas.
+- **Chat**: un solo formato, `**Nombre:** _texto_`.
+- **Separadores**: `---` entre capítulos y tras el encabezado; `***` entre
+  escenas dentro de un capítulo. Guion corto `-` en los encabezados, nunca
+  raya.
+- **Números**: coma decimal (`0,9 %`) y siempre espacio antes de `%`.
+- **POV**: el cap. 24 es la única excepción registrada (Lyra y el consejo), y
+  queda anotado en `04` y `08`.
+- **Calendario**: Día absoluto 1 = lunes; Arena Día 1 = sábado;
+  `Arena Día N = Día absoluto N + 12`. Ver `08` §9.
+- **Plano de la Arena**: "anillo N" para las gradas (menor = más cerca del
+  centro), "piso N" para la estructura bajo las gradas. Nunca usar "nivel"
+  para las dos cosas. Ver `04` §EL PLANO DE LA ARENA.
+- **Densidad de estilo**: techos medibles en `07` (p. ej. "Como si…" ≤ 2,5
+  por capítulo; 0 bloques de diálogo de 3+ líneas repetidos).
 
 ## Reglas de escritura
 

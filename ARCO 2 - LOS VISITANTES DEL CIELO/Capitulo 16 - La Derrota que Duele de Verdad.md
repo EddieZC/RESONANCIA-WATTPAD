@@ -2,7 +2,7 @@
 
 ## ARCO 2 — LOS VISITANTES DEL CIELO
 
-## Capítulo 16 - La Primera Derrota Humana
+## Capítulo 16 - La Derrota que Duele de Verdad
 
 ---
 

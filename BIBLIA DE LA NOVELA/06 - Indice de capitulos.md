@@ -241,7 +241,7 @@ Ren le dice: “No me dejes solo aquí”.
 
 **Siembra:** la lectura emocional de Aoi y la promesa de quedarse.
 
-### 16. La Primera Derrota Humana
+### 16. La Derrota que Duele de Verdad
 
 **Función:** cerrar el arco con Mateo Cruz y anunciar la siguiente fase.
 
@@ -251,6 +251,10 @@ guardia por amor y el sistema lo registra como **RENDICIÓN EMOCIONAL**. La
 transmisión se corta antes de que termine su mensaje a su hermano. La humanidad
 entiende que la Arena ataca lo que más importa. Esa noche, el teléfono de Ren
 muestra **PRÓXIMA FASE: COMPATIBILIDAD**.
+
+**Nota:** el capítulo se titula "La Derrota que Duele de Verdad" y no "La
+Primera Derrota Humana" porque la primera derrota ya ocurrió en el capítulo 13
+(Daichi). Decisión fijada en la Fase 0 de revisión.
 
 **Cierre:** **FIN DEL ARCO 2.** Aoi pregunta qué significa; Ren responde que no
 lo sabe.
