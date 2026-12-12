@@ -164,7 +164,7 @@ Ren esperó explicación.
 
 No llegó.
 
-—¿Por qué?
+—¿Tan difícil es?
 
 La chica levantó el cigarrillo apagado como si fuera prueba legal.
 
@@ -332,11 +332,7 @@ Ren se lo quitó con cuidado.
 
 —No.
 
-—¿No?
-
-—No.
-
-—¿Por qué?
+—¿Por qué no?
 
 —Porque no sabes fumar.
 

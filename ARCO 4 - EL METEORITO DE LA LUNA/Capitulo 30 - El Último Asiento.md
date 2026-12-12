@@ -382,7 +382,7 @@ Aoi llegó al borde del anillo 2, sin aliento.
 
 Él la miró.
 
-—Estoy bien.
+—Tranquila.
 
 —¡No estás bien!
 

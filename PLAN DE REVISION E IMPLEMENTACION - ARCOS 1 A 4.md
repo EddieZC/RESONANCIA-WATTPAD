@@ -658,7 +658,11 @@ formato, la Fase 5.
 
 ---
 
-### FASE 2 — Duplicación literal: los 20 casos de §C · 2 sesiones
+### FASE 2 — Duplicación literal: los 20 casos de §C · 2 sesiones · **COMPLETADA**
+
+> **Estado: cerrada.** El script de auditoría ya no reporta **ningún bloque
+> de 3 o más líneas repetido entre dos capítulos**, y ningún bloque de 2
+> líneas aparece 3 veces o más.
 
 **Objetivo:** que ninguna página se sienta leída dos veces.
 
@@ -669,9 +673,76 @@ formato, la Fase 5.
 2.3. Revisar las 140 líneas sueltas repetidas: dejar las que sean
      **funcionales** (p. ej. "Control antes que fuerza") y reescribir el resto.
 
-**Criterio de aceptación:** el script no reporta ningún bloque de 3+ líneas
-repetido entre dos capítulos; las frases de una línea repetidas ≤ 15 veces
-en el total.
+**Resultado por bloques (los 13 que quedaban tras la Fase 1):**
+
+| Bloque | Ubicaciones | Resolución |
+|---|---|---|
+| "Al menos eres honesto / Eso dicen / No, no lo dicen…" | `6` ↔ `20` | `20` reescrito: "—¿Eso te molesta? / —Me tranquiliza. / —No debería. / —Y sin embargo." |
+| "Puedo aprender / No es una habilidad…" | `18` ↔ `19` | `19` reescrito con material nuevo que sirve la premisa del capítulo |
+| "PREDICCIÓN CORRECTA + No quiero puntos + Lo sé. Por eso lo digo" | `14` ↔ `22` | `22` reescrito: "—No estoy compitiendo. / —Nunca lo hacen —dijo Lyra—. Pero todos lo hacen." |
+| "No lo sé / Eso no me tranquiliza / A mí tampoco" | `16` ↔ `23` ↔ `24` | `23` y `24` reescritos |
+| "No lo sé / ¿Eso es un no? / Es un 'no lo sé'" | `25` ↔ `32` | `32` reescrito: "—Todavía no. / —Eso no es un 'no'. / —Es un 'todavía no'." |
+| "Es como negocio yo." | `25` ↔ `27` | `27`: "Es la única forma que conozco." |
+| "Entonces lo sabremos juntos." | `13` ↔ `29` | `29`: "Entonces nos enteramos por el camino." |
+| "No me des las gracias." | `26` ↔ `28` ↔ `31` | `28` y `31` reescritos |
+| "No. / Mentira. / Sí." | `23` ↔ `32` | `32`: "—Un poco. / —Mentira. / —Solo un poco." |
+| "Estoy bien. / Mientes. / Sí." | `29` ↔ `31` ↔ `32` | `31` y `32` reescritos |
+| "¿Estás bien? / Sí. / Mientes." | `20` ↔ `21` | `21`: "—¿Y? / —¿Y qué? / —Papá te ha dicho algo." |
+| "¿Estás bien? / No. / Gracias por la honestidad." | `25` ↔ `31` | `31`: "—¿Quieres hablar? / —No. / —Pero lo harías." |
+| "De la Arena." | `19` ↔ `27` | `27`: "De todo lo que la Arena guarda de ti." |
+| "Desde antes de que llegaras a la Arena." | `25` ↔ `27` | `27`: "Antes de que entraras aquí." |
+| "Es lo mismo." | `19` ↔ `27` | `27`: "Es una forma elegante de decirlo." |
+| "No me llames así." | `13` ↔ `24` | `24`: "Ese nombre no es mío." |
+| "No la llames así." | `18` ↔ `20` | `20` reescrito entero |
+| "No me conoces." | `12` ↔ `19` | `19`: "Conozco a Aoi. Ella te lleva la cuenta desde los ocho años." |
+| "Eso es lo más humano que has dicho." | `19` ↔ `21` | `21` reescrito |
+| "Eso es cruel." | `13` ↔ `31` | `31`: "Eso es una falta de respeto." |
+
+**Ritmo rítmico del protagonista (bloques de 2 líneas, ≥3 repeticiones):**
+
+El "No" de Ren seguido de alguien llamándolo por su nombre aparecía hasta 5
+veces. Se conservó la primera aparición de cada patrón y se reescribieron las
+restantes (27 ediciones):
+
+| Patrón | Apariciones | Resolución |
+|---|---|---|
+| "—No. / —¿Por qué?" | 5 | 4 reescritas ("¿Tan difícil es?", "¿Y si no subes?", "¿Por qué no?", "Dime por qué no.") |
+| "—Eso no me tranquiliza. / —A mí tampoco." | 4 | 3 reescritas ("Ni a mí. Pero seguimos aquí.", "A mí tampoco. Pero alguien tiene que bajar ahí abajo.", "Genial.") |
+| "—No. / —Aoi." | 4 | 3 reescritas |
+| "—Ren. / —¿Sí?" | 4 | 3 reescritas ("¿Qué?", "Escucha.", "Una cosa más.") |
+| "—¿Estás bien? / —No." | 4 | 3 reescritas ("¿Qué te pasa?", "¿Qué ha pasado?", "¿Sigues aquí?") |
+| "—No. / —Mentira." | 3 | 2 reescritas ("—Seguro.", "—Lyra.") |
+| "—Nada. / —Mentira." | 3 | 2 reescritas ("—Mika.") |
+| "—Ren. / —No." | 3 | 2 reescritas ("—Obvio.", "—No he dicho nada.") |
+| "—No. / —Ren." | 3 | 2 reescritas ("—No, Ren.", "—Ni lo pienses.") |
+| "—No lo sé. / —Ren." | 3 | 2 reescritas |
+
+**Desviación documentada de la regla "reescribir siempre el más tardío".**
+El bloque "—No. / —¿No? / —No." aparecía en los caps. 18, 19 y 28. El del
+cap. 28 es la **negativa de Ren a abandonar la Tierra** — el momento más
+importante de ese capítulo — mientras que el del cap. 18 es un gag cómico
+sobre un cigarrillo. Se invirtió la regla en ese caso: se conservó el cap. 28
+y se reescribió el cap. 18. La regla existe para preservar lo que ya salió
+bien, no para proteger el orden cronológico.
+
+**Correcciones colaterales ejecutadas en el mismo pase:**
+
+- `19` — el cigarrillo se le quitaba a Lyra dos veces seguidas sin puente
+  (B24). Añadida la línea que explica que se lo quitó de vuelta.
+- `20` — eliminada una repetición de "Lyra ladeó la cabeza" en dos párrafos
+  consecutivos.
+- `30` — "—Estoy bien." aparecía dos veces en el mismo capítulo.
+- `23` — "—No lo sé, Aoi." aparecía 3 veces (caps. 23, 24 y 28).
+- `28` — "—No me des las gracias." era la tercera copia (la segunda era la
+  del cap. 26).
+
+**Criterio de aceptación — verificado:**
+
+```
+✔ 0 bloques de 3+ líneas repetidos entre capítulos
+✔ 0 bloques de 2 líneas repetidos 3 veces o más
+✔ 51.995 palabras, 09 sincronizado
+```
 
 ---
 

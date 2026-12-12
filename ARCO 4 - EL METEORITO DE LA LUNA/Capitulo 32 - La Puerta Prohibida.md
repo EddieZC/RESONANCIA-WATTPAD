@@ -424,11 +424,11 @@ Lyra cerraba la fila, mirando hacia atrás cada pocos segundos.
 
 —¿Nos siguen? —preguntó Ren.
 
-—No lo sé.
+—Todavía no.
 
-—¿Eso es un no?
+—Eso no es un "no".
 
-—Es un “no lo sé”.
+—Es un "todavía no".
 
 Llegaron al conducto de mantenimiento.
 
@@ -446,7 +446,7 @@ Aoi empujó a Ren.
 
 —Tú primero.
 
-—No.
+—Ni lo pienses.
 
 —Ren.
 
@@ -496,11 +496,9 @@ Aoi lo miró.
 
 —Ren.
 
-—Estoy bien.
+—Sigo aquí.
 
-—Mientes.
-
-—Sí.
+—No te lo preguntaba.
 
 Ella le apretó la mano.
 
@@ -518,11 +516,11 @@ Aoi le tomó la mano marcada. La miró.
 
 —¿Duele?
 
-—No.
+—Un poco.
 
 —Mentira.
 
-—Sí.
+—Solo un poco.
 
 Aoi apretó los dedos.
 
@@ -574,7 +572,7 @@ Lyra lo observó.
 
 —Ren.
 
-—¿Sí?
+—Una cosa más.
 
 —Cuando lo averigües... no dejes que te digan quién eres.
 

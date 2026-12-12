@@ -366,7 +366,7 @@ Ren miró la Arena.
 
 —Eso no me tranquiliza.
 
-—A mí tampoco.
+—Ni a mí. Pero seguimos aquí.
 
 —¿Crees que la compatibilidad sea otra prueba? —preguntó Aoi.
 

@@ -86,7 +86,7 @@ Luego señaló una puerta de mantenimiento.
 
 —Eso no es cómo se negocia.
 
-—Es como negocio yo.
+—Es la única forma que conozco.
 
 Entraron.
 
@@ -168,7 +168,7 @@ La broma cayó al suelo y se quedó ahí.
 
 Lyra tardó en responder.
 
-—Desde antes de que llegaras a la Arena.
+—Antes de que entraras aquí.
 
 Ren se apartó del lector.
 
@@ -192,7 +192,7 @@ Lyra bajó la vista.
 
 —A investigarte.
 
-—Es lo mismo.
+—Es una forma elegante de decirlo.
 
 —No. —Lyra levantó la cabeza—. Espiar es quedarse fuera. Investigar es acercarse.
 
@@ -334,7 +334,7 @@ Ren cerró la pantalla.
 
 —¿De qué?
 
-—De la Arena.
+—De todo lo que la Arena guarda de ti.
 
 Aoi dio un paso hacia él.
 

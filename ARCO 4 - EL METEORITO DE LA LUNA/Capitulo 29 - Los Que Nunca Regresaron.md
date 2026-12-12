@@ -40,7 +40,7 @@ Haru lo miró.
 
 —Ren.
 
-—¿Sí?
+—¿Qué?
 
 —Si esto sale mal, quiero que conste que fue idea tuya.
 
@@ -346,7 +346,7 @@ Luego Aoi se levantó.
 
 —No.
 
-—Aoi.
+—Aoi, espera.
 
 —No. —Ella lo miró—. No vas a ser otro nombre en esa lista.
 
@@ -418,7 +418,7 @@ Ren la miró.
 
 —No puedo prometerte eso.
 
-—Entonces lo sabremos juntos.
+—Entonces nos enteramos por el camino.
 
 La frase quedó entre ellos, pequeña y terca.
 
@@ -536,9 +536,7 @@ La Luna seguía ahí.
 
 —No lo sé.
 
-—Ren.
-
-—No tengo la respuesta. —La miró—. Pero el primer registro es anterior a la Tierra. El segundo también. Y el tercero...
+—Pero hay una cosa que sí sé. —La miró—. El primer registro es anterior a la Tierra. El segundo también. Y el tercero...
 
 —Eres tú.
 

@@ -92,7 +92,7 @@ Lyra miró a Ren.
 
 —No.
 
-—Mentira.
+—Seguro.
 
 —Probablemente.
 
@@ -238,11 +238,13 @@ La pantalla frente a Ren parpadeó.
 
 Ren se echó hacia atrás.
 
-—No quiero puntos.
+—No estoy compitiendo.
 
-—Eso no depende de ti —dijo Lyra.
+—Nunca lo hacen —dijo Lyra—. Pero todos lo hacen.
 
-—Lo sé. Por eso lo digo.
+—¿Y tú?
+
+—Yo observo. Y ya ves.
 
 ---
 
@@ -262,7 +264,7 @@ Mika se inclinó hacia él.
 
 —No.
 
-—¿Por qué?
+—¿Por qué no?
 
 —Porque no estoy jugando.
 
@@ -526,11 +528,9 @@ Ren sintió que el aire se volvía más pesado.
 
 —Sí.
 
-—No.
+—No, Ren.
 
-—Ren.
-
-—No.
+—No he dicho nada.
 
 La pantalla añadió una segunda línea:
 
@@ -610,7 +610,7 @@ Mika lo miró.
 
 —No.
 
-—¿Por qué?
+—Dime por qué no.
 
 —Porque si voy, voy a descubrir algo que no quiero saber.
 

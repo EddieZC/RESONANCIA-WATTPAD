@@ -38,7 +38,7 @@ Lyra ladeó la cabeza.
 
 Ren lo miró como si acabara de recibir información crucial sobre la especie humana. Ren decidió no corregirla. Era más divertido así.
 
-Lyra intentó ponerse el cigarrillo detrás de la oreja.
+Lyra se lo había quitado de vuelta. Intentó ponérselo detrás de la oreja.
 
 Falló.
 
@@ -84,17 +84,35 @@ Lyra señaló el cigarrillo.
 
 —Porque tú no sabes usarlo.
 
-—Puedo aprender.
+—No es eso lo que pregunté.
 
-—No es una habilidad que debas aprender.
+—Entonces pregunta otra cosa.
 
-—Los humanos aprenden muchas habilidades inútiles.
+—¿Por qué lo aceptas?
 
-—Eso es verdad —dijo Mika.
+Ren miró el cigarrillo apagado entre los dedos.
 
-Ren le lanzó una mirada.
+—Porque no cuesta nada. Y porque a ti te hace gracia.
 
-—Sigues sin ayudar.
+—No me hace gracia.
+
+—Llevas dos días intentándolo.
+
+Lyra ladeó la cabeza, como si la idea necesitara un examen aparte.
+
+—Los humanos repiten hasta que deja de doler.
+
+—No siempre.
+
+Mika, dos asientos más abajo, levantó una mano.
+
+—Tú repites porque te gusta.
+
+—Eso es un poco más cierto.
+
+—Es exactamente igual de cierto —dijo Mika.
+
+—Mika, te lo tomas demasiado en serio.
 
 ---
 
@@ -138,7 +156,7 @@ Ren se giró.
 
 —No.
 
-—¿No?
+—¿Y eso?
 
 —No es parte del espectáculo.
 
@@ -268,7 +286,7 @@ Mika se inclinó hacia adelante.
 
 —Nada.
 
-—Mentira.
+—Mika.
 
 —Veía gente.
 
@@ -516,7 +534,7 @@ Mika se recostó en la grada.
 
 —No me conoces.
 
-—Conozco a Aoi. Es casi lo mismo.
+—Conozco a Aoi. Ella te lleva la cuenta desde los ocho años. Si alguien te conoce de verdad, es ella.
 
 Ren no respondió.
 
@@ -530,7 +548,7 @@ Mika se acercó a ella.
 
 —No.
 
-—¿Por qué?
+—¿Y si no subes?
 
 —Porque si subo, voy a decir algo que no puedo retirar.
 

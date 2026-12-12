@@ -98,9 +98,11 @@ Ren se tensó.
 
 —No la llames así.
 
-—¿Es incorrecto?
+—¿Y cómo quieres que la llame?
 
-—Es raro.
+—Como quieras.
+
+—Elige tú.
 
 —Los humanos tienen muchas palabras para lo mismo. Amiga. Vecina. Persona importante. Vínculo emocional primario. —Lyra ladeó la cabeza—. La última es más precisa.
 
@@ -180,15 +182,17 @@ Aoi soltó una risa sin humor.
 
 —Al menos eres honesto.
 
-—Eso dicen.
+—¿Eso te molesta?
 
-—No, no lo dicen.
+—Me tranquiliza.
 
-—Entonces tú lo dices.
+—No debería.
+
+—Y sin embargo.
 
 Aoi lo miró. Por un segundo, el enojo se le fue de la cara.
 
-—Sí —dijo—. Yo lo digo.
+—No tienes por qué tener miedo.
 
 Aoi se quedó mirando la plataforma.
 
@@ -544,7 +548,7 @@ Mika apareció a su lado.
 
 —Nada.
 
-—Mentira.
+—Mika.
 
 —Dijo que no lo sabía.
 

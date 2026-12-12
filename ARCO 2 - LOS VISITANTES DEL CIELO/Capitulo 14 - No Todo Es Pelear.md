@@ -398,7 +398,7 @@ Mika lo miró como si acabara de encontrar oro.
 
 —Ren.
 
-—No.
+—Obvio.
 
 —Eres gamer también.
 

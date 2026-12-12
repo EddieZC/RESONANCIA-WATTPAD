@@ -58,11 +58,13 @@ Lyra lo miró.
 
 —No depende de nosotros.
 
-—No.
+—Lo sé. Y da igual.
+
+Lyra lo miró.
 
 —Ren.
 
-—No.
+—He dicho que no.
 
 La pantalla frente a él mostró:
 
@@ -192,9 +194,9 @@ Porque irse habría sido admitir que tenía miedo.
 
 Mika la encontró así, con los brazos cruzados y los ojos fijos en la Arena.
 
-—¿Estás bien?
+—¿Qué te pasa?
 
-—No.
+—Nada.
 
 —¿Quieres hablar?
 
@@ -390,7 +392,7 @@ Las piernas le temblaban.
 
 Lyra se sentó a su lado.
 
-—¿Estás bien?
+—¿Qué ha pasado?
 
 —No.
 
@@ -466,9 +468,9 @@ Ren miró la pantalla.
 
 —No lo sé.
 
-—Eso no me tranquiliza.
+—Entonces lo averiguamos sin prisa.
 
-—A mí tampoco.
+—No hay prisa.
 
 Lyra se puso de pie.
 
@@ -486,7 +488,7 @@ Lyra lo miró.
 
 —No.
 
-—Mentira.
+—Lyra.
 
 Ren miró la Arena.
 
@@ -516,7 +518,7 @@ Ren se levantó.
 
 —No me digas eso.
 
-—No lo sé, Aoi.
+—No lo sé, de verdad.
 
 —Entonces averígualo.
 

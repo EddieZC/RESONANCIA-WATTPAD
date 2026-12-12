@@ -31,9 +31,9 @@ en `06 - Indice de capitulos.md`.
 | 13 | El Primer Combatiente Humano | 1.298 | Daichi pierde por no saber detenerse. |
 | 14 | No Todo Es Pelear | 1.268 | Haru gana; el patrón de Ren al 87 %. |
 | 15 | Aoi También Fue Seleccionada | 1.088 | La prueba de lectura emocional de Aoi. |
-| 16 | La Derrota que Duele de Verdad | 1.273 | Mateo cae por amor; “COMPATIBILIDAD”. |
+| 16 | La Derrota que Duele de Verdad | 1.276 | Mateo cae por amor; “COMPATIBILIDAD”. |
 
-**Total del arco:** 8.702 palabras.
+**Total del arco:** 8.705 palabras.
 
 ## Arco 3 — La Chica del Fondo de la Arena (17–24)
 
@@ -41,16 +41,16 @@ en `06 - Indice de capitulos.md`.
 |---|---|---:|---|
 | 17 | El Asiento Más Lejano | 1.687 | Ren conoce a Lyra en el último asiento. |
 | 18 | La Chica Que No Sabía Fumar | 1.520 | Lyra, el cigarrillo y “finges ser débil”. |
-| 19 | Por Qué Eres Diferente | 1.532 | La lectura bloqueada y “alguien te escondió”. |
-| 20 | Celos Innecesarios | 1.504 | Los celos de Aoi y la soledad de Lyra. |
-| 21 | El Humano Más Cobarde | 1.526 | Ren rescata a Tomo; “evasión activa”. |
-| 22 | La Competencia Gamer | 1.509 | Haru compite; el 91 % y el “sujeto R”. |
-| 23 | Compatibilidad Anormal | 1.519 | Ren y Lyra: 97–99 %; el consejo debate. |
+| 19 | Por Qué Eres Diferente | 1.620 | La lectura bloqueada y “alguien te escondió”. |
+| 20 | Celos Innecesarios | 1.511 | Los celos de Aoi y la soledad de Lyra. |
+| 21 | El Humano Más Cobarde | 1.549 | Ren rescata a Tomo; “evasión activa”. |
+| 22 | La Competencia Gamer | 1.518 | Haru compite; el 91 % y el “sujeto R”. |
+| 23 | Compatibilidad Anormal | 1.533 | Ren y Lyra: 97–99 %; el consejo debate. |
 | 24 | Expediente Restringido | 1.503 | Lyra encuentra R-0001 y la advertencia. |
 
-**Total del arco:** 12.300 palabras.
+**Total del arco:** 12.441 palabras.
 
-**Total de los arcos 1-3:** 35.146 palabras.
+**Total de los arcos 1-3:** 35.290 palabras.
 
 ## Arco 4 — El Meteorito de la Luna (25–32)
 
@@ -59,18 +59,18 @@ en `06 - Indice de capitulos.md`.
 
 | # | Título | Palabras | Función |
 |---|---|---:|---|
-| 25 | Zona Restringida | 1.954 | Lyra lleva a Ren al sector prohibido; escuchan el Proyecto Luna. |
+| 25 | Zona Restringida | 1.961 | Lyra lleva a Ren al sector prohibido; escuchan el Proyecto Luna. |
 | 26 | El Meteorito Fantasma | 1.989 | El impacto antiguo y el núcleo que altera la Resonancia. |
-| 27 | El Humano de Resonancia Anómala | 1.959 | El expediente R-0001 y la confesión de Lyra. |
-| 28 | Quiero Llevarte a Mi Planeta | 1.896 | La oferta de Lyra, la negativa de Ren y el bloqueo. |
-| 29 | Los Que Nunca Regresaron | 2.080 | El patrón de participantes desaparecidos. |
-| 30 | El Último Asiento | 1.958 | Ren deja de esconderse; el sistema lo reubica. |
-| 31 | La Decisión | 2.162 | Ren decide investigar la Luna y se forma el grupo. |
-| 32 | La Puerta Prohibida | 2.659 | La cámara, la inscripción y el consejo lo nombra “el heredero”. |
+| 27 | El Humano de Resonancia Anómala | 1.967 | El expediente R-0001 y la confesión de Lyra. |
+| 28 | Quiero Llevarte a Mi Planeta | 1.897 | La oferta de Lyra, la negativa de Ren y el bloqueo. |
+| 29 | Los Que Nunca Regresaron | 2.084 | El patrón de participantes desaparecidos. |
+| 30 | El Último Asiento | 1.957 | Ren deja de esconderse; el sistema lo reubica. |
+| 31 | La Decisión | 2.183 | Ren decide investigar la Luna y se forma el grupo. |
+| 32 | La Puerta Prohibida | 2.667 | La cámara, la inscripción y el consejo lo nombra “el heredero”. |
 
-**Total del arco:** 16.657 palabras.
+**Total del arco:** 16.705 palabras.
 
-**Total de los arcos 1-4:** 51.803 palabras.
+**Total de los arcos 1-4:** 51.995 palabras.
 
 ## Arco 5 — El Último Asiento (33–40)
 

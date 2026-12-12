@@ -74,7 +74,7 @@ Pensó en su casa. En el olor de la cocina de Miyako. En Yui gritando por una pa
 
 Lyra parpadeó.
 
-—¿No?
+—¿Oyes lo que te digo?
 
 —No.
 
@@ -261,8 +261,6 @@ Aoi señaló la palabra en el suelo.
 Ren abrió la boca.
 
 —No lo sé.
-
-—Ren.
 
 —No lo sé, Aoi. —La miró—. Ella intentó decírmelo y no pudo. Esto es lo único que pudo escribir.
 
@@ -470,7 +468,7 @@ Lyra bajó la vista.
 
 —Gracias.
 
-—No me des las gracias.
+—No me las merezco todavía.
 
 —¿Por qué?
 
@@ -511,10 +509,6 @@ Salió.
 Aoi estaba en el pasillo, con dos vasos de agua y la mirada perdida en la pared.
 
 Ren se acercó.
-
-—Aoi.
-
-—No.
 
 —Aoi.
 

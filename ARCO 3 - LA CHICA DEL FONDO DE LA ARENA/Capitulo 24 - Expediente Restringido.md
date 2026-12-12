@@ -344,7 +344,7 @@ Mika ya estaba despierta, comiendo una barra de cereal.
 
 Ren la miró.
 
-—No me llames así.
+—Ese nombre no es mío.
 
 —Es tu nombre nuevo.
 
@@ -450,11 +450,11 @@ Ren tardó en responder.
 
 Ren miró sus manos.
 
-—No lo sé.
+—Todavía no lo sé.
 
-—Eso no me tranquiliza.
+—Pero vas a averiguarlo.
 
-—A mí tampoco.
+—Sí.
 
 Aoi apoyó su hombro contra el de él.
 

@@ -494,13 +494,17 @@ Pero quería intentarlo.
 
 Aoi lo esperaba en la puerta.
 
-—¿Estás bien?
+—¿Y?
 
-—Sí.
+—¿Y qué?
 
-—Mientes.
+—Papá te ha dicho algo.
 
-—Un poco.
+—Varias cosas.
+
+—Ren.
+
+—Nada que no supiera.
 
 Aoi lo miró.
 
@@ -628,12 +632,14 @@ Ren la aceptó.
 
 Ren sonrió.
 
-—No prometo nada.
+—No pienso aprenderlo.
 
-—Eso es lo más humano que has dicho.
+Mika guardó la barra en el bolsillo.
 
-—¿Eso también?
+—Haces bien. Eso se te da regular.
 
-—También.
+—Ya me llamaste idiota otras veces.
+
+—Es que eres muy consistente.
 
 Continuará…

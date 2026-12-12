@@ -212,11 +212,11 @@ A intervalos regulares, el suelo emitía un pulso tenue, azul, casi imperceptibl
 
 Ren miró de reojo.
 
-—¿Estás bien?
+—¿Sigues aquí?
 
 Lyra tardó en responder.
 
-—No.
+—Sí.
 
 —Gracias por la honestidad.
 
@@ -520,7 +520,7 @@ Ren pensó en las voces. En el Proyecto Luna. En el núcleo. En los que nunca re
 
 —Eso no me tranquiliza.
 
-—A mí tampoco.
+—A mí tampoco. Pero alguien tiene que bajar ahí abajo.
 
 Aoi lo sostuvo un segundo más.
 

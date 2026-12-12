@@ -296,7 +296,7 @@ Lyra tardó en responder.
 
 —No puedo saberlo. —Se tocó la garganta—. Pero si la cámara te lee, no va a gustarle lo que encuentre.
 
-—Eso no me tranquiliza.
+—Genial.
 
 —A mí tampoco.
 
@@ -308,13 +308,13 @@ Ella estaba al otro lado de la sala, hablando con Mika en voz baja. Mika asentí
 
 Ren se acercó.
 
-—¿Estás bien?
+—¿Quieres hablar?
 
 —No.
 
-—Gracias por la honestidad.
+—Pero lo harías.
 
-—No la practico. —Aoi lo miró—. Pero contigo es más fácil.
+—No lo practico. —Aoi lo miró—. Pero contigo es más fácil.
 
 Ren se quedó a su lado.
 
@@ -322,7 +322,7 @@ Ren se quedó a su lado.
 
 —No.
 
-—Aoi.
+—Aoi, por favor.
 
 —No. —Ella lo miró—. Ya te dije que no quiero ser la que se queda esperando.
 
@@ -462,11 +462,11 @@ Ella tenía la vista fija al frente, la mandíbula apretada y las manos cerradas
 
 —Aoi.
 
-—Estoy bien.
+—No me preguntes si estoy bien.
 
-—Mientes.
+—¿Tan mal se nota?
 
-—Sí.
+—Se te nota desde que entraste.
 
 Ren casi sonrió.
 
@@ -474,9 +474,11 @@ Ren casi sonrió.
 
 Aoi lo miró.
 
-—No me des las gracias.
+—No me lo agradezcas todavía.
 
-—Todavía no.
+—¿Por qué no?
+
+—Porque todavía no sé si me quedo.
 
 —Exacto.
 
@@ -532,7 +534,7 @@ Aoi la miró.
 
 Haru soltó una risa nerviosa.
 
-—Eso es cruel.
+—Eso es una falta de respeto.
 
 —Eso es distracción.
 
@@ -610,7 +612,7 @@ Lyra lo observó.
 
 —Ren.
 
-—¿Sí?
+—Escucha.
 
 —Si lo que hay dentro te dice algo sobre ti... no tienes que creerlo todo.
 
