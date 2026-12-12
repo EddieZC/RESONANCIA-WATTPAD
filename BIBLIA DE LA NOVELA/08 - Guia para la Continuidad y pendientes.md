@@ -351,7 +351,8 @@ El nivel 1; la puerta.
 Resolver: Arco 5, capítulo 33.
 
 Capítulo 31
-El llavero de gato; la promesa de volver.
+El llavero de gato; la promesa de volver. **Aquí Aoi le pone la estrella en
+la mano a Ren y se queda el gato** (traspaso explícito, decisión de Fase 0).
 Resolver: Arco 9, capítulo 80; Arco 10, capítulo 88.
 
 Capítulo 32
