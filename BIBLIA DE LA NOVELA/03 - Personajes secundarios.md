@@ -1,4 +1,4 @@
-RESONANCIA: El Ultimo Asiento Frente a la Arena
+RESONANCIA: El Último Asiento Frente a la Arena
 PERSONAJES SECUNDARIOS
 
 TAKUMI AIZAKI
@@ -6,9 +6,9 @@ TAKUMI AIZAKI
 Edad: 42-45 anos.
 Rol: Padre de Ren. Mentor silencioso.
 Personalidad: Serio, trabajador, disciplinado y protector. Habla poco, pero sus frases pesan.
-Habilidades: Defensa personal, autocontrol, pensamiento practico, calma bajo presion.
+Habilidades: Defensa personal, autocontrol, pensamiento práctico, calma bajo presión.
 Función narrativa: Le enseno a Ren que la fuerza debe estar bajo control. Su frase "Control antes que fuerza" define gran parte del conflicto interno de Ren.
-Frase guia: "Control antes que fuerza. Siempre."
+Frase guía: "Control antes que fuerza. Siempre."
 
 ---
 
@@ -63,8 +63,8 @@ DAICHI MORIYAMA
 Edad: 26 anos.
 Rol: Primer combatiente humano.
 Personalidad: Valiente, disciplinado, profesional.
-Habilidades: Combate cuerpo a cuerpo, resistencia fisica.
-Funcion narrativa: Muestra que la fuerza humana tiene limite ante los alienigenas. Su derrota marca el primer golpe de realidad. En el Arco 6 se convierte en el traidor que filtra información para salvar a su familia, y en el Arco 9 muere redimiéndose.
+Habilidades: Combate cuerpo a cuerpo, resistencia física.
+Función narrativa: Muestra que la fuerza humana tiene límite ante los alienígenas. Su derrota marca el primer golpe de realidad. En el Arco 6 se convierte en el traidor que filtra información para salvar a su familia, y en el Arco 9 muere redimiéndose.
 
 ---
 
@@ -74,8 +74,8 @@ Edad: 22 anos.
 Rol: Soldado joven derrotado emocionalmente.
 Personalidad: Valiente, entrenado, familiar.
 Habilidades: Combate, velocidad, entrenamiento militar.
-Funcion narrativa: Su derrota demuestra que la Arena no solo mide fuerza, sino vulnerabilidad emocional. No es el aliado que muere en el Arco 9; su arco cierra en el Arco 2.
-Frase guia: "La guerra nunca es solo combate."
+Función narrativa: Su derrota demuestra que la Arena no solo mide fuerza, sino vulnerabilidad emocional. No es el aliado que muere en el Arco 9; su arco cierra en el Arco 2.
+Frase guía: "La guerra nunca es solo combate."
 
 ---
 
@@ -84,7 +84,7 @@ MADRE DE AOI
 Edad: 40-45 anos.
 Rol: Madre de Aoi.
 Personalidad: Protectora, cansada, amorosa.
-Funcion narrativa: Su ausencia por cuidar a la abuela de Aoi permite que Aoi busque refugio en la casa Aizaki.
+Función narrativa: Su ausencia por cuidar a la abuela de Aoi permite que Aoi busque refugio en la casa Aizaki.
 
 ---
 
@@ -92,7 +92,7 @@ ABUELA DE AOI
 
 Edad: Anciana.
 Rol: Subtrama familiar de Aoi.
-Funcion narrativa: Justifica la preocupacion de Aoi y la ausencia de su madre durante la crisis.
+Función narrativa: Justifica la preocupación de Aoi y la ausencia de su madre durante la crisis.
 
 ---
 
@@ -101,7 +101,7 @@ FIGURA ENMASCARADA / REPRESENTANTE DE LA ARENA
 Edad: Desconocida.
 Rol: Voz publica del sistema alienigena.
 Personalidad: Neutral, formal, inquietante.
-Funcion narrativa: Explica reglas de la Arena, pero nunca revela todo. Debe sonar como juez, no como villano simple. Es la voz pública del Administrador; no es el antagonista final.
+Función narrativa: Explica reglas de la Arena, pero nunca revela todo. Debe sonar como juez, no como villano simple. Es la voz pública del Administrador; no es el antagonista final.
 
 ---
 

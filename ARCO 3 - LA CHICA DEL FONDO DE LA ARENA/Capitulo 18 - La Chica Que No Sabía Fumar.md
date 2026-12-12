@@ -4,6 +4,8 @@
 
 ## Capítulo 18 - La Chica Que No Sabía Fumar
 
+---
+
 La pantalla sobre el asiento de Ren seguía encendida.
 
 "UBICACIÓN REGISTRADA."
@@ -74,9 +76,7 @@ Eso nunca era buena señal.
 
 Sacó el teléfono y escribió.
 
-Aoi:
-
-"¿Qué pasó?"
+**Aoi:** _¿Qué pasó?_
 
 El mensaje tardó en salir.
 
@@ -96,9 +96,7 @@ Una seleccionada a su lado la miró.
 
 —Ah.
 
-Aoi volvió a escribir.
-
-"Ren."
+**Aoi:** _Ren._
 
 Una sola palabra.
 
@@ -196,9 +194,7 @@ El teléfono de Ren volvió a vibrar.
 
 Esta vez lo sacó por instinto.
 
-Aoi:
-
-"Ren."
+**Aoi:** _Ren._
 
 Ren sintió una presión distinta en el pecho.
 
@@ -212,13 +208,11 @@ Mika se inclinó para leer sin permiso.
 
 —No ayudes.
 
-Ren escribió:
-
-"Estoy bien."
+**Ren:** _Estoy bien._
 
 Aoi respondió casi al instante.
 
-"¿Qué brilló?"
+**Aoi:** _¿Qué brilló?_
 
 Ren miró la pantalla sobre su asiento.
 
@@ -226,13 +220,9 @@ Luego miró a la alienígena.
 
 Ella intentaba ponerse el cigarrillo detrás de la oreja, fallando de una forma tan seria que resultaba preocupante.
 
-Ren escribió:
+**Ren:** _Nada grave._
 
-"Nada grave."
-
-Aoi:
-
-"Ren."
+**Aoi:** _Ren._
 
 Otra vez una sola palabra.
 
@@ -294,9 +284,7 @@ Mika.
 
 Y una chica alienígena de cabello claro sentada demasiado cerca, hablando con demasiada tranquilidad.
 
-Aoi escribió:
-
-"¿Quién es ella?"
+**Aoi:** _¿Quién es ella?_
 
 Ren leyó el mensaje.
 
@@ -452,9 +440,7 @@ Mika tampoco.
 
 El teléfono vibró otra vez en la mano de Ren.
 
-Aoi:
-
-"Voy subiendo."
+**Aoi:** _Voy subiendo._
 
 Ren cerró los ojos.
 

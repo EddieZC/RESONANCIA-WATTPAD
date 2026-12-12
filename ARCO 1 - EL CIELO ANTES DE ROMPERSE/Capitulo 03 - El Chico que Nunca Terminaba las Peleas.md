@@ -26,7 +26,7 @@ Todavía.
 
 Bajó la cabeza y siguió caminando.
 
----
+***
 
 Ren Aizaki no había dormido bien.
 
@@ -92,7 +92,7 @@ Había aprendido hacía mucho tiempo que insistir solo hacía que Ren levantara 
 
 Por primera vez en toda la mañana, Ren sonrió de verdad.
 
----
+***
 
 El camino al colegio transcurrió entre conversaciones absurdas sobre exámenes, videojuegos y la extraña capacidad de Yui para enfadarse por perder una partida clasificatoria.
 
@@ -110,7 +110,7 @@ Seguía buscándola.
 
 Aoi fingía no darse cuenta.
 
----
+***
 
 Las clases pasaron lentamente.
 
@@ -128,7 +128,7 @@ Continuó caminando.
 
 No dijo nada.
 
----
+***
 
 En el comedor, Aoi hablaba más de lo habitual.
 
@@ -166,7 +166,7 @@ No respondió.
 
 Y ese silencio confirmó mucho más que cualquier palabra.
 
----
+***
 
 Las clases terminaron.
 
@@ -188,7 +188,7 @@ Los tres estaban allí.
 
 Otra vez.
 
----
+***
 
 Ren dobló la esquina unos segundos después.
 
@@ -274,7 +274,7 @@ Luego se marcharon.
 
 Sin mirar atrás.
 
----
+***
 
 El chico de primer año seguía inmóvil.
 
@@ -298,7 +298,7 @@ Le dio una ligera palmada en el hombro y siguió caminando, como si acabara de e
 
 A sus espaldas, la pantalla siguió encendida.
 
----
+***
 
 Cuando llegó a casa dejó la mochila sobre la cama.
 
@@ -356,7 +356,7 @@ Porque, por desgracia...
 
 Ella tenía razón.
 
----
+***
 
 Esa noche, Takumi encontró a su hijo entrenando en el patio.
 
@@ -398,7 +398,7 @@ Solo procura que, cuando llegue el día en que tengas que hacerlo...
 
 sea porque ya no existía otra opción.
 
----
+***
 
 Más tarde, Ren apagó la televisión después de escuchar otro informe sobre extrañas anomalías cerca de la órbita lunar.
 
@@ -428,4 +428,4 @@ Y, por primera vez desde que todo comenzó...
 
 Ren sintió que él también estaba esperando.
 
-**Continuará…**
+Continuará…

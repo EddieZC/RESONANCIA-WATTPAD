@@ -10,8 +10,8 @@ Toda modificación importante debe registrarse.
 
 > **Nota de continuidad:** este documento es la guía de trabajo. El resumen
 > canónico por arco está en `05 - Resumen de arcos.md` y el detalle capítulo
-> por capítulo en `06 - Indice de capitulos.md`. La lista rápida está en
-> `09 - Lista de capitulos vigente.md`.
+> por capítulo en `06 - Índice de capítulos.md`. La lista rápida está en
+> `09 - Lista de capítulos vigente.md`.
 
 ---
 
@@ -28,8 +28,19 @@ Arco actual:
 Arco 4 — El Meteorito de la Luna (completo)
 
 Fecha dentro de la historia:
-Pocas semanas después de la llegada de las naves. La Fase 02 está en curso y
-la contención del consejo sigue activa.
+Día 10 desde el primer día de clases. La Fase 02 está en curso y la contención
+del consejo sigue activa. El calendario oficial (día de la semana en el Arco 1,
+"Día de la Arena" del 12 en adelante) está en §9.
+
+Estado del formato:
+Normalizado. 0 problemas de formato y 0 bloques de diálogo duplicados según
+`Utilidades/auditar-duplicados.ps1`.
+
+Bitácora por capítulo:
+`Registro de Continuidad/` — una ficha por capítulo, con lo que aparece, lo
+que el lector aprende, los secretos que siguen ocultos, las preguntas
+abiertas y las pistas sembradas. Se genera con
+`Utilidades/generar-registro-continuidad.ps1`.
 
 Último evento importante:
 Ren, Aoi, Lyra, Haru y Mika entraron en la cámara de resonancia. La inscripción
@@ -479,6 +490,18 @@ Se fija un techo medible para los arcos 1–4 (ver
 `PLAN DE REVISION...` §2.2): "Como si…" ≤ 2,5 por capítulo; "por primera
 vez" ≤ 12 en toda la saga 1; "…en el pecho" reservado a los capítulos 1, 9,
 24, 27 y 32.
+
+**11. Formato del texto (Fase 5 de revisión).**
+Los 32 capítulos están normalizados. La norma completa está en `07`
+§FORMATO DEL TEXO:
+- Encabezado de 3 líneas + `---`.
+- `---` separa capítulos; `***` separa escenas dentro de un capítulo.
+- Comillas rectas `"`, sin tipográficas.
+- Chat siempre `**Nombre:** _texto_`.
+- Coma decimal y espacio antes de `%`.
+- Cierre `Continuará…` (sin negrita) o `**FIN DEL ARCO N.**`.
+- La línea de título del capítulo usa guion corto: `## Capítulo NN - Título`.
+Los nombres de archivo de los capítulos y de la biblia llevan tildes.
 
 ### Cerradas en revisiones anteriores
 

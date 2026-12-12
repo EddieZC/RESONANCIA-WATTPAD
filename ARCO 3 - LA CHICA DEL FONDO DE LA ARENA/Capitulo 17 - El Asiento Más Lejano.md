@@ -4,6 +4,8 @@
 
 ## Capítulo 17 - El Asiento Más Lejano
 
+---
+
 Ren decidió que si la Arena insistía en mirarlo, él haría lo único razonable.
 
 Sentarse lo más lejos posible.
@@ -329,27 +331,19 @@ Muy lentamente.
 
 Ren sintió, incluso desde la distancia, el momento exacto en que ella lo localizó.
 
-Aoi escribió:
+**Aoi:** _¿El asiento más lejano? ¿En serio?_
 
-"¿El asiento más lejano? ¿En serio?"
+**Ren:** _Estrategia._
 
-Ren:
+**Aoi:** _Cobardía con nombre elegante._
 
-"Estrategia."
-
-Aoi:
-
-"Cobardía con nombre elegante."
-
-Ren:
-
-"También."
+**Ren:** _También._
 
 Aoi no respondió de inmediato.
 
 Cuando lo hizo, el mensaje fue más suave.
 
-"No desaparezcas tanto."
+**Aoi:** _No desaparezcas tanto._
 
 Ren se quedó mirando la pantalla.
 
@@ -359,13 +353,9 @@ No desaparezcas tanto.
 
 Como si ella supiera que Ren podía estar presente físicamente y aun así irse.
 
-Ren escribió:
+**Ren:** _Estoy aquí._
 
-"Estoy aquí."
-
-Aoi:
-
-"Por ahora."
+**Aoi:** _Por ahora._
 
 Él no supo qué responder.
 

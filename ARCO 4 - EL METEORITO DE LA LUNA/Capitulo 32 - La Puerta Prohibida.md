@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 32 — La Puerta Prohibida
+## Capítulo 32 - La Puerta Prohibida
+
+---
 
 La luz no era luz.
 
@@ -106,11 +108,11 @@ El sistema emitió un pitido.
 
 Y la traducción apareció en el aire, línea por línea.
 
-**“LA ARENA NUNCA FUE CREADA PARA ELEGIR AL MÁS FUERTE.”**
+**"LA ARENA NUNCA FUE CREADA PARA ELEGIR AL MÁS FUERTE."**
 
 Nadie habló.
 
-**“FUE CREADA PARA ENCONTRAR AL ÚLTIMO OBSERVADOR.”**
+**"FUE CREADA PARA ENCONTRAR AL ÚLTIMO OBSERVADOR."**
 
 La cámara quedó en quietud.
 
@@ -484,7 +486,7 @@ Encendidas.
 
 Con la misma frase.
 
-**“SUJETO R — VINCULACIÓN CONFIRMADA.”**
+**"SUJETO R — VINCULACIÓN CONFIRMADA."**
 
 Ren leyó la frase.
 
@@ -566,7 +568,7 @@ Ren apretó el llavero de gato en el bolsillo.
 
 Ren miró la frase en la pantalla.
 
-—Después averiguamos qué significa “Observador”.
+—Después averiguamos qué significa "Observador".
 
 Lyra lo observó.
 

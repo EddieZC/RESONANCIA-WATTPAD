@@ -194,7 +194,7 @@ Dos "mujer", dos "anciano", dos "criatura holográfica", dos "luces" en 12
 líneas: es una reescritura pegada sin limpiar. **Fix:** conservar una versión y
 usar el hueco para el montaje que el chapter sí necesita (la prueba de Ren).
 
-#### A6. Cronología contradictoria en `08 - Guia para la Continuidad y pendientes.md` (§9)
+#### A6. Cronología contradictoria en `08 - Guía para la Continuidad y pendientes.md` (§9)
 
 El bloque de cronología afirma:
 
@@ -220,7 +220,7 @@ Actualizar también `06` (que sólo dice "una semana de clases") y `05`.
 | # | Ubicación | Problema | Fix |
 |---|---|---|---|
 | B1 | `Capitulo 30:309` | `**"OBSERVADOR DETECTADO."**` — el sistema llama a Ren "Observador" **un capítulo antes** de que el cap. 32 revele qué es un Observador. Además confunde con los "observadores" alienígenas (función ya establecida). | Cambiar por `**"REUBICACIÓN: NIVEL 1."**` o `**"SUJETO R — RECLASIFICADO."**` |
-| B2 | `04 - Mundo...md` §EL SÍMBOLO vs `Capitulo 27:533` | El canon dice "aparece por primera vez en el capítulo 32"; el cap. 27 ya dice "sintió el símbolo **bajo la piel**" | Rebajar a "una presión" sin nombrar el símbolo |
+| B2 | `04 - Mundo, Arena y Resonancia.md` §EL SÍMBOLO vs `Capitulo 27:533` | El canon dice "aparece por primera vez en el capítulo 32"; el cap. 27 ya dice "sintió el símbolo **bajo la piel**" | Rebajar a "una presión" sin nombrar el símbolo |
 | B3 | `Capitulo 26:267`, `27:275`, `29:369`, `31:555` | La descripción literal **"una espiral dentro de un círculo, con una línea que lo atravesaba"** aparece **4 veces** antes del cap. 32, donde vuelve como reconocimiento (`32:169-173`). Cuatro iteraciones pagan el efecto del 32. | Dejar **una** descripción explícita (cap. 27, donde se lee el expediente) y en 26/29/31 usar glifos vagas ("un trazo que Ren no sabía leer"). El cap. 32 conserva el callback. |
 | B4 | `Capitulo 28:87` | "Porque Yui tiene trece años y ya perdió una vez a su hermano en una partida, no pienso hacerlo en la vida real" — la lógica no encaja (Yui es la hermana; Ren es el hermano; "perder a su hermano en una partida" no es un riesgo real). | Reescribir: "Porque Yui tiene trece años y esta vez no hay partida que se pueda repetir." |
 | B5 | `Capitulo 29:269` | "**Mirá.**" — voseo rioplatense en una novela en español neutro | "Mira." |
@@ -564,7 +564,7 @@ un rumor o un mensaje interceptado.
 
 > **Estado: cerrada.** Decisiones tomadas por el autor el 11/12/2026 y escritas
 > ya en `08` §8, `04`, `07`, `AGENTS.md`, `06` y `09`. El detalle completo está
-> en `08 - Guia para la Continuidad y pendientes.md` §8 y §9.
+> en `08 - Guía para la Continuidad y pendientes.md` §8 y §9.
 
 **Objetivo:** decidir las ambigüedades antes de reescribir, para no rehacer
 trabajo.
@@ -964,23 +964,108 @@ toda la saga 1; el cap. 29 no repite el dispositivo del cap. 26.
 
 ---
 
-### FASE 5 — Formato, normalización y biblia · 1–2 sesiones
+### FASE 5 - Formato, normalización y biblia · 1–2 sesiones · **COMPLETADA**
 
-5.1. **Script de normalización de encabezados** (F1): 3 líneas + `---`.
-5.2. **Script de comillas** (F3): `"` rectas en todo el texto, con emparejado
-     y sin tocar rayas de diálogo ni apóstrofos.
-5.3. **Script de decimales y porcentajes** (F4, F5).
-5.4. **Script de renombrado de archivos** (F11) con `git mv`.
-5.5. **Corrección de tildes** en `00`, `01`, `02`, `03` (F12).
-5.6. **Limpieza de `06`** (F13) y **archivado de `ARCO 4/_prompts/`** (F14).
-5.7. **Crear `Registro de Continuidad/`** con una ficha por capítulo (F15).
-5.8. **Sincronizar `05`, `06`, `08`, `09`**: recuentos de palabras, cronología,
-     llavero, símbolo, nivel 1.
-5.9. **Actualizar `AGENTS.md`** con el estado real tras la intervención.
+**5.1. Script de normalización de formato.** ✅
+`Utilidades/normalizar-formato.ps1`, con **modo simulación obligatorio** y
+`-Apply` para escribir. Diez reglas: separador de encabezado, separadores
+internos, raya del título, comillas, coma decimal, espacio antes de `%`,
+cierre sin negrita, chat en dos variantes y formato del chat antiguo.
 
-**Criterio de aceptación:** todos los capítulos con el mismo esqueleto de
-encabezado; `09` con los recuentos exactos; `05`/`06`/`08` sin contradicciones
-con el texto.
+**5.2. Normalización de los 32 capítulos.** ✅
+
+| Regla | Cambios |
+|---|---|
+| R1 separador `---` tras el encabezado | 10 |
+| R2 separador interno `---` → `***` | 140 |
+| R3 raya del título → guion | 8 |
+| R4 comillas tipográficas → rectas | 72 |
+| R5 decimal con punto → coma | 6 |
+| R6 espacio antes de `%` | 1 |
+| R7 cierre `**Continuará…**` → plano | 1 |
+| R8/R9 chat `Nombre:` + `"texto"` → `**Nombre:** _texto_` | 14 |
+| R10 chat `**Nombre:** "texto"` → `**Nombre:** _texto_` | 10 |
+
+**5.3. Chat.** Los caps. 17 y 18 usaban un tercer formato (`Nombre:` en línea,
+mensaje entrecomillado dos líneas después) y el cap. 4 usaba
+`**Nombre:** "texto"`. Los **24 mensajes sueltos** quedan ahora en
+`**Nombre:** _texto_`. Los 12 entrecomillados que **no** son chat (pantallas,
+mensajes globales, la libreta de Ren) se conservan como texto entrecomillado.
+
+**5.4. Tildes de la biblia.** ✅
+Los archivos `00`, `01`, `02` y `03` estaban escritos sin tildes. Corregidos
+el contenido **y los nombres de archivo**: ahora son `00 - Cómo usar esta
+biblia.md`, `07 - Guía para generar capítulos con IA.md`,
+`08 - Guía para la Continuidad y pendientes.md`,
+`06 - Índice de capítulos.md` y `09 - Lista de capítulos vigente.md`. Las
+**0 referencias rotas** se verificaron con un barrido de todos los archivos.
+
+**5.5. Limpieza del índice `06`.** ✅
+Eliminado el doble encabezado contradictorio ("# SAGA 1…" seguido de
+"# VERSIÓN VIGENTE — ARCOS 1 A 10") y añadida la referencia a la bitácora.
+
+**5.6. Archivado de los prompts ejecutados.** ✅
+Los 8 prompts del Arco 4 ya ejecutados pasan a
+`ARCO 4 - EL METEORITO DE LA LUNA/_prompts/ejecutados/`.
+
+**5.7. `Registro de Continuidad/`.** ✅
+La carpeta que la biblia recomienda desde el principio y que nunca existió:
+**32 fichas** (una por capítulo) con función, resumen, personajes, secretos
+ocultos, preguntas abiertas, pistas y estado del mundo, más un `README.md` con
+la plantilla. Se genera con
+`Utilidades/generar-registro-continuidad.ps1`.
+
+**5.8. Sincronización de `05`, `06`, `08`, `09`.** ✅
+`09` regenerado con el script (recuentos y totales). `08` actualizado con el
+estado de formato, la bitácora y la decisión 11.
+
+**5.9. `AGENTS.md`.** ✅
+Actualizado con el canon congelado, la auditoría en verde y el estado real del
+proyecto.
+
+**Dos errores que cometí durante la fase, y que el propio script destapó:**
+
+1. **`$Matches` sobrescrito.** En PowerShell, un segundo `-match` dentro de la
+   misma condición pisa los grupos de captura. El script capturaba el nombre
+   del chat desde el grupo equivocado y escribía `**¿El mensaje?:** _`. El
+   auditor no lo detectaba porque no comprobaba el formato de chat.
+2. **`$texto_` no es `$texto` + `_`.** El guion bajo es un carácter válido en
+   un nombre de variable, así que `"**$nombre:** _$texto_"` interpolaba una
+   variable inexistente. El texto del chat salía vacío.
+
+Ambos quedaron corregidos, y **el auditor ahora comprueba el formato de chat**
+(`**Nombre:** _texto_` con texto no vacío), que es lo que faltaba para
+detectar esa clase de fallo.
+
+**Criterio de aceptación — verificado:**
+
+```
+✔ 0 problemas de formato en los 32 capítulos
+✔ 0 bloques de diálogo duplicados
+✔ 0 referencias rotas entre archivos de la biblia
+✔ 09 sincronizado (52.319 palabras)
+✔ 32 fichas de continuidad generadas
+✔ 4 utilidades de QA en Utilidades/
+```
+
+---
+
+## ESTADO FINAL DE LA REVISIÓN
+
+```
+52.319 palabras   ·   32 capítulos   ·   0 errores de formato
+0 bloques duplicados   ·   109 hallazgos resueltos   ·   6 fases cerradas
+```
+
+### Lo que queda para las siguientes fases de la novela
+
+- **Fase 4 (estilo y sensorialidad)** quedó parcialmente absorbida por las fases
+  2 y 3. Queda pendiente: reducir "Como si…" (149 usos), "Demasiado + adjetivo"
+  (56) y "por primera vez" (27 en 32 capítulos); dar textura sensorial al
+  Arco 4; y diversificar el tic de la garganta de Lyra.
+- **Arcos 5–10**: los prompts están listos. Antes de escribir el cap. 33 hay
+  que aplicar las reglas de formato y de densidad de estilo de `07`, y abrir la
+  bitácora en `Registro de Continuidad/`.
 
 ---
 

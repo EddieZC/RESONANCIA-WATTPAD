@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 29 — Los Que Nunca Regresaron
+## Capítulo 29 - Los Que Nunca Regresaron
+
+---
 
 Haru Senda no quería estar ahí.
 
@@ -12,7 +14,7 @@ Eso quedó claro desde el primer minuto, cuando Ren lo encontró en la sala de t
 
 —Técnicamente.
 
-—Me gusta la parte de “técnicamente”.
+—Me gusta la parte de "técnicamente".
 
 Se sentó frente a la consola con la misma cara de quien acepta una misión suicida en un videojuego: consciente del riesgo, incapaz de resistirse.
 
@@ -96,15 +98,15 @@ Nombres. Fechas. Niveles de Resonancia. Estados.
 
 Ren leyó la primera entrada.
 
-**“SUJETO 004 — RESONANCIA: ALTA — ESTADO: REINTEGRADO.”**
+**"SUJETO 004 — RESONANCIA: ALTA — ESTADO: REINTEGRADO."**
 
 Leyó la segunda.
 
-**“SUJETO 011 — RESONANCIA: ALTA — ESTADO: SIN CONTINUIDAD.”**
+**"SUJETO 011 — RESONANCIA: ALTA — ESTADO: SIN CONTINUIDAD."**
 
 La tercera.
 
-**“SUJETO 027 — RESONANCIA: ANÓMALA — ESTADO: ARCHIVADO.”**
+**"SUJETO 027 — RESONANCIA: ANÓMALA — ESTADO: ARCHIVADO."**
 
 Ren siguió bajando.
 
@@ -150,7 +152,7 @@ Ren sintió que el estómago se le cerraba.
 
 —¿Todos desaparecieron?
 
-—No exactamente. —Haru señaló las etiquetas—. “Reintegrado” no significa muerto. Significa que el sistema lo absorbió. “Sin continuidad” significa que lo borraron. “Archivado” significa que lo guardaron para estudiarlo.
+—No exactamente. —Haru señaló las etiquetas—. "Reintegrado" no significa muerto. Significa que el sistema lo absorbió. "Sin continuidad" significa que lo borraron. "Archivado" significa que lo guardaron para estudiarlo.
 
 —¿Cómo sabes eso?
 
@@ -352,7 +354,7 @@ La de hoy.
 
 Y un estado.
 
-**“PENDIENTE.”**
+**"PENDIENTE."**
 
 Haru lo leyó dos veces.
 
@@ -412,11 +414,11 @@ La pantalla mostró un texto.
 
 La traducción apareció debajo, línea por línea.
 
-**“EL PRIMERO NO REGRESÓ.”**
+**"EL PRIMERO NO REGRESÓ."**
 
-**“EL SEGUNDO TAMPOCO.”**
+**"EL SEGUNDO TAMPOCO."**
 
-**“EL TERCERO ESTÁ EN CAMINO.”**
+**"EL TERCERO ESTÁ EN CAMINO."**
 
 Ren sintió que el pecho le ardía.
 
@@ -496,7 +498,7 @@ Luego se encendió sola.
 
 Una línea de texto apareció en el centro.
 
-**“TE ESTÁBAMOS ESPERANDO.”**
+**"TE ESTÁBAMOS ESPERANDO."**
 
 Ren se quedó inmóvil.
 
@@ -542,7 +544,7 @@ Aoi no se rió.
 
 Miraba a Ren.
 
-—¿Qué significa “el tercero está en camino”?
+—¿Qué significa "el tercero está en camino"?
 
 Ren miró por la ventana.
 
@@ -602,7 +604,7 @@ Ren se giró.
 
 Haru levantó el lector.
 
-—El primer registro no dice “muerto”. Dice “no regresó”. —Sonrió sin humor—. Eso significa que alguien cree que todavía puede volver.
+—El primer registro no dice "muerto". Dice "no regresó". —Sonrió sin humor—. Eso significa que alguien cree que todavía puede volver.
 
 Haru miró el lector. La pantalla estaba agrietada, pero seguía encendida.
 
@@ -612,7 +614,7 @@ Haru miró el lector. La pantalla estaba agrietada, pero seguía encendida.
 
 —Todavía.
 
-Ren recorrió la lista. La palabra “no regresó” se le quedó pegada como una astilla. No era una derrota. Era una puerta abierta.
+Ren recorrió la lista. La palabra "no regresó" se le quedó pegada como una astilla. No era una derrota. Era una puerta abierta.
 
 Ren volvió a la pantalla.
 
@@ -622,7 +624,7 @@ Ren pensó en el niño de nueve años. En la nota que decía que no debía haber
 
 Y, al final, una línea nueva.
 
-**“SUJETO R — TERCER REGISTRO CONFIRMADO.”**
+**"SUJETO R — TERCER REGISTRO CONFIRMADO."**
 
 La Luna emitió un pulso.
 

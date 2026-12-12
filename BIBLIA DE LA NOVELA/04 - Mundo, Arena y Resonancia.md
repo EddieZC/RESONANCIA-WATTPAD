@@ -215,7 +215,7 @@ Debajo de la Arena hay una **estructura** con pisosnumerados.
 # EL CALENDARIO DE LA ARENA
 
 > **Fijado en la Fase 0 de revisión.** Detalle completo en
-> `08 - Guia para la Continuidad y pendientes.md` §9.
+> `08 - Guía para la Continuidad y pendientes.md` §9.
 
 La Arena evalúa **todos los días**. El mundo usa esa routine para medir el
 tiempo: los personajes dicen "el segundo día", "el quinto día", "tres días

@@ -32,7 +32,7 @@ El suelo desapareció.
 
 Durante un instante, todo fue blanco.
 
----
+***
 
 Apareció sentado.
 
@@ -130,7 +130,7 @@ Ren la miró de reojo.
 
 Ren no tuvo respuesta para eso.
 
----
+***
 
 En casa, Aoi veía la transmisión con la familia Aizaki.
 
@@ -196,7 +196,7 @@ Aoi apretó los puños.
 
 —Cuando vuelva, me va a oír.
 
----
+***
 
 En la Arena, una figura alienígena apareció sobre el centro de la plataforma. Era la misma de la transmisión, pero ahora su presencia tenía peso real.
 
@@ -250,7 +250,7 @@ Mika soltó un silbido bajo.
 
 —Gracias.
 
----
+***
 
 En la Arena, los alienígenas mostraron los primeros grupos de observación.
 
@@ -336,7 +336,7 @@ Ren la miró.
 
 Ren no supo si eso era un cumplido.
 
----
+***
 
 Al final de la jornada, los seleccionados fueron devueltos a sus hogares.
 

@@ -44,7 +44,7 @@ Solo el zumbido del refrigerador y, muy lejos, el primer tren de la mañana.
 
 Se levantó.
 
----
+***
 
 El cielo conservaba ese azul oscuro que solo existía antes del amanecer.
 
@@ -108,7 +108,7 @@ Ren se levantó.
 
 A las 7:00 a.m., después de desayunar en casa de los Aizaki, salieron juntos.
 
----
+***
 
 Mika estaba apoyada en la esquina, con la mochila colgada de un hombro y el uniforme a medio abrochar.
 
@@ -182,7 +182,7 @@ Siguieron caminando.
 
 El cielo tenía un color de fotografía vieja, como si alguien hubiera borrado el azul durante la noche.
 
----
+***
 
 El colegio olía a cera y a nervios.
 
@@ -270,7 +270,7 @@ Aoi se quedó mirando el sitio donde había estado la mano.
 
 Ya la había visto temblar así una vez. La noche del accidente.
 
----
+***
 
 En el descanso, encontró a Haru en su mesa de siempre.
 
@@ -342,7 +342,7 @@ Al otro lado del comedor, Ren miraba la puerta de la sala de maestros.
 
 Aoi supo que él también lo había escuchado.
 
----
+***
 
 Las clases terminaron a las 4:30 p.m.
 
@@ -424,7 +424,7 @@ Desde la ventana de su cuarto, Aoi lo vio cruzar entre los edificios, saltando m
 
 Lo llamó idiota en voz baja. Sonrió.
 
----
+***
 
 A las 5:00 p.m., Mika apareció en la entrada con la excusa de devolverle un libro que nunca le había prestado.
 
@@ -432,7 +432,7 @@ Se quedaron ahí hasta que el cielo empezó a ponerse naranja.
 
 A las 6:40 p.m., Mika se fue. Aoi seguía pensando en la voz de su abuela.
 
----
+***
 
 A las 7:15 p.m., Aoi cruzó la calle.
 

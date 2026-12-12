@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 31 — La Decisión
+## Capítulo 31 - La Decisión
+
+---
 
 El anillo 1 no parecía una grada.
 
@@ -70,7 +72,7 @@ Aoi cerró las manos.
 
 —Lo sé.
 
-—No, no lo sabes. —Aoi señaló la plataforma—. El sistema te acaba de mover al centro. Te llamó “sujeto R”. Te está separando de todos. Y tú quieres ir hacia la puerta que encontró Haru.
+—No, no lo sabes. —Aoi señaló la plataforma—. El sistema te acaba de mover al centro. Te llamó "sujeto R". Te está separando de todos. Y tú quieres ir hacia la puerta que encontró Haru.
 
 —Sí.
 
@@ -126,7 +128,7 @@ Haru levantó la cabeza.
 
 —Lo sé.
 
-—Soy de los que se quedan atrás, mirando pantallas y gritando “no hagas eso”.
+—Soy de los que se quedan atrás, mirando pantallas y gritando "no hagas eso".
 
 —También lo sé.
 
@@ -286,7 +288,7 @@ Haru señaló la tablet.
 
 Ren estudió la pantalla.
 
-**“ACCESO A ZONA RESTRINGIDA: SUJETO R.”**
+**"ACCESO A ZONA RESTRINGIDA: SUJETO R."**
 
 —Odio las invitaciones —dijo.
 
@@ -330,7 +332,7 @@ Ren se acercó.
 
 —Pero lo harías.
 
-—No lo practico. —Aoi lo miró—. Pero contigo es más fácil.
+—No lo práctico. —Aoi lo miró—. Pero contigo es más fácil.
 
 Ren se quedó a su lado.
 
@@ -428,7 +430,7 @@ En el cuarto tramo, una compuerta se cerró delante de ellos. Lyra apoyó la man
 
 —L-07.
 
-**“ACCESO DENEGADO.”**
+**"ACCESO DENEGADO."**
 
 —¿Cómo? —Lyra frunció el ceño—. El sistema cambió las claves.
 

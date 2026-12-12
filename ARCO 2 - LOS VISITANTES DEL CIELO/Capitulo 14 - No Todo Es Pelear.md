@@ -40,7 +40,7 @@ Mika partió la barra y le ofreció la mitad. Ren la aceptó.
 
 —Por eso traje dos.
 
----
+***
 
 La primera prueba fue de estrategia.
 
@@ -80,7 +80,7 @@ Ren apretó los labios.
 
 —Lo sé. Por eso lo digo.
 
----
+***
 
 La segunda prueba fue emocional.
 
@@ -136,7 +136,7 @@ Tampoco abucheó.
 
 Solo hubo un silencio incómodo, como si el sistema hubiera puesto un espejo frente a todos.
 
----
+***
 
 La tercera prueba fue absurda.
 
@@ -202,7 +202,7 @@ Ren cerró los ojos.
 
 —Hoy tampoco me dejan ser público.
 
----
+***
 
 El primer gamer de la Tierra fue un chico llamado Haru Senda.
 
@@ -244,7 +244,7 @@ Yui volvió a mirar la pantalla.
 
 —Ese es mi tipo de persona.
 
----
+***
 
 En la Arena, Haru apareció frente a la interfaz táctica. Temblaba tanto que casi dejó caer los guantes de control.
 
@@ -290,7 +290,7 @@ Aoi miró la pantalla.
 
 —No lo sé. Pero algo me dice que sí.
 
----
+***
 
 La simulación comenzó.
 
@@ -332,7 +332,7 @@ Aoi miró a Ren en la transmisión. Él estaba inclinado hacia adelante, ojos fi
 
 —Ren también lo entendió —murmuró.
 
----
+***
 
 Quinta oleada.
 
@@ -380,7 +380,7 @@ Fue pequeño. Casi invisible.
 
 Pero Ren lo vio.
 
----
+***
 
 En la Arena, una pantalla apareció frente a Ren.
 
@@ -392,7 +392,7 @@ Ren retrocedió en su asiento.
 
 La pantalla añadió:
 
-"SU PATRÓN DE PREDICCIÓN COINCIDIÓ EN 87%."
+"SU PATRÓN DE PREDICCIÓN COINCIDIÓ EN 87 %."
 
 Mika lo miró como si acabara de encontrar oro.
 

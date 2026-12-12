@@ -60,7 +60,7 @@ Ren asintió.
 
 Eso no lo tranquilizaba.
 
----
+***
 
 El oponente de Mateo no fue como el anterior.
 
@@ -92,7 +92,7 @@ Takumi no apartó los ojos.
 
 —Lo es.
 
----
+***
 
 Mateo atacó bien.
 
@@ -200,7 +200,7 @@ La figura enmascarada respondió sin mirarlo.
 
 —La guerra nunca es solo combate.
 
----
+***
 
 Mateo intentó recomponerse.
 
@@ -278,7 +278,7 @@ Mika no esperaba una respuesta.
 
 Solo quería decirlo en voz alta.
 
----
+***
 
 Al volver a casa, nadie cenó mucho.
 

@@ -42,7 +42,7 @@ Mika, sentada detrás de ellos, dejó de masticar.
 
 Ren sintió que el estómago se le cerraba.
 
----
+***
 
 La figura enmascarada apareció sobre la plataforma.
 
@@ -88,7 +88,7 @@ Lyra tardó en responder.
 
 —Entonces no preguntes dos veces.
 
----
+***
 
 La prueba era simple.
 
@@ -118,7 +118,7 @@ Ren la miró.
 
 La prueba comenzó.
 
----
+***
 
 Ren se movió hacia la izquierda.
 
@@ -160,7 +160,7 @@ La pantalla añadió:
 
 "COMPATIBILIDAD: FUERA DE RANGO."
 
----
+***
 
 Arriba, en la zona intermedia, Aoi se quedó inmóvil.
 
@@ -230,7 +230,7 @@ Mika no respondió.
 
 Porque no lo sabía.
 
----
+***
 
 La prueba continuó.
 
@@ -290,7 +290,7 @@ La figura enmascarada habló:
 
 —Resultado: compatibilidad anormal. Revisión restringida.
 
----
+***
 
 En la sala del consejo, detrás de la plataforma central, tres observadores miraban una pantalla.
 
@@ -368,7 +368,7 @@ La figura enmascarada no apartó las manos de la consola.
 
 —Entonces que no lo sepa.
 
----
+***
 
 En la grada, Ren se sentó.
 
@@ -424,7 +424,7 @@ Lyra miró la pantalla.
 
 —La compatibilidad no debería ser tan alta.
 
-—¿Qué significa “fuera de rango”?
+—¿Qué significa "fuera de rango"?
 
 —Significa que no tienen una categoría para nosotros.
 
@@ -486,7 +486,7 @@ Lyra asintió.
 
 —A mí tampoco.
 
----
+***
 
 Aoi llegó al fondo antes de que terminara la jornada.
 
@@ -578,7 +578,7 @@ Lyra miró la Arena.
 
 —Yo tengo algo que revisar.
 
----
+***
 
 Esa noche, la pantalla de Ren se encendió sola.
 

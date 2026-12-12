@@ -104,7 +104,7 @@ Lyra miró el lector en blanco. Luego miró a Ren. Luego volvió a mirar el lect
 
 —Esa —dijo Lyra, señalando el lector— es la primera que me importa.
 
----
+***
 
 Al día siguiente, Lyra apareció al lado de Ren como si hubieran acordado ser amigos.
 
@@ -198,7 +198,7 @@ Mika se sentó detrás de ellos.
 
 —Perfecto. Soy el público.
 
----
+***
 
 Abajo, la Arena comenzó una nueva prueba.
 
@@ -306,7 +306,7 @@ Mika se inclinó hacia adelante.
 
 —Eso es peor.
 
----
+***
 
 Lyra lo siguió cuando terminó la prueba.
 
@@ -374,7 +374,7 @@ Lyra frunció el ceño.
 
 —Yo tampoco.
 
----
+***
 
 —¿Por qué eres diferente? —dijo Lyra.
 
@@ -424,7 +424,7 @@ Ren soltó una risa corta.
 
 —Nadie. —Lyra lo miró—. Tú lo acabas de decir.
 
----
+***
 
 Arriba, en la grada, Aoi los vio.
 
@@ -466,7 +466,7 @@ Mika no dijo nada.
 
 Porque era verdad.
 
----
+***
 
 En el fondo, Lyra se puso de pie.
 
@@ -498,7 +498,7 @@ Se giró para irse. Ren la llamó.
 
 Ella se detuvo.
 
-—¿Qué significa “lectura bloqueada”?
+—¿Qué significa "lectura bloqueada"?
 
 Lyra tardó en responder.
 

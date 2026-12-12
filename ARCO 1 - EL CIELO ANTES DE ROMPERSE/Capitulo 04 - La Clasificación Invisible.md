@@ -78,7 +78,7 @@ Todo empezó a mezclarse dentro de su cabeza como piezas de un rompecabezas que 
 
 A las **5:40 a.m.**, se rindió.
 
----
+***
 
 Bajó a la cocina.
 
@@ -116,7 +116,7 @@ Ren asintió lentamente.
 
 **Demasiado tarde para eso.**
 
----
+***
 
 En el colegio, el video ya tenía nombre: "El humano que no pelea".
 
@@ -176,7 +176,7 @@ Aoi guardó el teléfono.
 
 —Ahora medio colegio sabe el tuyo.
 
----
+***
 
 Cuando volvieron al aula, Aoi abrió otra cosa.
 
@@ -278,7 +278,7 @@ Las conversaciones murieron de golpe.
 
 Y, por primera vez, Ren agradeció que empezara la clase.
 
----
+***
 
 Por la tarde, Yui había convertido el comedor en un auténtico centro de operaciones.
 
@@ -394,7 +394,7 @@ Su rostro no cambió.
 
 Pero sus dedos se cerraron alrededor del borde de la mesa.
 
----
+***
 
 Cerca de medianoche, Ren abrió su foro privado de jugadores tácticos.
 
@@ -500,35 +500,35 @@ Nada más.
 
 Tomó el celular.
 
-**Ren:** "¿Sigues despierta?"
+**Ren:** _¿Sigues despierta?_
 
 La respuesta llegó casi al instante.
 
-**Aoi:** "Obvio. El universo decidió ponerse raro en horario nocturno."
+**Aoi:** _Obvio. El universo decidió ponerse raro en horario nocturno._
 
 Ren sonrió apenas.
 
-**Ren:** "No descargues nada raro."
+**Ren:** _No descargues nada raro._
 
-**Aoi:** "¿Ese es tu modo de decir que te preocupas?"
+**Aoi:** _¿Ese es tu modo de decir que te preocupas?_
 
-**Ren:** "Es mi modo eficiente."
+**Ren:** _Es mi modo eficiente._
 
-**Aoi:** "Eres imposible."
+**Aoi:** _Eres imposible._
 
-**Ren:** "Lo sé."
+**Ren:** _Lo sé._
 
 Pasaron unos segundos.
 
 Llegó un último mensaje.
 
-**Aoi:** "Si vuelve a pasar algo... me lo dices."
+**Aoi:** _Si vuelve a pasar algo... me lo dices._
 
-**Aoi:** "No te lo guardes."
+**Aoi:** _No te lo guardes._
 
 Ren miró una vez más la laptop apagada.
 
-**Ren:** "Te lo diré."
+**Ren:** _Te lo diré._
 
 No escribió:
 
@@ -560,7 +560,7 @@ Solo letras blancas sobre un fondo negro.
 
 **PERFIL REGISTRADO**
 
-**SINCRONIZACIÓN: 0.9 %**
+**SINCRONIZACIÓN: 0,9 %**
 
 **FASE 01 INICIADA**
 

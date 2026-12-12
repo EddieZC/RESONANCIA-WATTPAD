@@ -48,7 +48,7 @@ Aoi apartó la vista.
 
 Aoi no respondió.
 
----
+***
 
 Abajo, en el fondo de la Arena, Lyra se había convertido en una presencia permanente.
 
@@ -84,7 +84,7 @@ Mika, desde atrás, levantó una mano.
 
 —Estoy entretenida.
 
----
+***
 
 Aoi bajó hasta la zona intermedia.
 
@@ -226,7 +226,7 @@ Aoi no respondió.
 
 Pero no se fue.
 
----
+***
 
 Lyra se puso de pie.
 
@@ -322,7 +322,7 @@ Mika le dio una palmada en el hombro.
 
 —Lo es.
 
----
+***
 
 Esa tarde, Yui llamó a Aoi.
 
@@ -390,7 +390,7 @@ Aoi cerró los ojos.
 
 —Es un poco cierto.
 
----
+***
 
 Más tarde, en el fondo de la Arena, Lyra encontró a Ren solo.
 
@@ -424,7 +424,7 @@ Ren la miró.
 
 —Lo es.
 
-Ren pensó en Aoi. En la promesa del festival. En “te lo prometo”. En todas las veces que había dicho algo y había esperado que bastara.
+Ren pensó en Aoi. En la promesa del festival. En "te lo prometo". En todas las veces que había dicho algo y había esperado que bastara.
 
 —Los humanos hacemos promesas aunque no podamos controlar el futuro —dijo.
 
@@ -578,7 +578,7 @@ Aoi estaba de pie junto a la barrera, con los brazos cruzados y la vista fija en
 
 —No sé cuál es.
 
-—Entonces empieza por “no lo sé”. Es lo más honesto que tienes.
+—Entonces empieza por "no lo sé". Es lo más honesto que tienes.
 
 Ren la miró.
 

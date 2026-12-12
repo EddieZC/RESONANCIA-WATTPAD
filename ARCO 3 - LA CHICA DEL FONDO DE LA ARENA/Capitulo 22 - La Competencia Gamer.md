@@ -36,7 +36,7 @@ Yui se levantó del sofá.
 
 —En mi mundo sí.
 
----
+***
 
 Haru Senda apareció en la Arena con la misma cara de haber sido arrastrado desde su habitación.
 
@@ -66,7 +66,7 @@ Takumi, a su lado, no apartó la vista.
 
 —No era la intención.
 
----
+***
 
 Ren estaba en el fondo, con Mika y Lyra a los lados.
 
@@ -96,7 +96,7 @@ Lyra miró a Ren.
 
 —Probablemente.
 
----
+***
 
 La primera oleada fue un desastre.
 
@@ -172,7 +172,7 @@ La ruta cayó.
 
 Ren no respondió.
 
----
+***
 
 La segunda oleada cambió todo.
 
@@ -198,7 +198,7 @@ Miyako la miró.
 
 —A mí tampoco. Pero es hermoso.
 
----
+***
 
 Tercera oleada.
 
@@ -246,7 +246,7 @@ Ren se echó hacia atrás.
 
 —Yo observo. Y ya ves.
 
----
+***
 
 Cuarta oleada.
 
@@ -322,7 +322,7 @@ Miyako la abrazó.
 
 —¡Yo tampoco! ¡Pero funciona!
 
----
+***
 
 Quinta oleada.
 
@@ -372,7 +372,7 @@ La Arena quedó en silencio.
 
 Luego, la humanidad gritó.
 
----
+***
 
 La figura enmascarada habló:
 
@@ -456,7 +456,7 @@ Pero no estaba mirando a Haru.
 
 Estaba mirando a Ren.
 
----
+***
 
 En la pantalla de Ren, apareció un mensaje.
 
@@ -512,7 +512,7 @@ Ren cerró los ojos.
 
 —Perfecto.
 
-—¿Qué significa “sujeto R”? —preguntó Mika.
+—¿Qué significa "sujeto R"? —preguntó Mika.
 
 Ren no respondió.
 
@@ -574,7 +574,7 @@ Lyra miró a Ren.
 
 Se fue.
 
-Ren se quedó con la palabra “archivo” dando vueltas en la cabeza.
+Ren se quedó con la palabra "archivo" dando vueltas en la cabeza.
 
 Mika lo miró.
 

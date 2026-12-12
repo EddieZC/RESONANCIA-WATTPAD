@@ -36,7 +36,7 @@ $encoding = [System.Text.Encoding]::UTF8
 
 # --- Localizar capítulos -----------------------------------------------------
 $patronCap = 'Capitulo\s+(\d+)\s+-\s+(.+)\.md$'
-$capitulos = Get-ChildItem -Path $Raiz -Recurse -File -Filter '*.md' |
+$capítulos = Get-ChildItem -Path $Raiz -Recurse -File -Filter '*.md' |
     Where-Object { $_.FullName -notmatch '\\.obsidian' -and $_.FullName -notmatch '\\BIBLIA' -and $_.FullName -notmatch '\\_prompts' } |
     Where-Object { $_.Name -match $patronCap } |
     ForEach-Object {
@@ -49,21 +49,21 @@ $capitulos = Get-ChildItem -Path $Raiz -Recurse -File -Filter '*.md' |
         }
     } | Sort-Object Num
 
-if (-not $capitulos) { Write-Host "No se encontraron capítulos." -ForegroundColor Red; exit 2 }
+if (-not $capítulos) { Write-Host "No se encontraron capítulos." -ForegroundColor Red; exit 2 }
 
 if ($SoloArcos) {
     $arcosPedidos = $SoloArcos -split ',' | ForEach-Object { [int]$_.Trim() }
-    $capitulos = $capitulos | Where-Object { $arcosPedidos -contains $_.Arco }
+    $capítulos = $capítulos | Where-Object { $arcosPedidos -contains $_.Arco }
 }
 
 Write-Host ""
-Write-Host ("=== AUDITORÍA DE DUPLICADOS — {0} capítulos (ventana N={1}) ===" -f $capitulos.Count, $N) -ForegroundColor Cyan
+Write-Host ("=== AUDITORÍA DE DUPLICADOS — {0} capítulos (ventana N={1}) ===" -f $capítulos.Count, $N) -ForegroundColor Cyan
 Write-Host ""
 
 # --- Recolectar líneas de diálogo --------------------------------------------
 $patronLinea = '^—|^"|^\*\*[A-Z]'
 $flat = New-Object System.Collections.Generic.List[object]
-foreach ($cap in $capitulos) {
+foreach ($cap in $capítulos) {
     $lineas = Get-Content $cap.Archivo -Encoding UTF8
     for ($i = 0; $i -lt $lineas.Count; $i++) {
         $t = $lineas[$i].Trim()
@@ -99,7 +99,7 @@ foreach ($clave in $bloques.Keys) {
 }
 
 if ($errores -eq 0) {
-    Write-Host "[OK] Ningun bloque de $N+ lineas repetido entre capitulos." -ForegroundColor Green
+    Write-Host "[OK] Ningun bloque de $N+ lineas repetido entre capítulos." -ForegroundColor Green
 } else {
     Write-Host ("[!] {0} bloques duplicados." -f $errores) -ForegroundColor Red
 }
@@ -127,7 +127,7 @@ Write-Host "--- Formato ---" -ForegroundColor Cyan
 $problemas = @()
 $guiones = @()
 $sinTildes = @()
-foreach ($cap in $capitulos) {
+foreach ($cap in $capítulos) {
     $lineas = Get-Content $cap.Archivo -Encoding UTF8
     $texto  = ($lineas -join "`n")
 
@@ -155,6 +155,24 @@ foreach ($cap in $capitulos) {
     if ($texto -match '\d%') {
         $problemas += "cap.{0}: porcentaje sin espacio antes de %% (ej. '87 %%')" -f $cap.Num
     }
+    # formato de chat: **Nombre:** _texto_
+    $nChat = 0
+    for ($i = 0; $i -lt $l.Count; $i++) {
+        if ($l[$i] -match '^\*\*[^*]+:\*\*') {
+            $nChat++
+            # el mensaje debe ir en cursiva y no puede estar vacio
+            if ($l[$i] -notmatch '_\S.*_\s*$') {
+                $problemas += "cap.{0}: chat mal formado -> '{1}'" -f $cap.Num, $l[$i].Trim()
+            }
+        }
+        # lineas sueltas con formato de chat antiguo: 'Nombre:' o '**Nombre:** "texto"'
+        if ($l[$i] -match '^\s*(?:\*\*)?[A-Z\u00C0-\u00DC][\w\u00C0-\u00DC]*(?:\*\*)?\s*:\s*$' -or $l[$i] -match '^\*\*[^*]+:\*\*\s+"') {
+            if ($l[$i] -notmatch '^\*\*[^*]+:\*\*\s+_') {
+                $problemas += "cap.{0}: chat con formato antiguo -> '{1}'" -f $cap.Num, $l[$i].Trim()
+            }
+        }
+    }
+
     # titulo: el archivo debe coincidir con el H2 (salvo acentos y mayusculas)
     $h2 = $lineas | Where-Object { $_ -match '^##\s*Cap' } | Select-Object -First 1
     if ($h2) {
@@ -174,13 +192,13 @@ foreach ($cap in $capitulos) {
 }
 
 if ($problemas.Count -eq 0) {
-    Write-Host "[OK] Formato uniforme en todos los capitulos." -ForegroundColor Green
+    Write-Host "[OK] Formato uniforme en todos los capítulos." -ForegroundColor Green
 } else {
     $problemas | ForEach-Object { Write-Host "  $_" -ForegroundColor Yellow }
 }
 
-# convencion del separador del titulo de capitulo
-if ($guiones.Count -gt 0 -and $guiones.Count -lt $capitulos.Count) {
+# convencion del separador del titulo de capítulo
+if ($guiones.Count -gt 0 -and $guiones.Count -lt $capítulos.Count) {
     $guionesTxt = ($guiones | ForEach-Object { "cap.{0}" -f $_ }) -join ', '
     Write-Host ("  [nota] separador del titulo con raya en: {0} - unificar con guion (-)" -f $guionesTxt) -ForegroundColor Yellow
 }
@@ -194,7 +212,7 @@ if ($sinTildes.Count -gt 0) {
 # --- Resumen ------------------------------------------------------------------
 Write-Host ""
 Write-Host "=== RESUMEN ===" -ForegroundColor Cyan
-Write-Host ("  Capitulos auditados : {0}" -f $capitulos.Count)
+Write-Host ("  Capitulos auditados : {0}" -f $capítulos.Count)
 Write-Host ("  Bloques duplicados  : {0}" -f $errores)
 Write-Host ("  Problemas de formato: {0}" -f $problemas.Count)
 

@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 27 — El Humano de Resonancia Anómala
+## Capítulo 27 - El Humano de Resonancia Anómala
+
+---
 
 La Fase 02 no se parecía a las anteriores.
 
@@ -108,7 +110,7 @@ Lyra no respondió.
 
 La pantalla mostró una sola línea:
 
-**“EXPEDIENTE: R-0001.”**
+**"EXPEDIENTE: R-0001."**
 
 Ren sintió que el aire se volvía más pesado.
 
@@ -122,13 +124,13 @@ Lyra lo abrió.
 
 La pantalla se llenó de datos.
 
-**“CLASIFICACIÓN: ANOMALÍA.”**
+**"CLASIFICACIÓN: ANOMALÍA."**
 
-**“RESONANCIA: BLOQUEADA.”**
+**"RESONANCIA: BLOQUEADA."**
 
-**“VINCULACIÓN: [BLOQUEADO].”**
+**"VINCULACIÓN: [BLOQUEADO]."**
 
-**“ESTADO: ACTIVO.”**
+**"ESTADO: ACTIVO."**
 
 Ren leyó las líneas una por una. Ninguna tenía sentido. Todas tenían demasiado.
 
@@ -144,7 +146,7 @@ Ren siguió bajando.
 
 Y entonces vio la fecha.
 
-**“FECHA DE REGISTRO: ANTERIOR AL NACIMIENTO DEL SUJETO. DESFASE NO EXPLICADO.”**
+**"FECHA DE REGISTRO: ANTERIOR AL NACIMIENTO DEL SUJETO. DESFASE NO EXPLICADO."**
 
 El mundo se quedó en silencio.
 
@@ -152,7 +154,7 @@ Ren leyó la fecha otra vez.
 
 Luego otra.
 
-Recordó la mañana en que su padre le había dicho que controlara la respiración antes de cualquier pelea. “El cuerpo sabe antes que la cabeza. Si no lo escuchas, te traiciona”. Ren nunca había entendido del todo esa frase. Ahora, con la fecha en la pantalla, empezaba a sospechar que su padre no hablaba solo de peleas.
+Recordó la mañana en que su padre le había dicho que controlara la respiración antes de cualquier pelea. "El cuerpo sabe antes que la cabeza. Si no lo escuchas, te traiciona". Ren nunca había entendido del todo esa frase. Ahora, con la fecha en la pantalla, empezaba a sospechar que su padre no hablaba solo de peleas.
 
 —Eso no puede ser.
 
@@ -212,7 +214,7 @@ La fecha seguía ahí.
 
 —¿Qué soy?
 
-—No tengo la respuesta. —Lyra se tocó la garganta—. El expediente dice “anomalía”. Dice que tu Resonancia está bloqueada. Dice que alguien te registró antes de que nacieras. Pero no dice por qué.
+—No tengo la respuesta. —Lyra se tocó la garganta—. El expediente dice "anomalía". Dice que tu Resonancia está bloqueada. Dice que alguien te registró antes de que nacieras. Pero no dice por qué.
 
 —¿Y tú qué crees?
 
@@ -226,13 +228,13 @@ Lyra lo observó.
 
 Ren cerró los ojos.
 
-Pensó en su padre. En “control antes que fuerza”. En la forma en que Takumi lo miraba a veces, como si supiera algo que no podía decir.
+Pensó en su padre. En "control antes que fuerza". En la forma en que Takumi lo miraba a veces, como si supiera algo que no podía decir.
 
-Pensó en su madre. En la taza con planetas. En “no te acostumbres a cargar las cosas tú solo”.
+Pensó en su madre. En la taza con planetas. En "no te acostumbres a cargar las cosas tú solo".
 
 Pensó en Aoi.
 
-En todas las veces que le había dicho “mentira” y había acertado.
+En todas las veces que le había dicho "mentira" y había acertado.
 
 —¿Por qué me lo estás diciendo ahora? —preguntó.
 
@@ -412,7 +414,7 @@ No encontró respuesta.
 
 Aoi se pasó una mano por el cabello.
 
-—Mi abuela dice cosas —murmuró—. Cosas que no entiendo. “El chico del último asiento”. “La puerta que no es una puerta”. —Levantó la vista—. Creí que era la enfermedad. Pero cada vez que dice algo, algo pasa.
+—Mi abuela dice cosas —murmuró—. Cosas que no entiendo. "El chico del último asiento". "La puerta que no es una puerta". —Levantó la vista—. Creí que era la enfermedad. Pero cada vez que dice algo, algo pasa.
 
 Ren sintió un escalofrío.
 
@@ -500,7 +502,7 @@ Luego, por un instante, roja.
 
 La pantalla frente a ellos mostró una línea:
 
-**“VINCULACIÓN: [BLOQUEADO].”**
+**"VINCULACIÓN: [BLOQUEADO]."**
 
 La voz neutra tardó un segundo en continuar.
 
@@ -524,7 +526,7 @@ El símbolo del expediente apareció en el centro, más grande, más nítido.
 
 Y debajo, una frase:
 
-**“EL SUJETO NO FUE CREADO. FUE ESPERADO.”**
+**"EL SUJETO NO FUE CREADO. FUE ESPERADO."**
 
 Ren leyó la frase dos veces.
 

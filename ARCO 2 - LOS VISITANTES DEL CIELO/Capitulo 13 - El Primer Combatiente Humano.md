@@ -54,7 +54,7 @@ Mika movía la pierna sin parar. Sonreía, pero sus dedos jugueteaban con el bor
 
 Ren casi sonrió.
 
----
+***
 
 La figura enmascarada apareció en el centro de la plataforma.
 
@@ -98,7 +98,7 @@ El círculo era una plataforma de luz de treinta metros, a la misma altura que l
 
 Ren se inclinó sin querer.
 
----
+***
 
 Frente a Daichi apareció su oponente.
 
@@ -228,7 +228,7 @@ Ren no respondió.
 
 En la Arena, Daichi volvió a levantarse.
 
----
+***
 
 El combate duró tres minutos.
 
@@ -332,7 +332,7 @@ Su estómago se hundió.
 
 Pero nadie en la Tierra podía ordenar nada todavía.
 
----
+***
 
 Esa noche, la familia cenó en silencio.
 

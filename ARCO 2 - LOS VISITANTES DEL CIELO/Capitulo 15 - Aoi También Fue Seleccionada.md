@@ -60,7 +60,7 @@ Pensó que era una tontería.
 
 Luego pensó que quizá no.
 
----
+***
 
 Ren cruzó la sala tan rápido que casi tropezó con la mesa.
 
@@ -116,7 +116,7 @@ Aoi pensó en su madre. Seguía en el hospital con su abuela. No podía llamarla
 
 Se guardó el llavero del gato en el bolsillo. No sabía por qué. No servía de nada. Pero lo hizo.
 
----
+***
 
 A las 8:00, la luz bajó sobre ella.
 
@@ -158,7 +158,7 @@ La luz la cubrió.
 
 Y desapareció.
 
----
+***
 
 Aoi apareció en la Arena, no cerca del centro como Ren, sino en una zona lateral de luz azul.
 
@@ -220,7 +220,7 @@ Aoi miró la plataforma central. Desde allí no parecía un estadio.
 
 Parecía una boca.
 
----
+***
 
 La prueba emocional comenzó con tres participantes.
 
@@ -266,7 +266,7 @@ La Arena emitió un pulso azul.
 
 Aoi se quedó helada.
 
----
+***
 
 La segunda prueba fue más cruel.
 
@@ -332,7 +332,7 @@ Mika lo observó de lado.
 
 No sonó como queja.
 
----
+***
 
 Cuando los seleccionados fueron devueltos a casa, Aoi apareció en la entrada de los Aizaki y casi perdió el equilibrio.
 

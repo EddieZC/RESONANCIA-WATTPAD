@@ -2,7 +2,7 @@
     contar-palabras.ps1
     ---------------------------------------------------------------------------
     Recalcula el recuento de palabras de cada capítulo con la MISMA métrica
-    que usa `09 - Lista de capitulos vigente.md` (tokens separados por
+    que usa `09 - Lista de capítulos vigente.md` (tokens separados por
     espacios, incluyendo encabezados y marcas de formato).
 
     Devuelve:
@@ -24,7 +24,7 @@ param(
 $ErrorActionPreference = 'Stop'
 
 $patronCap = 'Capitulo\s+(\d+)\s+-\s+(.+)\.md$'
-$capitulos = Get-ChildItem -Path $Raiz -Recurse -File -Filter '*.md' |
+$capítulos = Get-ChildItem -Path $Raiz -Recurse -File -Filter '*.md' |
     Where-Object { $_.FullName -notmatch '\\.obsidian' -and $_.FullName -notmatch '\\BIBLIA' -and $_.FullName -notmatch '\\_prompts' } |
     Where-Object { $_.Name -match $patronCap } |
     ForEach-Object {
@@ -38,7 +38,7 @@ function Get-Palabras([string]$ruta) {
     return ([regex]::Matches($texto, '\S+')).Count
 }
 
-$filas = foreach ($cap in $capitulos) {
+$filas = foreach ($cap in $capítulos) {
     [pscustomobject]@{
         Num = $cap.Num
         Arco = $cap.Arco
@@ -48,7 +48,7 @@ $filas = foreach ($cap in $capitulos) {
 }
 
 Write-Host ""
-Write-Host ("=== CONTEO DE PALABRAS ({0} capitulos) ===" -f $filas.Count) -ForegroundColor Cyan
+Write-Host ("=== CONTEO DE PALABRAS ({0} capítulos) ===" -f $filas.Count) -ForegroundColor Cyan
 Write-Host ""
 Write-Host ("  {0,-4} {1,-42} {2,7}" -f 'Cap', 'Titulo', 'Palabras') -ForegroundColor DarkGray
 
@@ -69,7 +69,7 @@ foreach ($k in ($porArco.Keys | Sort-Object)) {
 Write-Host ("  {0,-8} {1,8}" -f 'TOTAL', $total) -ForegroundColor Green
 
 # --- Comparar con lo anotado en 09 --------------------------------------------
-$ruta09 = Join-Path $Raiz 'BIBLIA DE LA NOVELA\09 - Lista de capitulos vigente.md'
+$ruta09 = Join-Path $Raiz 'BIBLIA DE LA NOVELA\09 - Lista de capítulos vigente.md'
 if (Test-Path $ruta09) {
     Write-Host ""
     Write-Host "--- Desincronia con 09 ---" -ForegroundColor Cyan
@@ -90,7 +90,7 @@ if (Test-Path $ruta09) {
         Write-Host "  [OK] 09 esta sincronizado." -ForegroundColor Green
     } else {
         $desincronia | ForEach-Object { Write-Host $_ -ForegroundColor Yellow }
-        Write-Host ("  -> {0} capitulos desincronizados. Ejecuta con -Actualizar09 para regenerar la tabla." -f $desincronia.Count) -ForegroundColor Yellow
+        Write-Host ("  -> {0} capítulos desincronizados. Ejecuta con -Actualizar09 para regenerar la tabla." -f $desincronia.Count) -ForegroundColor Yellow
     }
 }
 

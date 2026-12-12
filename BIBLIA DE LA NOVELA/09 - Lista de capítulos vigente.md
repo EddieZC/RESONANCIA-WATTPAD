@@ -3,7 +3,7 @@
 Esta lista refleja la numeración real de los archivos después de reestructurar
 los arcos 1–4 y preparar los prompts de los arcos 5–10. El resumen narrativo
 por arco está en `05 - Resumen de arcos.md` y el detalle capítulo por capítulo
-en `06 - Indice de capitulos.md`.
+en `06 - Índice de capítulos.md`.
 
 ## Arco 1 — El Cielo Antes de Romperse (1–9)
 
@@ -16,10 +16,10 @@ en `06 - Indice de capitulos.md`.
 | 5 | Lo Que Nunca Pudimos Decir | 1.541 | La mudanza y la confesión interrumpida. |
 | 6 | Señales Sobre la Luna | 1.144 | Los pulsos lunares y la cuenta regresiva. |
 | 7 | El Día Más Normal del Mundo | 1.497 | Última calma, festival y promesa. |
-| 8 | Algo Se Está Acercando | 1.601 | Crisis global y mudanza congelada. |
+| 8 | Algo Se Está Acercando | 1.598 | Crisis global y mudanza congelada. |
 | 9 | El Cielo Se Rompió | 1.156 | Llegan las naves; “EVALUACIÓN APROBADA”. |
 
-**Total del arco:** 14.085 palabras.
+**Total del arco:** 14.082 palabras.
 
 ## Arco 2 — Los Visitantes del Cielo (10–16)
 
@@ -29,18 +29,18 @@ en `06 - Indice de capitulos.md`.
 | 11 | La Clasificación del Planeta Tierra | 1.156 | La Tierra como civilización emergente. |
 | 12 | Error de Selección | 1.304 | Ren en proximidad nivel 2; Mika seleccionada. |
 | 13 | El Primer Combatiente Humano | 1.391 | Daichi pierde por no saber detenerse. |
-| 14 | No Todo Es Pelear | 1.268 | Haru gana; el patrón de Ren al 87 %. |
+| 14 | No Todo Es Pelear | 1.269 | Haru gana; el patrón de Ren al 87 %. |
 | 15 | Aoi También Fue Seleccionada | 1.136 | La prueba de lectura emocional de Aoi. |
 | 16 | La Derrota que Duele de Verdad | 1.298 | Mateo cae por amor; “COMPATIBILIDAD”. |
 
-**Total del arco:** 8.868 palabras.
+**Total del arco:** 8.869 palabras.
 
 ## Arco 3 — La Chica del Fondo de la Arena (17–24)
 
 | # | Título | Palabras | Función |
 |---|---|---:|---|
 | 17 | El Asiento Más Lejano | 1.687 | Ren conoce a Lyra en el último asiento. |
-| 18 | La Chica Que No Sabía Fumar | 1.520 | Lyra, el cigarrillo y “finges ser débil”. |
+| 18 | La Chica Que No Sabía Fumar | 1.516 | Lyra, el cigarrillo y “finges ser débil”. |
 | 19 | Por Qué Eres Diferente | 1.701 | La lectura bloqueada y “alguien te escondió”. |
 | 20 | Celos Innecesarios | 1.511 | Los celos de Aoi y la soledad de Lyra. |
 | 21 | El Humano Más Cobarde | 1.549 | Ren rescata a Tomo; “evasión activa”. |
@@ -48,29 +48,29 @@ en `06 - Indice de capitulos.md`.
 | 23 | Compatibilidad Anormal | 1.604 | Ren y Lyra: 97–99 %; el consejo debate. |
 | 24 | Expediente Restringido | 1.424 | Lyra encuentra R-0001 y la advertencia. |
 
-**Total del arco:** 12.490 palabras.
+**Total del arco:** 12.486 palabras.
 
-**Total de los arcos 1-3:** 35.443 palabras.
+**Total de los arcos 1-3:** 35.437 palabras.
 
 ## Arco 4 — El Meteorito de la Luna (25–32)
 
-**Estado:** Arco 4 completo (8 capítulos, 25–32). Los prompts están en
-`ARCO 4 - EL METEORITO DE LA LUNA/_prompts/`.
+**Estado:** Arco 4 completo (8 capítulos, 25–32). Los prompts ya ejecutados
+quedan en `ARCO 4 - EL METEORITO DE LA LUNA/_prompts/ejecutados/`.
 
 | # | Título | Palabras | Función |
 |---|---|---:|---|
-| 25 | Zona Restringida | 1.961 | Lyra lleva a Ren al sector prohibido; escuchan el Proyecto Luna. |
-| 26 | El Meteorito Fantasma | 1.989 | El impacto antiguo y el núcleo que altera la Resonancia. |
-| 27 | El Humano de Resonancia Anómala | 1.967 | El expediente R-0001 y la confesión de Lyra. |
-| 28 | Quiero Llevarte a Mi Planeta | 1.897 | La oferta de Lyra, la negativa de Ren y el bloqueo. |
-| 29 | Los Que Nunca Regresaron | 2.114 | El patrón de participantes desaparecidos. |
-| 30 | El Último Asiento | 1.957 | Ren deja de esconderse; el sistema lo reubica. |
-| 31 | La Decisión | 2.322 | Ren decide investigar la Luna y se forma el grupo. |
-| 32 | La Puerta Prohibida | 2.667 | La cámara, la inscripción y el consejo lo nombra “el heredero”. |
+| 25 | Zona Restringida | 1.962 | Lyra lleva a Ren al sector prohibido; escuchan el Proyecto Luna. |
+| 26 | El Meteorito Fantasma | 1.990 | El impacto antiguo y el núcleo que altera la Resonancia. |
+| 27 | El Humano de Resonancia Anómala | 1.968 | El expediente R-0001 y la confesión de Lyra. |
+| 28 | Quiero Llevarte a Mi Planeta | 1.898 | La oferta de Lyra, la negativa de Ren y el bloqueo. |
+| 29 | Los Que Nunca Regresaron | 2.115 | El patrón de participantes desaparecidos. |
+| 30 | El Último Asiento | 1.958 | Ren deja de esconderse; el sistema lo reubica. |
+| 31 | La Decisión | 2.323 | Ren decide investigar la Luna y se forma el grupo. |
+| 32 | La Puerta Prohibida | 2.668 | La cámara, la inscripción y el consejo lo nombra “el heredero”. |
 
-**Total del arco:** 16.874 palabras.
+**Total del arco:** 16.882 palabras.
 
-**Total de los arcos 1-4:** 52.317 palabras.
+**Total de los arcos 1-4:** 52.319 palabras.
 
 ## Arco 5 — El Último Asiento (33–40)
 

@@ -5,15 +5,14 @@ RESONANCIA: El Último Asiento Frente a la Arena
 > arcos 5–10 tienen los prompts listos y están pendientes de escritura. La
 > estructura completa queda en **88 capítulos**. Este índice contiene la versión
 > vigente: los arcos 1–4 incluyen función y resumen; los arcos 5–10 listan los
-> títulos y remiten a `09 - Lista de capitulos vigente.md` y a los prompts para
+> títulos y remiten a `09 - Lista de capítulos vigente.md` y a los prompts para
 > la función detallada.
 >
-> Conteo de palabras y lista rápida: `09 - Lista de capitulos vigente.md`.
+> Conteo de palabras y lista rápida: `09 - Lista de capítulos vigente.md`.
 > Resumen por arco: `05 - Resumen de arcos.md`.
+> Bitácora por capítulo: `Registro de Continuidad/`.
 
 # SAGA 1 — EL INICIO DE LA RESONANCIA (ARCOS 1–4)
-
-# VERSIÓN VIGENTE — ARCOS 1 A 10
 
 ## ARCO 1 — EL CIELO ANTES DE ROMPERSE (1–9)
 

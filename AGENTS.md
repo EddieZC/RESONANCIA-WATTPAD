@@ -110,7 +110,7 @@ reabrir sin registrar el motivo.
   el juego de Yui sufre un glitch con la arena y una voz; Aoi ve el temblor y
   recuerda "la noche del accidente", teme que su abuela no la reconozca y Mika
   la apoya. La cronología de los caps. 1–2 y el plan del cap. 2 se integraron
-  en `05 - Resumen de arcos.md` y `06 - Indice de capitulos.md`. Mika queda
+  en `05 - Resumen de arcos.md` y `06 - Índice de capítulos.md`. Mika queda
   definida como mejor amiga de Aoi.
 - **Arco 1 (9 capítulos, 1–9):** el cap. 3 siembra el video del callejón que
   se menciona en el 4 y el 8. El cap. 4 lo desarrolla: el video circula como
@@ -138,8 +138,8 @@ reabrir sin registrar el motivo.
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.
 - **Biblia sincronizada**: `05 - Resumen de arcos.md` resume los arcos 1–4 con
-  su contenido real y los esquemas de los arcos 5–10; `06 - Indice de capitulos.md`
-  es el índice vigente y limpio, capítulo por capítulo; `09 - Lista de capitulos
+  su contenido real y los esquemas de los arcos 5–10; `06 - Índice de capítulos.md`
+  es el índice vigente y limpio, capítulo por capítulo; `09 - Lista de capítulos
   vigente.md` lista los 32 capítulos escritos y los prompts de los arcos 5–10.
 - **Arco 5 (33–40):** 8 capítulos con prompts en
   `ARCO 5 - EL ULTIMO ASIENTO/_prompts/`. Pendiente de prosa.
@@ -154,11 +154,15 @@ reabrir sin registrar el motivo.
   clímax de acción. Pendiente de prosa.
 - **Arco 10 (82–88):** 7 capítulos con prompts en `_prompts/`; es el arco más
   corto por ser el cierre reflexivo. Pendiente de prosa.
-- `08 - Guia para la Continuidad y pendientes.md` quedó actualizado al cap. 32.
-  No existe todavía la carpeta "Registro de Continuidad" que la propia biblia
-  recomienda crear.
-- Formato inconsistente entre capítulos (`###`, `#`/`##`, o texto plano) y
-  nombres de archivo sin tildes. Los capítulos usan UTF-8 con tildes.
+- `08 - Guía para la Continuidad y pendientes.md` quedó actualizado al cap. 32.
+- La carpeta `Registro de Continuidad/` ya existe: una ficha por capítulo,
+  generada con `Utilidades/generar-registro-continuidad.ps1`.
+- Formato **normalizado** en los 32 capítulos: encabezado de 3 líneas + `---`,
+  separadores de escena con `***`, comillas rectas, chat en `**Nombre:** _texto_`,
+  coma decimal, cierre `Continuará…`. La auditoría
+  (`Utilidades/auditar-duplicados.ps1`) da **0 problemas de formato y 0 bloques
+  de diálogo duplicados**. Los nombres de archivo de los capítulos y de la
+  biblia llevan tildes.
 
 - **Revisión de continuidad de los prompts 5–10:** se corrigieron las
   revelaciones repetidas (el Arco 6 ya no repite el propósito revelado en el

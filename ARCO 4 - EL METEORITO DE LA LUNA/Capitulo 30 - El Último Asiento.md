@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 30 — El Último Asiento
+## Capítulo 30 - El Último Asiento
+
+---
 
 El último asiento seguía ahí.
 
@@ -16,7 +18,7 @@ Ren se sentó en el mismo sitio de siempre. La última fila, junto al borde, don
 
 Y nadie lo veía a él.
 
-El primer día de preparatoria, el profesor había dicho: “Siéntense donde quieran, pero no se acostumbren”. Ren había caminado hasta el fondo sin dudar. No porque quisiera estar solo. Porque desde ahí podía ver la puerta, la ventana y a todas las personas que entraban. Podía medirlas antes de que lo midieran a él.
+El primer día de preparatoria, el profesor había dicho: "Siéntense donde quieran, pero no se acostumbren". Ren había caminado hasta el fondo sin dudar. No porque quisiera estar solo. Porque desde ahí podía ver la puerta, la ventana y a todas las personas que entraban. Podía medirlas antes de que lo midieran a él.
 
 El asiento emitió una línea azul.
 
@@ -270,7 +272,7 @@ No eran héroes.
 
 Eran su gente.
 
-Ren pensó en la primera vez que Mika le había hablado en la Arena. En Haru preguntando por el tutorial. En Aoi entrando por la ventana. En Lyra diciéndole “finges ser débil”. Ninguno de ellos estaba ahí por casualidad. O quizá sí. Quizá la casualidad era solo otra forma de llamar a algo que todavía no entendía.
+Ren pensó en la primera vez que Mika le había hablado en la Arena. En Haru preguntando por el tutorial. En Aoi entrando por la ventana. En Lyra diciéndole "finges ser débil". Ninguno de ellos estaba ahí por casualidad. O quizá sí. Quizá la casualidad era solo otra forma de llamar a algo que todavía no entendía.
 
 Ren pensó en todas las veces que había desaparecido sin decir nada. En las veces que Aoi lo esperó. En las que Mika inventó una excusa. En las que Haru se quedó despierto. No solo se había escondido del sistema. Se había escondido de ellos.
 
@@ -372,7 +374,7 @@ Y él estaba en el centro.
 
 La pantalla frente a él se encendió una última vez.
 
-**“BIENVENIDO AL CENTRO, SUJETO R.”**
+**"BIENVENIDO AL CENTRO, SUJETO R."**
 
 Ren apretó los puños.
 

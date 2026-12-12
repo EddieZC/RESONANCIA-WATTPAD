@@ -24,8 +24,8 @@
 > sin registrarlo en `08` §8.
 >
 > La lista detallada, capítulo por capítulo, está en
-> `06 - Indice de capitulos.md`. El conteo de palabras está en
-> `09 - Lista de capitulos vigente.md`.
+> `06 - Índice de capítulos.md`. El conteo de palabras está en
+> `09 - Lista de capítulos vigente.md`.
 
 ---
 

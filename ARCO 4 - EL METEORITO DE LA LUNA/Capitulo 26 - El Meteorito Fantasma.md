@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 26 — El Meteorito Fantasma
+## Capítulo 26 - El Meteorito Fantasma
+
+---
 
 Ren no durmió.
 
@@ -94,7 +96,7 @@ Ren sintió un escalofrío.
 
 Lyra sopló el polvo de la pantalla y tecleó algo. La consola emitió un pitido.
 
-—Los registros oficiales están limpios. Demasiado limpios. Cada vez que alguien pregunta por el Proyecto Luna, la respuesta es “información no disponible”.
+—Los registros oficiales están limpios. Demasiado limpios. Cada vez que alguien pregunta por el Proyecto Luna, la respuesta es "información no disponible".
 
 —¿Y aquí?
 
@@ -106,7 +108,7 @@ Una lista de archivos apareció frente a ellos. Nombres, fechas, coordenadas. To
 
 Lyra bajó por la lista.
 
-—Busca “impacto lunar”.
+—Busca "impacto lunar".
 
 Ren señaló una entrada.
 
@@ -208,11 +210,11 @@ Lyra no se rió.
 
 La consola mostró una serie de datos.
 
-**“NÚCLEO DE RESONANCIA PRIMARIA.”**
+**"NÚCLEO DE RESONANCIA PRIMARIA."**
 
-**“CAPACIDAD: AMPLIFICAR. ALTERAR. BLOQUEAR.”**
+**"CAPACIDAD: AMPLIFICAR. ALTERAR. BLOQUEAR."**
 
-**“ESTADO: ACTIVO.”**
+**"ESTADO: ACTIVO."**
 
 Ren leyó la última línea dos veces.
 
@@ -342,9 +344,9 @@ Lyra se giró.
 
 La pantalla parpadeó.
 
-**“ACCESO NO AUTORIZADO.”**
+**"ACCESO NO AUTORIZADO."**
 
-**“PROTOCOLO DE PURGA EN 30 SEGUNDOS.”**
+**"PROTOCOLO DE PURGA EN 30 SEGUNDOS."**
 
 —¿Purga? —preguntó Ren.
 
@@ -366,29 +368,29 @@ Ren buscó un botón de descarga. Lo encontró. Lo pulsó.
 
 Una barra de progreso apareció en la pantalla.
 
-**“12 %.”**
+**"12 %."**
 
 —Más rápido —dijo Lyra.
 
-**“27 %.”**
+**"27 %."**
 
 La puerta de la sala emitió un zumbido.
 
 —Más rápido.
 
-**“54 %.”**
+**"54 %."**
 
 —Ren.
 
-**“78 %.”**
+**"78 %."**
 
 La pantalla parpadeó.
 
-**“89 %.”**
+**"89 %."**
 
 La puerta empezó a abrirse.
 
-**“100 %.”**
+**"100 %."**
 
 Lyra arrancó un pequeño cristal de la consola y lo guardó en el bolsillo.
 
@@ -404,7 +406,7 @@ Había una pantalla.
 
 Una sola pantalla, flotando en el pasillo, con una línea de texto:
 
-**“SUJETO R — RASTREO ACTIVO.”**
+**"SUJETO R — RASTREO ACTIVO."**
 
 Al final del pasillo, una figura blanca se separó de la pared. No tenía rostro. Solo una línea azul donde deberían estar los ojos.
 
@@ -516,7 +518,7 @@ No era Aoi.
 
 La pantalla se encendió sola.
 
-**“SINCRONIZACIÓN: 2.3 %.”**
+**"SINCRONIZACIÓN: 2,3 %."**
 
 Ren estudió el número.
 
@@ -534,7 +536,7 @@ En algún lugar detrás de ella, algo emitió un pulso.
 
 Las pantallas de la Arena parpadearon.
 
-**“FASE 02 INICIADA.”**
+**"FASE 02 INICIADA."**
 
 Las gradas empezaron a vaciarse. Los seleccionados fueron conducidos a sus zonas. La Arena se preparaba para algo que no aparecía en el horario.
 

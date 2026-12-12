@@ -66,7 +66,7 @@ Ren miró su teléfono. La tabla I.R. había vuelto a aparecer. En la última fi
 
 La guardó antes de que Aoi lo viera.
 
----
+***
 
 El director canceló el resto de las actividades por "razones de seguridad y calma institucional".
 
@@ -168,7 +168,7 @@ Aoi lo miró. Por un segundo, el miedo pareció más pequeño.
 
 —Sí —dijo—. Yo lo digo.
 
----
+***
 
 En casa, Takumi llegó tarde y con la camisa arrugada, algo rarísimo en él.
 
@@ -258,7 +258,7 @@ Takumi cerró los ojos un segundo.
 
 Yui asintió, sin discutir por primera vez en su vida.
 
----
+***
 
 A medianoche, Ren recibió un mensaje de Aoi.
 
@@ -326,7 +326,7 @@ Aoi tardó en responder.
 
 En su bolsillo, el teléfono volvió a iluminarse.
 
-**SINCRONIZACIÓN: 1.4 %**
+**SINCRONIZACIÓN: 1,4 %**
 
 Ren no lo miró.
 
