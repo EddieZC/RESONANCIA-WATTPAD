@@ -1,4 +1,4 @@
-RESONANCIA: El Ultimo Asiento Frente a la Arena
+RESONANCIA: El Último Asiento Frente a la Arena
 CONCEPTO GENERAL Y TONO
 
 Premisa:
@@ -8,7 +8,7 @@ La evaluación ocurre en una estructura llamada la Arena, donde humanos y alien�
 
 Con el tiempo, se revela que la Tierra no era el verdadero objetivo: la Luna guarda un meteorito antiguo, el Corazón del Meteorito, capaz de amplificar la Resonancia y cambiar el equilibrio entre civilizaciones.
 
-Genero:
+Género:
 - Ciencia ficción anime.
 - Romance lento.
 - Drama adolescente estilo Wattpad.
@@ -36,7 +36,7 @@ Estilo de narración:
 - Tercera persona centrada principalmente en Ren.
 - Frases cortas para impacto emocional.
 - Diálogos con humor natural.
-- Cierres de capitulo con gancho.
+- Cierres de capítulo con gancho.
 - Mantener sensación anime: gestos claros, silencios cargados, miradas, interrupciones dramáticas y comedia en momentos tensos.
 
 No hacer:

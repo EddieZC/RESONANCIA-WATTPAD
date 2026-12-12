@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 29 — Los Que Nunca Regresaron
+## Capítulo 29 - Los Que Nunca Regresaron
+
+---
 
 Haru Senda no quería estar ahí.
 
@@ -12,7 +14,7 @@ Eso quedó claro desde el primer minuto, cuando Ren lo encontró en la sala de t
 
 —Técnicamente.
 
-—Me gusta la parte de “técnicamente”.
+—Me gusta la parte de "técnicamente".
 
 Se sentó frente a la consola con la misma cara de quien acepta una misión suicida en un videojuego: consciente del riesgo, incapaz de resistirse.
 
@@ -40,7 +42,7 @@ Haru lo miró.
 
 —Ren.
 
-—¿Sí?
+—¿Qué?
 
 —Si esto sale mal, quiero que conste que fue idea tuya.
 
@@ -96,19 +98,43 @@ Nombres. Fechas. Niveles de Resonancia. Estados.
 
 Ren leyó la primera entrada.
 
-**“SUJETO 004 — RESONANCIA: ALTA — ESTADO: REINTEGRADO.”**
+**"SUJETO 004 — RESONANCIA: ALTA — ESTADO: REINTEGRADO."**
 
 Leyó la segunda.
 
-**“SUJETO 011 — RESONANCIA: ALTA — ESTADO: SIN CONTINUIDAD.”**
+**"SUJETO 011 — RESONANCIA: ALTA — ESTADO: SIN CONTINUIDAD."**
 
 La tercera.
 
-**“SUJETO 027 — RESONANCIA: ANÓMALA — ESTADO: ARCHIVADO.”**
+**"SUJETO 027 — RESONANCIA: ANÓMALA — ESTADO: ARCHIVADO."**
 
 Ren siguió bajando.
 
-Algunos nombres tenían edades. Un niño de nueve años con Resonancia alta. Una mujer de cuarenta y dos que había salvado a tres compañeros. Un hombre que había predicho el resultado de una prueba antes de que empezara. Todos desaparecidos. Todos con la misma etiqueta.
+Una entrada tenía nueve años.
+
+**"SUJETO 088 — EDAD: 9 — RESONANCIA: ALTA — ESTADO: ARCHIVADO."**
+
+Debajo, una nota que no estaba en las demás:
+
+**"NOTA: el sujeto no debía completar la evaluación. La completó. Registrar incidencia."**
+
+Ren se quedó mirando la línea.
+
+—Nueve años —dijo Mika.
+
+—Nueve años.
+
+—¿Y qué le hicieron?
+
+Haru no respondió. Estaba mirando la misma nota.
+
+—Lo archivaron —dijo al fin—. Lo guardaron. Como una pieza que todavía no sabes dónde colocar.
+
+—No es una pieza.
+
+—Es lo que pone el archivo.
+
+Ren siguió bajando.
 
 Había cientos de entradas.
 
@@ -126,7 +152,7 @@ Ren sintió que el estómago se le cerraba.
 
 —¿Todos desaparecieron?
 
-—No exactamente. —Haru señaló las etiquetas—. “Reintegrado” no significa muerto. Significa que el sistema lo absorbió. “Sin continuidad” significa que lo borraron. “Archivado” significa que lo guardaron para estudiarlo.
+—No exactamente. —Haru señaló las etiquetas—. "Reintegrado" no significa muerto. Significa que el sistema lo absorbió. "Sin continuidad" significa que lo borraron. "Archivado" significa que lo guardaron para estudiarlo.
 
 —¿Cómo sabes eso?
 
@@ -266,7 +292,7 @@ Haru se giró.
 
 Mika señaló la pantalla.
 
-—Los nombres cambian. Las fechas no. —Se inclinó—. Mirá. Todos los registros tienen un intervalo de... ¿cuánto es eso? ¿Doce años?
+—Los nombres cambian. Las fechas no. —Se inclinó—. Mira. Todos los registros tienen un intervalo de... ¿cuánto es eso? ¿Doce años?
 
 Haru tecleó.
 
@@ -328,7 +354,7 @@ La de hoy.
 
 Y un estado.
 
-**“PENDIENTE.”**
+**"PENDIENTE."**
 
 Haru lo leyó dos veces.
 
@@ -346,7 +372,7 @@ Luego Aoi se levantó.
 
 —No.
 
-—Aoi.
+—Aoi, espera.
 
 —No. —Ella lo miró—. No vas a ser otro nombre en esa lista.
 
@@ -388,11 +414,11 @@ La pantalla mostró un texto.
 
 La traducción apareció debajo, línea por línea.
 
-**“EL PRIMERO NO REGRESÓ.”**
+**"EL PRIMERO NO REGRESÓ."**
 
-**“EL SEGUNDO TAMPOCO.”**
+**"EL SEGUNDO TAMPOCO."**
 
-**“EL TERCERO ESTÁ EN CAMINO.”**
+**"EL TERCERO ESTÁ EN CAMINO."**
 
 Ren sintió que el pecho le ardía.
 
@@ -418,7 +444,7 @@ Ren la miró.
 
 —No puedo prometerte eso.
 
-—Entonces lo sabremos juntos.
+—Entonces nos enteramos por el camino.
 
 La frase quedó entre ellos, pequeña y terca.
 
@@ -436,19 +462,19 @@ Haru se inclinó.
 
 —¿Cuánto tiempo tenemos?
 
-—Depende.
+—Ninguno.
 
-—¿De qué?
+—¿Por qué?
 
-—De lo rápido que sea el sistema.
+—Porque no hay cuenta atrás.
 
 La pantalla parpadeó.
 
 Rojo.
 
-**“ACCESO A REGISTROS HISTÓRICOS: NO AUTORIZADO.”**
+**"ACCESO A REGISTROS HISTÓRICOS: NO AUTORIZADO."**
 
-**“PURGA EN 20 SEGUNDOS.”**
+**"PURGA INICIADA."**
 
 —Mierda —dijo Haru.
 
@@ -456,25 +482,15 @@ Rojo.
 
 —Ahora no.
 
-Haru tecleó como si le fuera la vida en ello. Mika empezó a contar.
+Haru tecleó como si le fuera la vida en ello. El pasillo no cambió.
 
-—Diecinueve. Dieciocho. Diecisiete...
+—Están limpiando —dijo—. Las huellas, el registro, la caché. Y de paso, a nosotros.
 
-—¡No me distraigas!
+Las luces se apagaron una a una, sin prisa, como si nadie tuviera prisa.
 
-—¡Te estoy dando ritmo!
+Ren se puso en pie.
 
-La puerta se bloqueó.
-
-Ren se levantó.
-
-—¿Puedes abrirla?
-
-—Estoy un poco ocupado intentando que no nos borren.
-
-—Haru.
-
-—¡Sí, puedo abrirla! —Haru tecleó una última vez—. Pero tenemos que salir ahora.
+—Por aquí. Ya.
 
 La pantalla se apagó.
 
@@ -482,7 +498,7 @@ Luego se encendió sola.
 
 Una línea de texto apareció en el centro.
 
-**“TE ESTÁBAMOS ESPERANDO.”**
+**"TE ESTÁBAMOS ESPERANDO."**
 
 Ren se quedó inmóvil.
 
@@ -506,7 +522,7 @@ Bajaron por una escalera de servicio, cruzaron un pasillo lleno de tuberías y s
 
 ***
 
-Salieron por un pasillo de servicio, bajaron dos niveles y se detuvieron junto a una ventana que daba al exterior de la Arena.
+Salieron por un pasillo de servicio, bajaron dos pisos y se detuvieron junto a una ventana que daba al exterior de la Arena.
 
 Nadie los seguía.
 
@@ -528,7 +544,7 @@ Aoi no se rió.
 
 Miraba a Ren.
 
-—¿Qué significa “el tercero está en camino”?
+—¿Qué significa "el tercero está en camino"?
 
 Ren miró por la ventana.
 
@@ -536,9 +552,7 @@ La Luna seguía ahí.
 
 —No lo sé.
 
-—Ren.
-
-—No tengo la respuesta. —La miró—. Pero el primer registro es anterior a la Tierra. El segundo también. Y el tercero...
+—Pero hay una cosa que sí sé. —La miró—. El primer registro es anterior a la Tierra. El segundo también. Y el tercero...
 
 —Eres tú.
 
@@ -590,7 +604,7 @@ Ren se giró.
 
 Haru levantó el lector.
 
-—El primer registro no dice “muerto”. Dice “no regresó”. —Sonrió sin humor—. Eso significa que alguien cree que todavía puede volver.
+—El primer registro no dice "muerto". Dice "no regresó". —Sonrió sin humor—. Eso significa que alguien cree que todavía puede volver.
 
 Haru miró el lector. La pantalla estaba agrietada, pero seguía encendida.
 
@@ -600,23 +614,23 @@ Haru miró el lector. La pantalla estaba agrietada, pero seguía encendida.
 
 —Todavía.
 
-Ren recorrió la lista. La palabra “no regresó” se le quedó pegada como una astilla. No era una derrota. Era una puerta abierta.
+Ren recorrió la lista. La palabra "no regresó" se le quedó pegada como una astilla. No era una derrota. Era una puerta abierta.
 
 Ren volvió a la pantalla.
 
 La lista seguía ahí.
 
-Ren pensó en el niño de nueve años. En la mujer que había salvado a tres compañeros. En el hombre que predecía resultados. Todos habían tenido familias. Todos habían tenido nombres. Y la Arena los había convertido en columnas de un archivo.
+Ren pensó en el niño de nueve años. En la nota que decía que no debía haber sobrevivido. Todos habían tenido familias. Todos habían tenido nombres. Y la Arena los había convertido en columnas de un archivo.
 
 Y, al final, una línea nueva.
 
-**“SUJETO R — TERCER REGISTRO CONFIRMADO.”**
+**"SUJETO R — TERCER REGISTRO CONFIRMADO."**
 
 La Luna emitió un pulso.
 
 Aoi apretó la mano de Ren. Mika dejó de comer. Haru cerró el lector, como si eso pudiera cerrar lo que acababan de ver.
 
-Y en algún lugar, detrás de la Arena, algo volvió a decir:
+Y en algún lugar, detrás de la Arena, algo volvió a decirlo:
 
 —Te estábamos esperando.
 

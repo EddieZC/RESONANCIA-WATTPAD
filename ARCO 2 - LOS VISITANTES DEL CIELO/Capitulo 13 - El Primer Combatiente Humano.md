@@ -10,7 +10,7 @@ El primer combatiente humano no fue Ren.
 
 Gracias a todos los dioses conocidos, desconocidos y probablemente alienígenas.
 
-Ren se repitió eso tres veces cuando apareció de nuevo en su asiento de proximidad nivel 2.
+Ren se repitió eso tres veces cuando apareció de nuevo en su asiento del anillo 2.
 
 Era domingo. El segundo día de la Arena.
 
@@ -54,7 +54,7 @@ Mika movía la pierna sin parar. Sonreía, pero sus dedos jugueteaban con el bor
 
 Ren casi sonrió.
 
----
+***
 
 La figura enmascarada apareció en el centro de la plataforma.
 
@@ -62,7 +62,7 @@ La figura enmascarada apareció en el centro de la plataforma.
 
 Un hombre de veintiséis años apareció sobre la Arena. Alto, musculoso, uniforme de policía táctica, mirada firme.
 
-Daichi Moriyama no era un héroe de película. Era policía táctico. Había pasado seis años entrando en habitaciones donde nadie quería entrar. Tenía una hermana menor y una madre que le pedía que cambiara de trabajo cada vez que lo veía en las noticias.
+Daichi Moriyama no era un héroe de película. La presentación de la Arena lo había resumido en tres líneas: policía táctico, seis años entrando en habitaciones donde nadie quería entrar, una hermana menor y una madre que le pedía que cambiara de trabajo cada vez que lo veía en las noticias.
 
 En la pantalla, su madre estaba en primera fila, con las manos apretadas sobre el regazo.
 
@@ -94,9 +94,11 @@ Miyako apretó la mano de Yui.
 
 En la Arena, Daichi miró a su alrededor. No sonrió. No saludó. Solo respiró hondo, como si estuviera midiendo el aire.
 
+El círculo era una plataforma de luz de treinta metros, a la misma altura que la grada. Debajo no había suelo: solo la ciudad, veinte pisos más abajo, y un ruido de tráfico que no llegaba. Las gradas subían en curva alrededor, tan cerca que Daichi podía ver las caras de la primera fila. Y sobre él, una cúpula de luz tenue: Ren no veía ningún techo, pero el aire se veía distinto, como si alguien hubiera dibujado una esfera de cristal invisible para marcar dónde acababa el permiso.
+
 Ren se inclinó sin querer.
 
----
+***
 
 Frente a Daichi apareció su oponente.
 
@@ -109,8 +111,6 @@ Tenía forma humanoide, piel gris azulada, brazos largos y una máscara de comba
 —Reglas —dijo la figura enmascarada—: rendición, incapacidad o expulsión del círculo.
 
 Daichi respiró hondo y adoptó guardia.
-
-Ren se inclinó sin querer.
 
 Mika lo miró.
 
@@ -152,7 +152,7 @@ Luego lo deshizo con una sola torsión.
 
 Daichi cayó de lado. Se levantó antes de que la Arena terminara de vibrar.
 
-El público volvió a rugir.
+Media grada se puso de pie.
 
 Ren no.
 
@@ -228,7 +228,7 @@ Ren no respondió.
 
 En la Arena, Daichi volvió a levantarse.
 
----
+***
 
 El combate duró tres minutos.
 
@@ -274,7 +274,7 @@ Daichi miró sus manos.
 
 —Todavía no lo sé.
 
-—Lo sabemos.
+—Lo sabemos —dijo la figura enmascarada—.
 
 Ren sintió que la frase le pertenecía.
 
@@ -332,7 +332,7 @@ Su estómago se hundió.
 
 Pero nadie en la Tierra podía ordenar nada todavía.
 
----
+***
 
 Esa noche, la familia cenó en silencio.
 
@@ -382,8 +382,12 @@ Ren apretó sus dedos.
 
 Nadie dijo nada.
 
-La Arena, sobre la ciudad, brilló una vez.
+Ren seguía viendo la cabeza del alienígena inclinándose.
 
-Como si hubiera tomado nota de la conversación.
+Miyako apagó la televisión.
+
+—A dormir —dijo.
+
+Nadie discutió.
 
 Continuará…

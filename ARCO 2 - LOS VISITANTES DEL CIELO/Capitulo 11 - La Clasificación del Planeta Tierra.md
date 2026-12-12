@@ -32,7 +32,7 @@ Yui tenía los ojos pegados a la tablet.
 
 Nadie habló durante unos segundos.
 
----
+***
 
 La figura enmascarada volvió a aparecer en las pantallas.
 
@@ -82,7 +82,7 @@ Yui apretó la tablet contra el pecho.
 
 Yui no respondió.
 
----
+***
 
 El sistema apareció en pantalla.
 
@@ -110,11 +110,11 @@ Aoi también lo sintió.
 
 —Porque te conozco.
 
----
+***
 
-Al mediodía, se abrieron zonas de registro involuntario.
+Esa mañana, se abrieron zonas de registro involuntario.
 
-La frase era tan absurda que internet casi la convirtió en meme antes de entenderla.
+La frase era tan absurda que internet —que volvía a ratos, con la señal cada vez más intermitente— casi la convirtió en meme antes de entenderla.
 
 No había que inscribirse.
 
@@ -164,7 +164,7 @@ En la pantalla, el círculo blanco parpadeó una vez más.
 
 Y debajo apareció una coordenada.
 
----
+***
 
 La Arena no tocó la Tierra.
 
@@ -194,7 +194,7 @@ Takumi escuchaba desde la mesa, serio.
 
 La frase dejó la sala fría.
 
----
+***
 
 Al mediodía, el sistema explicó las posiciones.
 
@@ -240,7 +240,7 @@ Takumi tardó en responder.
 
 Era la primera vez que Ren deseaba que su padre mintiera.
 
----
+***
 
 Esa tarde, varios vecinos recibieron coordenadas.
 
@@ -284,7 +284,7 @@ Yui los alcanzó con la tablet apretada contra el pecho.
 
 Ren la miró. Por un segundo, quiso decir algo. No encontró qué.
 
----
+***
 
 Al anochecer, una columna de luz bajó desde la plataforma hasta varios puntos de la ciudad.
 

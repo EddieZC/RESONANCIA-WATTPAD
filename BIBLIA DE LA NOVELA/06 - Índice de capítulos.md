@@ -5,15 +5,14 @@ RESONANCIA: El Último Asiento Frente a la Arena
 > arcos 5–10 tienen los prompts listos y están pendientes de escritura. La
 > estructura completa queda en **88 capítulos**. Este índice contiene la versión
 > vigente: los arcos 1–4 incluyen función y resumen; los arcos 5–10 listan los
-> títulos y remiten a `09 - Lista de capitulos vigente.md` y a los prompts para
+> títulos y remiten a `09 - Lista de capítulos vigente.md` y a los prompts para
 > la función detallada.
 >
-> Conteo de palabras y lista rápida: `09 - Lista de capitulos vigente.md`.
+> Conteo de palabras y lista rápida: `09 - Lista de capítulos vigente.md`.
 > Resumen por arco: `05 - Resumen de arcos.md`.
+> Bitácora por capítulo: `Registro de Continuidad/`.
 
 # SAGA 1 — EL INICIO DE LA RESONANCIA (ARCOS 1–4)
-
-# VERSIÓN VIGENTE — ARCOS 1 A 10
 
 ## ARCO 1 — EL CIELO ANTES DE ROMPERSE (1–9)
 
@@ -241,7 +240,7 @@ Ren le dice: “No me dejes solo aquí”.
 
 **Siembra:** la lectura emocional de Aoi y la promesa de quedarse.
 
-### 16. La Primera Derrota Humana
+### 16. La Derrota que Duele de Verdad
 
 **Función:** cerrar el arco con Mateo Cruz y anunciar la siguiente fase.
 
@@ -251,6 +250,10 @@ guardia por amor y el sistema lo registra como **RENDICIÓN EMOCIONAL**. La
 transmisión se corta antes de que termine su mensaje a su hermano. La humanidad
 entiende que la Arena ataca lo que más importa. Esa noche, el teléfono de Ren
 muestra **PRÓXIMA FASE: COMPATIBILIDAD**.
+
+**Nota:** el capítulo se titula "La Derrota que Duele de Verdad" y no "La
+Primera Derrota Humana" porque la primera derrota ya ocurrió en el capítulo 13
+(Daichi). Decisión fijada en la Fase 0 de revisión.
 
 **Cierre:** **FIN DEL ARCO 2.** Aoi pregunta qué significa; Ren responde que no
 lo sabe.
@@ -337,9 +340,10 @@ pasado: también él perdió algo que no supo recuperar.
 compite contra una civilización de estrategia. Ren anticipa las jugadas desde la
 grada. El sistema marca **SU PATRÓN DE PREDICCIÓN ANTICIPÓ EL 91 % DE LAS
 JUGADAS GANADORAS**. Después aparece una etiqueta nueva: **PATRÓN DE PREDICCIÓN:
-SUJETO R**. El consejo de observadores empieza a investigar.
+SUJETO R**. Y en el foro táctico alguien escribe que el sistema no está
+evaluando a los jugadores, sino a otro.
 
-**Siembra:** el “sujeto R” y el interés del consejo.
+**Siembra:** el "sujeto R" y el interés del consejo.
 
 ### 23. Compatibilidad Anormal
 
@@ -463,11 +467,16 @@ de su escondite.
 toda la vida sentándose al final para no tener que elegir. Ren admite que no
 teme morir, sino convertirse en alguien que lastima a los demás. Mika y Haru se
 suman con comida y datos; Haru revela que el sistema lleva registrando a Ren
-desde el primer día. El asiento se ilumina: **“OBSERVADOR DETECTADO”** y
-**“REUBICACIÓN AUTORIZADA: NIVEL 1”**. La grada lo lleva al centro de la Arena.
-Al final, Haru descubre que el nivel 1 no es una grada, sino una puerta.
+desde el primer día. El asiento se ilumina: **“SUJETO R — ASIGNACIÓN DE
+ASIENTO”** y **“REUBICACIÓN AUTORIZADA: ANILLO 1”**. La grada lo lleva al
+centro de la Arena. Al final, Haru descubre que el anillo 1 no es una grada,
+sino una puerta.
 
-**Siembra:** la reubicación al nivel 1, la puerta bajo la plataforma y la frase
+**Nota:** el sistema ya no anuncia “OBSERVADOR DETECTADO” aquí. Se eliminó
+(Fase 1) porque revelaba un capítulo antes de que el cap. 32 explicase qué es
+un Observador.
+
+**Siembra:** la reubicación al anillo 1, la puerta bajo la plataforma y la frase
 “BIENVENIDO AL CENTRO, SUJETO R”.
 
 ### 31. La Decisión

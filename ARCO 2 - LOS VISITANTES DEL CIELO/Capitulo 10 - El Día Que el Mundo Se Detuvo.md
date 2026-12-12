@@ -54,7 +54,7 @@ Nadie discutió.
 
 Ni siquiera Aoi.
 
----
+***
 
 Dentro de la casa, la televisión mostraba transmisiones de todo el planeta.
 
@@ -122,7 +122,7 @@ Yui se sentó en el suelo con la tablet contra el pecho.
 
 El silencio volvió a ocupar la sala.
 
----
+***
 
 Al mediodía, el gobierno pidió permanecer en casa.
 
@@ -180,7 +180,7 @@ No supo de dónde salió esa certeza.
 
 Y eso fue lo que más miedo le dio.
 
----
+***
 
 El mensaje llegó al día siguiente.
 
@@ -252,7 +252,7 @@ Yui miró a Ren sin decir nada.
 
 Ren fingió no notarlo.
 
----
+***
 
 Horas después, las calles seguían llenas de gente sin saber si correr, rezar o grabar.
 
@@ -310,7 +310,7 @@ Aoi apoyó la cabeza contra su hombro.
 
 Yui no respondió.
 
----
+***
 
 Esa noche, una segunda línea apareció en todas las pantallas.
 

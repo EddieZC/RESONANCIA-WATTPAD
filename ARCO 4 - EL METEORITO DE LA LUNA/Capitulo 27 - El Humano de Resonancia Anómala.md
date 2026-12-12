@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 27 — El Humano de Resonancia Anómala
+## Capítulo 27 - El Humano de Resonancia Anómala
+
+---
 
 La Fase 02 no se parecía a las anteriores.
 
@@ -12,7 +14,7 @@ Solo una voz neutra que repetía nombres.
 
 —Sujeto 114. Sujeto 115. Presentarse en la cámara de sincronización.
 
-Ren estaba en el pasillo lateral, con la espalda contra la pared y el cristal de datos en el bolsillo. Lyra estaba a su lado, revisando un lector portátil que había aparecido de no sabía dónde.
+Ren estaba en el pasillo lateral, con la espalda contra la pared y el cristal de datos en el bolsillo. Lyra estaba a su lado, revisando un lector portátil que nadie sabía de dónde había salido.
 
 —¿Siempre llevas uno de esos? —preguntó Ren.
 
@@ -56,9 +58,9 @@ Ren se quedó en silencio.
 
 —Resonancia compartida. Confianza. Compatibilidad. —Lyra guardó el lector—. El sistema quiere saber qué pasa cuando dos personas resonan al mismo tiempo.
 
-—Eso suena a una prueba de Arc 3.
+—Eso suena a una de las pruebas antiguas.
 
-—Es peor. —Lyra lo miró—. En Arc 3 podíamos fingir. Aquí no.
+—Es peor. —Lyra lo miró—. En las antiguas podíamos fingir. Aquí no.
 
 Ren pensó en Aoi.
 
@@ -86,7 +88,7 @@ Luego señaló una puerta de mantenimiento.
 
 —Eso no es cómo se negocia.
 
-—Es como negocio yo.
+—Es la única forma que conozco.
 
 Entraron.
 
@@ -108,7 +110,7 @@ Lyra no respondió.
 
 La pantalla mostró una sola línea:
 
-**“EXPEDIENTE: R-0001.”**
+**"EXPEDIENTE: R-0001."**
 
 Ren sintió que el aire se volvía más pesado.
 
@@ -122,13 +124,13 @@ Lyra lo abrió.
 
 La pantalla se llenó de datos.
 
-**“CLASIFICACIÓN: ANOMALÍA.”**
+**"CLASIFICACIÓN: ANOMALÍA."**
 
-**“RESONANCIA: BLOQUEADA.”**
+**"RESONANCIA: BLOQUEADA."**
 
-**“VINCULACIÓN: [BLOQUEADO].”**
+**"VINCULACIÓN: [BLOQUEADO]."**
 
-**“ESTADO: ACTIVO.”**
+**"ESTADO: ACTIVO."**
 
 Ren leyó las líneas una por una. Ninguna tenía sentido. Todas tenían demasiado.
 
@@ -144,7 +146,7 @@ Ren siguió bajando.
 
 Y entonces vio la fecha.
 
-**“FECHA DE REGISTRO: ANTERIOR AL NACIMIENTO DEL SUJETO. DESFASE NO EXPLICADO.”**
+**"FECHA DE REGISTRO: ANTERIOR AL NACIMIENTO DEL SUJETO. DESFASE NO EXPLICADO."**
 
 El mundo se quedó en silencio.
 
@@ -152,7 +154,7 @@ Ren leyó la fecha otra vez.
 
 Luego otra.
 
-Recordó la mañana en que su padre le había dicho que controlara la respiración antes de cualquier pelea. “El cuerpo sabe antes que la cabeza. Si no lo escuchas, te traiciona”. Ren nunca había entendido del todo esa frase. Ahora, con la fecha en la pantalla, empezaba a sospechar que su padre no hablaba solo de peleas.
+Recordó la mañana en que su padre le había dicho que controlara la respiración antes de cualquier pelea. "El cuerpo sabe antes que la cabeza. Si no lo escuchas, te traiciona". Ren nunca había entendido del todo esa frase. Ahora, con la fecha en la pantalla, empezaba a sospechar que su padre no hablaba solo de peleas.
 
 —Eso no puede ser.
 
@@ -168,7 +170,7 @@ La broma cayó al suelo y se quedó ahí.
 
 Lyra tardó en responder.
 
-—Desde antes de que llegaras a la Arena.
+—Antes de que entraras aquí.
 
 Ren se apartó del lector.
 
@@ -192,7 +194,7 @@ Lyra bajó la vista.
 
 —A investigarte.
 
-—Es lo mismo.
+—Es una forma elegante de decirlo.
 
 —No. —Lyra levantó la cabeza—. Espiar es quedarse fuera. Investigar es acercarse.
 
@@ -212,7 +214,7 @@ La fecha seguía ahí.
 
 —¿Qué soy?
 
-—No tengo la respuesta. —Lyra se tocó la garganta—. El expediente dice “anomalía”. Dice que tu Resonancia está bloqueada. Dice que alguien te registró antes de que nacieras. Pero no dice por qué.
+—No tengo la respuesta. —Lyra se tocó la garganta—. El expediente dice "anomalía". Dice que tu Resonancia está bloqueada. Dice que alguien te registró antes de que nacieras. Pero no dice por qué.
 
 —¿Y tú qué crees?
 
@@ -226,13 +228,13 @@ Lyra lo observó.
 
 Ren cerró los ojos.
 
-Pensó en su padre. En “control antes que fuerza”. En la forma en que Takumi lo miraba a veces, como si supiera algo que no podía decir.
+Pensó en su padre. En "control antes que fuerza". En la forma en que Takumi lo miraba a veces, como si supiera algo que no podía decir.
 
-Pensó en su madre. En la taza con planetas. En “no te acostumbres a cargar las cosas tú solo”.
+Pensó en su madre. En la taza con planetas. En "no te acostumbres a cargar las cosas tú solo".
 
 Pensó en Aoi.
 
-En todas las veces que le había dicho “mentira” y había acertado.
+En todas las veces que le había dicho "mentira" y había acertado.
 
 —¿Por qué me lo estás diciendo ahora? —preguntó.
 
@@ -298,7 +300,7 @@ Ella no respondió.
 
 —No puedo decírtelo.
 
-—Lyra, ¿qué es?
+—¿Por qué?
 
 —Porque no es humano.
 
@@ -334,7 +336,7 @@ Ren cerró la pantalla.
 
 —¿De qué?
 
-—De la Arena.
+—De todo lo que la Arena guarda de ti.
 
 Aoi dio un paso hacia él.
 
@@ -412,7 +414,7 @@ No encontró respuesta.
 
 Aoi se pasó una mano por el cabello.
 
-—Mi abuela dice cosas —murmuró—. Cosas que no entiendo. “El chico del último asiento”. “La puerta que no es una puerta”. —Levantó la vista—. Creí que era la enfermedad. Pero cada vez que dice algo, algo pasa.
+—Mi abuela dice cosas —murmuró—. Cosas que no entiendo. "El chico del último asiento". "La puerta que no es una puerta". —Levantó la vista—. Creí que era la enfermedad. Pero cada vez que dice algo, algo pasa.
 
 Ren sintió un escalofrío.
 
@@ -500,7 +502,7 @@ Luego, por un instante, roja.
 
 La pantalla frente a ellos mostró una línea:
 
-**“VINCULACIÓN: [BLOQUEADO].”**
+**"VINCULACIÓN: [BLOQUEADO]."**
 
 La voz neutra tardó un segundo en continuar.
 
@@ -524,13 +526,13 @@ El símbolo del expediente apareció en el centro, más grande, más nítido.
 
 Y debajo, una frase:
 
-**“EL SUJETO NO FUE CREADO. FUE ESPERADO.”**
+**"EL SUJETO NO FUE CREADO. FUE ESPERADO."**
 
 Ren leyó la frase dos veces.
 
 Luego miró su mano.
 
-Por un segundo, sintió el símbolo bajo la piel, como una presión que respondía.
+Por un segundo, sintió una presión en el pecho, como si algo le respondiera.
 
 —Lyra.
 

@@ -24,7 +24,7 @@ Lo hizo sentir observado.
 
 El lunes pasó como una sala de espera. Nadie dijo nada importante. Nadie se atrevió a decirlo.
 
----
+***
 
 El lunes, a las 7:14 p.m., los perros del barrio empezaron a ladrar al mismo tiempo.
 
@@ -42,7 +42,7 @@ Ren estaba en su escritorio, con el cuaderno abierto y la misma línea escrita t
 
 La cuarta vez, cerró el cuaderno.
 
----
+***
 
 Takumi llegó antes de lo habitual, cerró ventanas y revisó cerraduras sin decir demasiado.
 
@@ -66,23 +66,19 @@ Yui bajó un poco la voz.
 
 Ren miró su celular. Mensajes en cola, casi nada salía.
 
-Escribió a Aoi:
-
-"¿Estás bien?"
+**Aoi:** _¿Estás bien?_
 
 Tardó cuatro minutos en enviarse.
 
 La respuesta llegó cinco minutos después:
 
-"Sí. Pero el aire se siente raro. Mamá sigue pendiente de la abuela. Estoy sola un rato."
+**Aoi:** _Sí. Pero el aire se siente raro. Mamá sigue pendiente de la abuela. Estoy sola un rato._
 
 Ren apretó el teléfono.
 
-"Si necesitas venir, vienes."
+**Ren:** _Si necesitas venir, vienes._
 
-Aoi respondió:
-
-"No me tientes. Tu mamá cocina mejor cuando hay crisis."
+**Aoi:** _No me tientes. Tu mamá cocina mejor cuando hay crisis._
 
 Ren sonrió apenas.
 
@@ -98,7 +94,7 @@ Yui negó con la cabeza.
 
 Nadie la contradijo.
 
----
+***
 
 A las 10:40, Ren salió al pasillo exterior.
 
@@ -120,7 +116,7 @@ Aoi bajó la mano primero.
 
 Ren esperó un segundo más antes de hacer lo mismo.
 
----
+***
 
 23:17.
 
@@ -152,7 +148,7 @@ Como si una parte de él hubiera estado esperando ese sonido toda la semana.
 
 Esa idea lo asustó más que la pantalla.
 
----
+***
 
 Un minuto después, todo volvió "a la normalidad".
 
@@ -164,13 +160,11 @@ Ren recibió un audio corto de Aoi. Solo respiración acelerada y una frase:
 
 —Si pasa algo, vienes. Promételo.
 
-Ren respondió en texto:
-
-"Tú también. Sin discutir."
+**Ren:** _Tú también. Sin discutir._
 
 Aoi envió un último mensaje antes de que la señal volviera a caer:
 
-"Por una vez estamos de acuerdo. Qué miedo."
+**Aoi:** _Por una vez estamos de acuerdo. Qué miedo._
 
 Ren soltó aire por la nariz. No era risa completa, pero era algo.
 
@@ -194,7 +188,7 @@ Miyako no dijo nada. Solo tomó la mano de su hija menor.
 
 La noche quedó demasiado silenciosa para volver a ser normal.
 
----
+***
 
 Las clases fueron canceladas antes de que amaneciera.
 
@@ -238,35 +232,31 @@ Ren no supo qué sentir. La mudanza, que hacía una semana le parecía el fin de
 
 Y aun así, algo en su pecho se aflojó.
 
----
+***
 
-Mensaje de Aoi:
+**Aoi:** _Mamá salió otra vez con mi abuela. Dice que no me preocupe, así que obviamente me preocupo._
 
-"Mamá salió otra vez con mi abuela. Dice que no me preocupe, así que obviamente me preocupo."
-
-Ren escribió:
-
-"¿Quieres venir?"
+**Ren:** _¿Quieres venir?_
 
 Aoi tardó en responder.
 
-"Todavía no. Si voy, mi casa se siente más vacía. Eso sería admitirlo."
+**Aoi:** _Todavía no. Si voy, mi casa se siente más vacía. Eso sería admitirlo._
 
 Ren entendió demasiado bien esa clase de lógica torpe.
 
 Después llegó otro mensaje.
 
-"Tengo miedo."
+**Aoi:** _Tengo miedo._
 
 Ren tecleó y borró dos veces antes de enviar:
 
-"Yo también."
+**Ren:** _Yo también._
 
 Fue una frase pequeña.
 
 Pero entre ellos pesó como una confesión.
 
----
+***
 
 A media mañana, Aoi tocó la puerta con los nudillos.
 
@@ -336,7 +326,7 @@ Aoi miró la manta. Luego a él.
 
 Aoi soltó una risa corta.
 
----
+***
 
 La mañana pasó pegada a la televisión.
 
@@ -372,7 +362,7 @@ No era una confesión.
 
 Era un refugio mínimo.
 
----
+***
 
 A las 4:22 p.m., una transmisión desde la costa captó una sombra colosal cruzando nubes sin ruido.
 
@@ -402,7 +392,7 @@ Ren miró la pantalla negra de la televisión y vio su propio reflejo: un chico 
 
 Y no sabía qué hacer con el cielo.
 
----
+***
 
 Al anochecer, el cielo tenía un tono metálico, como si una lámina invisible cubriera la ciudad.
 
@@ -452,7 +442,7 @@ Pero esta vez, pareció creerle un poco.
 
 En el bolsillo de Ren, el teléfono seguía vibrando.
 
-La pantalla decía **SINCRONIZACIÓN: 1.7 %**.
+La pantalla decía **SINCRONIZACIÓN: 1,7 %**.
 
 Nadie lo miró.
 

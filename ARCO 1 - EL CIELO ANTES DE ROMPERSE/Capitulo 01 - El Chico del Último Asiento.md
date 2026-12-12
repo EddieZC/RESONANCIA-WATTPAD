@@ -134,7 +134,7 @@ Luego, colocó una mano firme en el hombro de Ren.
 
 Era una frase que Ren había escuchado tantas veces que ya no necesitaba explicación. Pero esa mañana, por primera vez en años, sonó como una advertencia.
 
----
+***
 
 Caminaron al colegio discutiendo, como siempre. En la esquina, Mika los esperaba con la mochila colgada de un hombro y el uniforme mal abrochado.
 
@@ -226,7 +226,7 @@ Respiró. Contó hasta cuatro. La voz de su padre apareció, puntual:
 
 El profesor carraspeó. El examen continuó.
 
----
+***
 
 Al mediodía, en el comedor, un profesor entró rápidamente con el teléfono pegado al oído y se dirigió hacia la sala de maestros. Ren lo vio. Su rostro cambió. No de pánico. De reconocimiento.
 
@@ -240,7 +240,7 @@ Luego cerró la puerta.
 
 El comedor siguió bullendo como si nada. Pero Ren notó que al menos otros tres estudiantes habían escuchado lo mismo. Uno de ellos, un tercero, apagó rápidamente su celular cuando notó que lo miraban.
 
----
+***
 
 Las clases terminaron a las 4:30 p.m.
 
@@ -288,7 +288,7 @@ Su casa apareció como destino. Las 4:47 p.m. en su reloj.
 
 Llegó en tiempo récord.
 
----
+***
 
 Yui estaba en la sala con la consola, y cuando escuchó la puerta, no levantó la vista.
 
@@ -328,7 +328,7 @@ Necesitaba volver a Plata.
 
 Necesitaba... ganar.
 
----
+***
 
 A las 5:15 p.m., cuando salió, lo hizo por la puerta principal.
 
@@ -356,7 +356,7 @@ Mika la miró de reojo.
 
 Ren siguió caminando, y aun así escuchó a Aoi reírse a su espalda. Sonrió a pesar del cansancio.
 
----
+***
 
 A las 7:15 p.m., cuando el cielo empezaba a ponerse naranja-gris, Aoi cruzó a la casa Aizaki.
 
@@ -398,7 +398,7 @@ Aoi soltó una risa.
 
 Aoi se fue a la cocina, donde Miyako ya estaba preparando la cena.
 
----
+***
 
 Al anochecer, en la azotea, mirando hacia la luna, Aoi preguntó:
 
@@ -454,7 +454,7 @@ Aoi apoyó su mano sobre la de él, en la baranda.
 
 Ren no la apartó.
 
----
+***
 
 Más tarde, en su cuarto, Ren miró el teléfono.
 
@@ -480,7 +480,7 @@ Ambas luces brillaban en la oscuridad del barrio.
 
 Como dos puntos esperando que algo sucediera.
 
----
+***
 
 **Muy lejos de la Tierra.**
 

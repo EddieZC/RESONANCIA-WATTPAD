@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 32 — La Puerta Prohibida
+## Capítulo 32 - La Puerta Prohibida
+
+---
 
 La luz no era luz.
 
@@ -106,11 +108,11 @@ El sistema emitió un pitido.
 
 Y la traducción apareció en el aire, línea por línea.
 
-**“LA ARENA NUNCA FUE CREADA PARA ELEGIR AL MÁS FUERTE.”**
+**"LA ARENA NUNCA FUE CREADA PARA ELEGIR AL MÁS FUERTE."**
 
 Nadie habló.
 
-**“FUE CREADA PARA ENCONTRAR AL ÚLTIMO OBSERVADOR.”**
+**"FUE CREADA PARA ENCONTRAR AL ÚLTIMO OBSERVADOR."**
 
 La cámara quedó en quietud.
 
@@ -424,11 +426,11 @@ Lyra cerraba la fila, mirando hacia atrás cada pocos segundos.
 
 —¿Nos siguen? —preguntó Ren.
 
-—No lo sé.
+—Todavía no.
 
-—¿Eso es un no?
+—Eso no es un "no".
 
-—Es un “no lo sé”.
+—Es un "todavía no".
 
 Llegaron al conducto de mantenimiento.
 
@@ -446,7 +448,7 @@ Aoi empujó a Ren.
 
 —Tú primero.
 
-—No.
+—Ni lo pienses.
 
 —Ren.
 
@@ -468,7 +470,7 @@ Y, muy lejos, la alarma.
 
 ***
 
-Salieron al nivel -1.
+Salieron al piso -1.
 
 La Arena estaba en silencio.
 
@@ -484,7 +486,7 @@ Encendidas.
 
 Con la misma frase.
 
-**“SUJETO R — VINCULACIÓN CONFIRMADA.”**
+**"SUJETO R — VINCULACIÓN CONFIRMADA."**
 
 Ren leyó la frase.
 
@@ -496,11 +498,9 @@ Aoi lo miró.
 
 —Ren.
 
-—Estoy bien.
+—Sigo aquí.
 
-—Mientes.
-
-—Sí.
+—No te lo preguntaba.
 
 Ella le apretó la mano.
 
@@ -518,11 +518,11 @@ Aoi le tomó la mano marcada. La miró.
 
 —¿Duele?
 
-—No.
+—Un poco.
 
 —Mentira.
 
-—Sí.
+—Solo un poco.
 
 Aoi apretó los dedos.
 
@@ -568,13 +568,13 @@ Ren apretó el llavero de gato en el bolsillo.
 
 Ren miró la frase en la pantalla.
 
-—Después averiguamos qué significa “Observador”.
+—Después averiguamos qué significa "Observador".
 
 Lyra lo observó.
 
 —Ren.
 
-—¿Sí?
+—Una cosa más.
 
 —Cuando lo averigües... no dejes que te digan quién eres.
 
@@ -616,14 +616,14 @@ El representante apoyó una mano en la consola.
 
 La Luna emitió un pulso.
 
-—No es un sujeto —dijo el representante—. Es el heredero.
-
-Los observadores intercambiaron miradas. Nadie se atrevió a contradecirlo. En la pantalla, la Luna seguía brillando con un pulso rojo.
-
-Una grieta de luz apareció en su superficie. No era un cráter. Era una línea recta, perfecta, como una puerta que empezaba a abrirse.
-
 —¿Cuánto tiempo tenemos? —preguntó una voz.
 
 —Menos del que creemos —respondió el representante.
+
+—No es un sujeto —dijo el representante—. Es el heredero.
+
+Los observadores intercambiaron miradas. Nadie se atrevió a contradecirlo.
+
+En la pantalla, la Luna seguía brillando con un pulso rojo. Una grieta de luz apareció en su superficie. No era un cráter. Era una línea recta, perfecta, como una puerta que empezaba a abrirse.
 
 **FIN DEL ARCO 4.**

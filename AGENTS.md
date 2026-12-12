@@ -18,6 +18,11 @@ organizados en carpetas por arco.
   · 06 índice de capítulos · 07 guía para generar capítulos con IA ·
   08 continuidad y pendientes.
 - `ARCO 1 … ARCO 10/` → capítulos en Markdown, un archivo por capítulo.
+- `Utilidades/` → scripts de QA: `auditar-duplicados.ps1` (detecta calcos y
+  desajustes de formato) y `contar-palabras.ps1` (recuentos y sincronía con
+  `09`). Ejecutar el primero **antes** de dar por publicado un capítulo.
+- `PLAN DE REVISION E IMPLEMENTACION - ARCOS 1 A 4.md` → auditoría completa de
+  los capítulos 1–32 con 109 hallazgos y el plan de corrección por fases.
 - Imágenes PNG sueltas en la raíz (referencias visuales).
 
 ## Canon esencial
@@ -45,6 +50,33 @@ organizados en carpetas por arco.
   vínculos; siempre tiene un costo.
 - **Estructura**: 10 arcos / 88 capítulos / 4 sagas, con epílogo que abre una
   secuela en la Universidad Intergaláctica de Resonancia.
+
+## Canon congelado (Fase 0 de revisión, arcos 1–4)
+
+Decisiones tomadas y **cerradas**. El detalle está en `08` §8 y `04`. No
+reabrir sin registrar el motivo.
+
+- **Llavero**: Aoi conserva el gato y Ren la estrella desde el festival (cap. 7).
+  En el cap. 31 hay un traspaso explícito en página (Aoi le da la estrella a
+  Ren y se queda el gato).
+- **Título del cap. 16**: "La Derrota que Duele de Verdad" (la primera derrota
+  ya fue la de Daichi, cap. 13). Actualizado en `05`, `06`, `09` y en el nombre
+  del archivo.
+- **Comillas**: siempre rectas `"`. Las tipográficas `“ ”` quedan prohibidas.
+- **Chat**: un solo formato, `**Nombre:** _texto_`.
+- **Separadores**: `---` entre capítulos y tras el encabezado; `***` entre
+  escenas dentro de un capítulo. Guion corto `-` en los encabezados, nunca
+  raya.
+- **Números**: coma decimal (`0,9 %`) y siempre espacio antes de `%`.
+- **POV**: el cap. 24 es la única excepción registrada (Lyra y el consejo), y
+  queda anotado en `04` y `08`.
+- **Calendario**: Día absoluto 1 = lunes; Arena Día 1 = sábado;
+  `Arena Día N = Día absoluto N + 12`. Ver `08` §9.
+- **Plano de la Arena**: "anillo N" para las gradas (menor = más cerca del
+  centro), "piso N" para la estructura bajo las gradas. Nunca usar "nivel"
+  para las dos cosas. Ver `04` §EL PLANO DE LA ARENA.
+- **Densidad de estilo**: techos medibles en `07` (p. ej. "Como si…" ≤ 2,5
+  por capítulo; 0 bloques de diálogo de 3+ líneas repetidos).
 
 ## Reglas de escritura
 
@@ -78,7 +110,7 @@ organizados en carpetas por arco.
   el juego de Yui sufre un glitch con la arena y una voz; Aoi ve el temblor y
   recuerda "la noche del accidente", teme que su abuela no la reconozca y Mika
   la apoya. La cronología de los caps. 1–2 y el plan del cap. 2 se integraron
-  en `05 - Resumen de arcos.md` y `06 - Indice de capitulos.md`. Mika queda
+  en `05 - Resumen de arcos.md` y `06 - Índice de capítulos.md`. Mika queda
   definida como mejor amiga de Aoi.
 - **Arco 1 (9 capítulos, 1–9):** el cap. 3 siembra el video del callejón que
   se menciona en el 4 y el 8. El cap. 4 lo desarrolla: el video circula como
@@ -106,8 +138,8 @@ organizados en carpetas por arco.
   Arco 7 (49–56), Arco 8 (57–65), Arco 9 (66–81) y Arco 10 (82–88), cada uno
   en su carpeta `_prompts/`. La estructura completa queda en **88 capítulos**.
 - **Biblia sincronizada**: `05 - Resumen de arcos.md` resume los arcos 1–4 con
-  su contenido real y los esquemas de los arcos 5–10; `06 - Indice de capitulos.md`
-  es el índice vigente y limpio, capítulo por capítulo; `09 - Lista de capitulos
+  su contenido real y los esquemas de los arcos 5–10; `06 - Índice de capítulos.md`
+  es el índice vigente y limpio, capítulo por capítulo; `09 - Lista de capítulos
   vigente.md` lista los 32 capítulos escritos y los prompts de los arcos 5–10.
 - **Arco 5 (33–40):** 8 capítulos con prompts en
   `ARCO 5 - EL ULTIMO ASIENTO/_prompts/`. Pendiente de prosa.
@@ -122,11 +154,15 @@ organizados en carpetas por arco.
   clímax de acción. Pendiente de prosa.
 - **Arco 10 (82–88):** 7 capítulos con prompts en `_prompts/`; es el arco más
   corto por ser el cierre reflexivo. Pendiente de prosa.
-- `08 - Guia para la Continuidad y pendientes.md` quedó actualizado al cap. 32.
-  No existe todavía la carpeta "Registro de Continuidad" que la propia biblia
-  recomienda crear.
-- Formato inconsistente entre capítulos (`###`, `#`/`##`, o texto plano) y
-  nombres de archivo sin tildes. Los capítulos usan UTF-8 con tildes.
+- `08 - Guía para la Continuidad y pendientes.md` quedó actualizado al cap. 32.
+- La carpeta `Registro de Continuidad/` ya existe: una ficha por capítulo,
+  generada con `Utilidades/generar-registro-continuidad.ps1`.
+- Formato **normalizado** en los 32 capítulos: encabezado de 3 líneas + `---`,
+  separadores de escena con `***`, comillas rectas, chat en `**Nombre:** _texto_`,
+  coma decimal, cierre `Continuará…`. La auditoría
+  (`Utilidades/auditar-duplicados.ps1`) da **0 problemas de formato y 0 bloques
+  de diálogo duplicados**. Los nombres de archivo de los capítulos y de la
+  biblia llevan tildes.
 
 - **Revisión de continuidad de los prompts 5–10:** se corrigieron las
   revelaciones repetidas (el Arco 6 ya no repite el propósito revelado en el

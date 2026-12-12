@@ -30,7 +30,7 @@ El miércoles, a las 6:02 a.m., el barrio entero salió a la calle.
 
 Las puertas se abrieron una tras otra. La gente salió en pijama, con los teléfonos en alto, como si la pantalla pudiera explicar lo que el cielo no.
 
----
+***
 
 Ren corrió con su familia al portón.
 
@@ -52,7 +52,7 @@ Todos miraban arriba.
 
 El aire olía a metal y a lluvia que no había caído.
 
----
+***
 
 Las nubes se abrieron en franjas limpias.
 
@@ -132,9 +132,7 @@ Alguien gritó un nombre. Otro contestó. Una mujer corrió con un niño en braz
 
 Gritos. Rezos. Autos arrancando sin dirección. Personas filmando con manos temblorosas. Puertas abriéndose. Ventanas cerrándose. Nombres llamándose de una casa a otra.
 
-Takumi se puso delante de su familia por instinto.
-
-Takumi buscó la mano de Miyako. Miyako ya estaba tomando la de Yui. Nadie lo dijo, pero todos entendieron que era una cadena.
+Takumi se puso delante de su familia por instinto y buscó la mano de Miyako. Miyako ya estaba tomando la de Yui. Nadie lo dijo, pero todos entendieron que era una cadena.
 
 Miyako abrazó a Yui, que temblaba sin soltar la manga de Ren.
 
@@ -146,7 +144,7 @@ Y no había forma elegante de despedirse de él.
 
 Ren pensó en las clases, en las partidas, en las peleas evitadas, en los desayunos, en el festival. Todo parecía pertenecer a otra vida.
 
----
+***
 
 Detrás de él, una voz quebrada:
 
@@ -208,7 +206,7 @@ Nadie se atrevió a hablar. Ni siquiera los que rezaban.
 
 Durante un segundo, el mundo entero pareció contener la respiración.
 
----
+***
 
 Cuando levantó otra vez la cabeza, una línea de luz blanca cruzó el cielo de extremo a extremo.
 

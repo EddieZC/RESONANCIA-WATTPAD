@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 30 — El Último Asiento
+## Capítulo 30 - El Último Asiento
+
+---
 
 El último asiento seguía ahí.
 
@@ -16,7 +18,7 @@ Ren se sentó en el mismo sitio de siempre. La última fila, junto al borde, don
 
 Y nadie lo veía a él.
 
-El primer día de preparatoria, el profesor había dicho: “Siéntense donde quieran, pero no se acostumbren”. Ren había caminado hasta el fondo sin dudar. No porque quisiera estar solo. Porque desde ahí podía ver la puerta, la ventana y a todas las personas que entraban. Podía medirlas antes de que lo midieran a él.
+El primer día de preparatoria, el profesor había dicho: "Siéntense donde quieran, pero no se acostumbren". Ren había caminado hasta el fondo sin dudar. No porque quisiera estar solo. Porque desde ahí podía ver la puerta, la ventana y a todas las personas que entraban. Podía medirlas antes de que lo midieran a él.
 
 El asiento emitió una línea azul.
 
@@ -270,7 +272,7 @@ No eran héroes.
 
 Eran su gente.
 
-Ren pensó en la primera vez que Mika le había hablado en la Arena. En Haru preguntando por el tutorial. En Aoi entrando por la ventana. En Lyra diciéndole “finges ser débil”. Ninguno de ellos estaba ahí por casualidad. O quizá sí. Quizá la casualidad era solo otra forma de llamar a algo que todavía no entendía.
+Ren pensó en la primera vez que Mika le había hablado en la Arena. En Haru preguntando por el tutorial. En Aoi entrando por la ventana. En Lyra diciéndole "finges ser débil". Ninguno de ellos estaba ahí por casualidad. O quizá sí. Quizá la casualidad era solo otra forma de llamar a algo que todavía no entendía.
 
 Ren pensó en todas las veces que había desaparecido sin decir nada. En las veces que Aoi lo esperó. En las que Mika inventó una excusa. En las que Haru se quedó despierto. No solo se había escondido del sistema. Se había escondido de ellos.
 
@@ -306,7 +308,7 @@ La grada bajo sus pies se iluminó.
 
 Una pantalla apareció frente a Ren.
 
-**“OBSERVADOR DETECTADO.”**
+**"SUJETO R — ASIGNACIÓN DE ASIENTO."**
 
 Ren se levantó.
 
@@ -328,7 +330,7 @@ Ren sintió que el suelo se deslizaba bajo sus pies. Las gradas a su alrededor s
 
 La pantalla volvió a cambiar.
 
-**“REUBICACIÓN AUTORIZADA: NIVEL 1.”**
+**"REUBICACIÓN AUTORIZADA: ANILLO 1."**
 
 —¡Bájate! —gritó Aoi.
 
@@ -358,9 +360,9 @@ Mika corría.
 
 Él se alejaba.
 
-El asiento se detuvo en el nivel 1.
+El asiento se detuvo en el anillo 1.
 
-El nivel más cercano a la plataforma central.
+El anillo más cercano a la plataforma central.
 
 Ren bajó la vista.
 
@@ -372,17 +374,17 @@ Y él estaba en el centro.
 
 La pantalla frente a él se encendió una última vez.
 
-**“BIENVENIDO AL CENTRO, SUJETO R.”**
+**"BIENVENIDO AL CENTRO, SUJETO R."**
 
 Ren apretó los puños.
 
-Aoi llegó al borde del nivel 2, sin aliento.
+Aoi llegó al borde del anillo 2, sin aliento.
 
 —¡Ren!
 
 Él la miró.
 
-—Estoy bien.
+—Tranquila.
 
 —¡No estás bien!
 
@@ -402,7 +404,7 @@ Ren sintió que el pecho se le apretaba.
 
 Mika llegó detrás de Aoi, jadeando.
 
-—¿Ya terminó el momento? —preguntó—. Porque corrí tres niveles y necesito sentarme.
+—¿Ya terminó el momento? —preguntó—. Porque corrí tres anillos y necesito sentarme.
 
 Ren casi sonrió.
 
@@ -414,7 +416,7 @@ Haru apareció al final del pasillo, con la tablet en alto.
 
 Haru miró la pantalla.
 
-—El nivel 1 no es una grada. —Levantó la vista—. Es una puerta.
+—El anillo 1 no es una grada. —Levantó la vista—. Es una puerta.
 
 Ren bajó la vista.
 
@@ -444,6 +446,6 @@ Luego a Haru.
 
 —Vamos a averiguarlo.
 
-Aoi ya estaba corriendo hacia la escalera de servicio. Mika la siguió. Haru cerró la tablet y corrió detrás. Lyra no se movió. Miró el nivel 1, apretó los labios y desapareció por el pasillo lateral.
+Aoi ya estaba corriendo hacia la escalera de servicio. Mika la siguió. Haru cerró la tablet y corrió detrás. Lyra no se movió. Miró el anillo 1, apretó los labios y desapareció por el pasillo lateral.
 
 Continuará…

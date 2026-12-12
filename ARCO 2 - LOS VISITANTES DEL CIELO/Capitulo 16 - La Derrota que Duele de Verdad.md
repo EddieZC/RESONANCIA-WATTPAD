@@ -2,7 +2,7 @@
 
 ## ARCO 2 — LOS VISITANTES DEL CIELO
 
-## Capítulo 16 - La Primera Derrota Humana
+## Capítulo 16 - La Derrota que Duele de Verdad
 
 ---
 
@@ -60,7 +60,7 @@ Ren asintió.
 
 Eso no lo tranquilizaba.
 
----
+***
 
 El oponente de Mateo no fue como el anterior.
 
@@ -92,7 +92,7 @@ Takumi no apartó los ojos.
 
 —Lo es.
 
----
+***
 
 Mateo atacó bien.
 
@@ -106,25 +106,21 @@ La humanidad empezó a gritar.
 
 Ren no.
 
-—No lo está tocando —murmuró.
+El círculo era la misma plataforma de luz del día anterior, a la misma altura que la grada. Debajo, la ciudad. Encima, la cúpula invisible. Mateo se movía dentro del círculo como si lo conociera. El alienígena se movía como si lo conociera a él.
+
+—No lo está tocando —murmuró Ren.
 
 Mika se inclinó.
 
 —¿Qué?
 
-—Está fallando por centímetros. Siempre por centímetros.
+—Está fallando por centímetros. Siempre por centímetros. No reacciona a los golpes: reacciona a la intención que hay detrás. Cada vez que Mateo decide algo, el otro ya está en el sitio correcto.
 
 Ren vio el patrón antes que nadie.
 
-El alien no atacaba. Esperaba. Cada movimiento de Mateo era una pregunta, y el alien respondía con la respuesta correcta.
+—Está aprendiendo de él.
 
-El alien no esquivaba por reflejos. Esquivaba por lectura. Cada vez que Mateo iniciaba un movimiento, el otro ya estaba en el lugar correcto.
-
-—Está aprendiendo de él —murmuró Ren.
-
-Mika lo miró.
-
-—¿Eso es posible?
+—Eso no es posible —dijo Mika.
 
 —Todo es posible cuando tienes siglos para practicar.
 
@@ -141,8 +137,6 @@ Eso la inquietó más que cualquier gesto de violencia.
 Mateo logró acercarse.
 
 Por un segundo, pareció que el golpe conectaría.
-
-La Arena se inclinó.
 
 Miles de personas contuvieron el aire.
 
@@ -206,7 +200,7 @@ La figura enmascarada respondió sin mirarlo.
 
 —La guerra nunca es solo combate.
 
----
+***
 
 Mateo intentó recomponerse.
 
@@ -284,7 +278,7 @@ Mika no esperaba una respuesta.
 
 Solo quería decirlo en voz alta.
 
----
+***
 
 Al volver a casa, nadie cenó mucho.
 
@@ -366,7 +360,7 @@ Ren miró la Arena.
 
 —Eso no me tranquiliza.
 
-—A mí tampoco.
+—Ni a mí. Pero seguimos aquí.
 
 —¿Crees que la compatibilidad sea otra prueba? —preguntó Aoi.
 

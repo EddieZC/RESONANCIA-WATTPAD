@@ -2,9 +2,11 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 31 — La Decisión
+## Capítulo 31 - La Decisión
 
-El nivel 1 no parecía una grada.
+---
+
+El anillo 1 no parecía una grada.
 
 Parecía una sala de espera.
 
@@ -70,7 +72,7 @@ Aoi cerró las manos.
 
 —Lo sé.
 
-—No, no lo sabes. —Aoi señaló la plataforma—. El sistema te acaba de mover al centro. Te llamó “sujeto R”. Te está separando de todos. Y tú quieres ir hacia la puerta que encontró Haru.
+—No, no lo sabes. —Aoi señaló la plataforma—. El sistema te acaba de mover al centro. Te llamó "sujeto R". Te está separando de todos. Y tú quieres ir hacia la puerta que encontró Haru.
 
 —Sí.
 
@@ -126,7 +128,7 @@ Haru levantó la cabeza.
 
 —Lo sé.
 
-—Soy de los que se quedan atrás, mirando pantallas y gritando “no hagas eso”.
+—Soy de los que se quedan atrás, mirando pantallas y gritando "no hagas eso".
 
 —También lo sé.
 
@@ -140,41 +142,57 @@ Mika suspiró.
 
 —Bien. —Mika se cruzó de brazos—. ¿Cuál es el plan?
 
-Ren observó a Lyra.
+Ren miró a Lyra.
 
 —Tú conoces la Arena.
 
-—Sí.
+—Conozco la Arena. —Lyra no se movió—. No voy a llevar a nadie a ninguna parte.
 
-—¿Puedes llevarnos a la cámara?
+Aoi se giró hacia ella.
 
-—Puedo llevarlos hasta la puerta. —Lyra hizo una pausa—. No sé qué hay detrás.
+—Eso no es lo que acaba de pedir.
 
-—Suficiente.
+—Es lo que va a hacer. —Lyra sostuvo la mirada—. Hay una puerta que solo abre mi designación, y hay exactamente una persona aquí que sabe cuál es. Si sigo instrucciones, nos perdemos. Si no, llegamos.
 
-Ren observó a Haru.
+—¿Y por qué no lo dijiste antes?
 
-—Tú conoces los sistemas.
+—Porque hasta hace diez segundos no sabía si vendría.
 
-—Mejor que el sistema se conoce a sí mismo.
+Ren intervino.
 
-—Necesito que nos digas cuándo y por dónde.
+—Entonces decides tú. Pero decidlo delante. No dentro.
 
-—Puedo hacer eso.
+—Eso no puedo prometerlo.
 
-Ren observó a Mika.
+Aoi apretó los labios, pero no tornó más.
 
-—Necesito una distracción.
+—¿Y tú? —le dijo a Haru—. Tú te escondes detrás de la pantalla.
 
-Mika sonrió.
+—Me escondo detrás de lo que funciona. —Haru no levantó la vista—. Conozco los sistemas, pero no conozco esa puerta. Si me mandas delante, no sabré volver. Déjame dentro y haz de mí tus ojos.
 
-—Eso sí que es mi especialidad.
+—Eso no es un plan. Es un puesto.
 
-Ren observó a Aoi.
+—Es lo único que sé hacer.
 
-—Y necesito que me digas cuándo algo está mal.
+Mika levantó una mano.
 
-Aoi lo miró.
+—Yo no tengo ni sistema ni puerta.
+
+—Tienes una cara —dijo Ren.
+
+—¿Eso es un elogio?
+
+—Es una descripción.
+
+—Da igual. Yo ya sé cuál es mi cara.
+
+Ren miró a Aoi.
+
+—Y tú. No te voy a asignar nada.
+
+—Gracias.
+
+—Pero necesito que me digas cuándo algo está mal.
 
 —Siempre está mal.
 
@@ -246,7 +264,7 @@ El plan era sencillo.
 
 Demasiado sencillo.
 
-Haru encontró un conducto de mantenimiento que bajaba desde el nivel 1 hasta el nivel -5. La puerta que había visto no era la cámara. Era la entrada. Lyra tenía acceso a las puertas intermedias con su designación. Mika provocaría una distracción en la zona de suministros para desviar a los guardias. Aoi vigilaría las reacciones del sistema y avisaría si algo cambiaba.
+Haru encontró un conducto de mantenimiento que bajaba desde el anillo 1 hasta el piso -5. La puerta que había visto no era la cámara. Era la entrada. Lyra tenía acceso a las puertas intermedias con su designación. Mika provocaría una distracción en la zona de suministros para desviar a los guardias. Aoi vigilaría las reacciones del sistema y avisaría si algo cambiaba.
 
 Ren sería el que abriría la puerta final.
 
@@ -270,7 +288,7 @@ Haru señaló la tablet.
 
 Ren estudió la pantalla.
 
-**“ACCESO A ZONA RESTRINGIDA: SUJETO R.”**
+**"ACCESO A ZONA RESTRINGIDA: SUJETO R."**
 
 —Odio las invitaciones —dijo.
 
@@ -296,7 +314,7 @@ Lyra tardó en responder.
 
 —No puedo saberlo. —Se tocó la garganta—. Pero si la cámara te lee, no va a gustarle lo que encuentre.
 
-—Eso no me tranquiliza.
+—Genial.
 
 —A mí tampoco.
 
@@ -308,13 +326,13 @@ Ella estaba al otro lado de la sala, hablando con Mika en voz baja. Mika asentí
 
 Ren se acercó.
 
-—¿Estás bien?
+—¿Quieres hablar?
 
 —No.
 
-—Gracias por la honestidad.
+—Pero lo harías.
 
-—No la practico. —Aoi lo miró—. Pero contigo es más fácil.
+—No lo práctico. —Aoi lo miró—. Pero contigo es más fácil.
 
 Ren se quedó a su lado.
 
@@ -322,7 +340,7 @@ Ren se quedó a su lado.
 
 —No.
 
-—Aoi.
+—Aoi, por favor.
 
 —No. —Ella lo miró—. Ya te dije que no quiero ser la que se queda esperando.
 
@@ -412,7 +430,7 @@ En el cuarto tramo, una compuerta se cerró delante de ellos. Lyra apoyó la man
 
 —L-07.
 
-**“ACCESO DENEGADO.”**
+**"ACCESO DENEGADO."**
 
 —¿Cómo? —Lyra frunció el ceño—. El sistema cambió las claves.
 
@@ -462,11 +480,11 @@ Ella tenía la vista fija al frente, la mandíbula apretada y las manos cerradas
 
 —Aoi.
 
-—Estoy bien.
+—No me preguntes si estoy bien.
 
-—Mientes.
+—¿Tan mal se nota?
 
-—Sí.
+—Se te nota desde que entraste.
 
 Ren casi sonrió.
 
@@ -474,9 +492,11 @@ Ren casi sonrió.
 
 Aoi lo miró.
 
-—No me des las gracias.
+—No me lo agradezcas todavía.
 
-—Todavía no.
+—¿Por qué no?
+
+—Porque todavía no sé si me quedo.
 
 —Exacto.
 
@@ -484,7 +504,7 @@ El conducto terminó en una compuerta.
 
 Haru se detuvo.
 
-—Nivel -5.
+—Piso -5.
 
 Lyra se acercó.
 
@@ -532,7 +552,7 @@ Aoi la miró.
 
 Haru soltó una risa nerviosa.
 
-—Eso es cruel.
+—Eso es una falta de respeto.
 
 —Eso es distracción.
 
@@ -544,7 +564,7 @@ Lyra abrió la compuerta.
 
 ***
 
-El pasillo del nivel -5 era distinto a todo lo que Ren había visto.
+El pasillo del piso -5 era distinto a todo lo que Ren había visto.
 
 Las paredes no eran blancas. Eran negras, con vetas de luz azul que pulsaban al ritmo de algo lejano. El aire olía a tormenta. El suelo vibraba bajo sus pies.
 
@@ -610,7 +630,7 @@ Lyra lo observó.
 
 —Ren.
 
-—¿Sí?
+—Escucha.
 
 —Si lo que hay dentro te dice algo sobre ti... no tienes que creerlo todo.
 

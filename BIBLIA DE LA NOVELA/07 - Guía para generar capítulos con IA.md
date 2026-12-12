@@ -130,8 +130,18 @@ Nunca terminar simplemente con:
 
 # LONGITUD
 
-Estos rangos reflejan el estilo Wattpad y la práctica actual de la novela.
-Los capítulos 1–32 promedian 1.600 palabras.
+Estos rangos son **referencias de ritmo**, no quotas. La longitud la decide
+la escena que hay que contar, no una cifra.
+
+> **Revisión de la Fase 0/3 (arcos 1–4):** el proyecto convirtió un mínimo
+> de 1.500 palabras en objetivo, y a partir de ahí se rellenó. El problema
+> real de los capítulos 10–16 no eran las 200–400 palabras que les faltaban:
+> era que dos capítulos contaban el mismo episodio y tres cerraban con el
+> mismo dispositivo. **Antes de alargar un capítulo, pregúntese si algo se
+> está contando dos veces.**
+
+**Regla:** un capítulo corto está bien si contiene un episodio completo. Un
+capítulo largo está mal si repite.
 
 Capítulo normal
 
@@ -178,7 +188,122 @@ La historia sigue principalmente el punto de vista de Ren.
 
 Solo cambiar de perspectiva cuando aporte algo importante.
 
+> **Única excepción registrada:** el capítulo 24 está en el POV de Lyra y del
+> consejo, porque es la única forma de que el lector vea el expediente
+> R-0001 sin que Ren esté presente. Cuando se escriba un capítulo en otro POV,
+> hay que **anotarlo en `08` §8** como excepción, igual que el cap. 24.
+
 Las descripciones deben ser visuales, como si fueran escenas de anime.
+
+---
+
+# FORMATO DEL TEXO
+
+> **Fijado en la Fase 0 de revisión de los arcos 1–4.** Estas reglas son
+> obligatorias. Antes de esta fase el proyecto tenía tres sistemas de comillas,
+> tres formatos de chat y dos separadores de escena; estas reglas lo unifican.
+
+## Encabezado del capítulo
+
+Siempre igual, sin excepciones:
+
+```
+# RESONANCIA: El Último Asiento Frente a la Arena
+
+## ARCO N - NOMBRE DEL ARCO
+
+## Capítulo NN - Título del capítulo
+
+---
+
+```
+
+- Guion corto `-`, **nunca raya** `—`.
+- El número del capítulo va con dos dígitos y siempre `NN - ` con guion.
+- La línea `---` separa el encabezado del cuerpo. **No puede faltar.**
+
+## Separadores dentro del capítulo
+
+| Separador | Uso |
+|---|---|
+| `---` | Entre capítulos y tras el encabezado |
+| `***` | Entre escenas dentro de un mismo capítulo |
+
+Nunca se usa `---` para cortar una escena, ni `***` para separar capítulos.
+
+## Diálogo
+
+- Se abre con **raya** (—) pegada al texto: `—Buenos días.`
+- La atribución va en la misma línea con raya también pegada:
+  `—Lo sé —dijo Ren—.`
+- No hay comillas alrededor del diálogo.
+- Un diálogo **nunca** se parte en dos párrafos separados sin raya. Si es
+  largo, se escribe en un solo párrafo.
+
+## Comillas
+
+**Siempre rectas: `"`**
+
+- No se usan comillas tipográficas `“ ”`.
+- No se mezclan sistemas dentro de un archivo.
+- Los mensajes de sistema, pantallas, carteles y textos de archivo van entre
+  comillas rectas, o en **negrita** si son el mensaje de la Arena en bloque:
+
+```
+**"SUJETO R - VINCULACIÓN CONFIRMADA."**
+```
+
+- El texto de sistema **en bloque** va suelto, sin raya de diálogo, y en
+  negrita. No dentro de una línea de diálogo.
+
+## Chat / mensajes
+
+Un solo formato en toda la novela:
+
+```
+**Nombre:** _texto del mensaje_
+```
+
+Negrita para el nombre, cursiva para el mensaje. Sin comillas.
+
+## Números
+
+- Separador decimal **coma**: `0,9 %`, `2,3 %`, `97 %`.
+- **Siempre** un espacio antes de `%`.
+- Los porcentajes del sistema van en negrita si están en bloque.
+
+## Cierre del capítulo
+
+- Capítulo normal: `Continuará…` en línea propia, **sin negrita**.
+- Final de arco: `**FIN DEL ARCO N.**` en línea propia, en negrita.
+
+## Citas literales
+
+Van en cita de bloque (`>`), con comillas rectas dentro:
+
+```
+> "Si este individuo despierta, la Arena dejará de existir."
+```
+
+---
+
+# DENSIDAD DE ESTILO (techos medibles)
+
+> Derivados de la auditoría de los 32 capítulos escritos. No son sugerencias:
+> son números que se comprueban.
+
+| Patrón | Techo | Nota |
+|---|---|---|
+| `Como si…` | ≤ 2,5 por capítulo | Es el tic más frecuente del texto actual |
+| `Demasiado + adjetivo` | ≤ 1,2 por capítulo | Reservado para los momentos clave |
+| `por primera vez` | ≤ 12 en toda la saga 1 | Hoy aparece en 27 de 32 capítulos |
+| `…en el pecho` | Sólo en los caps. 1, 9, 24, 27, 32 | Es un motivo, no un tic: si está en todos, deja de significar nada |
+| `—Lo sé.` / `—¿Por qué?` / `—No lo sé.` | ≤ 8 en toda la saga 1 | Silencio y respuesta vacía: hay que variar el gesto |
+| Bloques de diálogo de 3+ líneas repetidos | **0** | Se comprueba con `Utilidades/auditar-duplicados.ps1` |
+
+Regla general: **ningún capítulo puede repetir, literal, un intercambio de
+3 o más líneas que ya aparezca en otro capítulo.** Si hace falta, se cambia el
+contenido o se cambia el reparto de la escena.
 
 ---
 

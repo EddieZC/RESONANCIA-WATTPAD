@@ -1,4 +1,4 @@
-RESONANCIA: El Ultimo Asiento Frente a la Arena
+RESONANCIA: El Último Asiento Frente a la Arena
 PERSONAJES PRINCIPALES
 
 REN AIZAKI
@@ -69,7 +69,7 @@ Debilidades:
 - Confesion tardia.
 - Usa enojo para tapar vulnerabilidad.
 
-Frase guia:
+Frase guía:
 "No me mientas cuando tengas miedo."
 
 ---
@@ -85,9 +85,9 @@ Personalidad:
 Lyra es curiosa, directa, intensa y emocionalmente torpe. No entiende del todo las costumbres humanas. Parece fria al principio, pero en realidad no sabe expresar vulnerabilidad. Se interesa por Ren porque su lectura esta bloqueada y porque el finge ser menos de lo que es.
 
 Habilidades:
-- Conocimiento de sistemas alienigenas.
+- Conocimiento de sistemas alienígenas.
 - Lectura de Resonancia.
-- Acceso parcial a informacion restringida.
+- Acceso parcial a información restringida.
 - Puede detectar que Ren es anomalo.
 
 Aficiones / rasgos:
@@ -97,11 +97,11 @@ Aficiones / rasgos:
 - No sabe fumar; sostiene un cigarrillo apagado como si fuera artefacto cultural.
 
 Debilidades:
-- Oculta informacion.
+- Oculta información.
 - Esta dividida entre su deber y sus sentimientos.
 - No comprende bien los limites emocionales humanos.
 
-Frase guia:
+Frase guía:
 "Por que eres diferente?"
 
 ---

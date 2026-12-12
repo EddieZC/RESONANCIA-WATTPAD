@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 25 — Zona Restringida
+## Capítulo 25 - Zona Restringida
+
+---
 
 Ren había descubierto que la mejor forma de no llamar la atención en la Arena era sentarse donde nadie miraba.
 
@@ -106,7 +108,7 @@ Ren sintió que la grada se volvía más fría.
 
 —¿Peor cómo?
 
-—Peor como en “no debería existir”.
+—Peor como en "no debería existir".
 
 Mika dejó la barra de cereal.
 
@@ -212,15 +214,15 @@ A intervalos regulares, el suelo emitía un pulso tenue, azul, casi imperceptibl
 
 Ren miró de reojo.
 
-—¿Estás bien?
+—¿Sigues aquí?
 
 Lyra tardó en responder.
 
-—No.
+—Sí.
 
 —Gracias por la honestidad.
 
-—No la practico mucho. Me está costando.
+—No la práctico mucho. Me está costando.
 
 Ren casi sonrió. Casi.
 
@@ -412,7 +414,7 @@ Ren apoyó las manos en las rodillas, respirando con fuerza.
 
 —¿Eso es un no?
 
-—Es un “no lo sé”.
+—Es un "no lo sé".
 
 Ren levantó la cabeza.
 
@@ -456,7 +458,7 @@ Aoi los estaba esperando en la salida.
 
 No sola.
 
-Mika estaba a su lado, con los brazos cruzados y una expresión que oscilaba entre “te lo advertí” y “esto va a ser divertido”.
+Mika estaba a su lado, con los brazos cruzados y una expresión que oscilaba entre "te lo advertí" y "esto va a ser divertido".
 
 Aoi no oscilaba.
 
@@ -520,13 +522,13 @@ Ren pensó en las voces. En el Proyecto Luna. En el núcleo. En los que nunca re
 
 —Eso no me tranquiliza.
 
-—A mí tampoco.
+—A mí tampoco. Pero alguien tiene que bajar ahí abajo.
 
 Aoi lo sostuvo un segundo más.
 
 Luego bajó la vista.
 
-—Mi abuela preguntó por ti otra vez —dijo, más suave—. Dijo que “el chico del último asiento” estaba tardando.
+—Mi abuela preguntó por ti otra vez —dijo, más suave—. Dijo que "el chico del último asiento" estaba tardando.
 
 Ren sintió algo que no sabía cómo nombrar.
 
@@ -558,13 +560,13 @@ No era Aoi.
 
 La pantalla se había encendido sola.
 
-**“FASE 02: ANTICIPADA.”**
+**"FASE 02: ANTICIPADA."**
 
 Ren frunció el ceño.
 
 Debajo apareció otra línea.
 
-**“SUJETO R — PRIORIDAD DE CONTENCIÓN.”**
+**"SUJETO R — PRIORIDAD DE CONTENCIÓN."**
 
 Lyra lo vio.
 

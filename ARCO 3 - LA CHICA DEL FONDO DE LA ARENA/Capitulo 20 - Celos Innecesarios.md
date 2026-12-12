@@ -48,7 +48,7 @@ Aoi apartó la vista.
 
 Aoi no respondió.
 
----
+***
 
 Abajo, en el fondo de la Arena, Lyra se había convertido en una presencia permanente.
 
@@ -84,7 +84,7 @@ Mika, desde atrás, levantó una mano.
 
 —Estoy entretenida.
 
----
+***
 
 Aoi bajó hasta la zona intermedia.
 
@@ -98,9 +98,11 @@ Ren se tensó.
 
 —No la llames así.
 
-—¿Es incorrecto?
+—¿Y cómo quieres que la llame?
 
-—Es raro.
+—Como quieras.
+
+—Elige tú.
 
 —Los humanos tienen muchas palabras para lo mismo. Amiga. Vecina. Persona importante. Vínculo emocional primario. —Lyra ladeó la cabeza—. La última es más precisa.
 
@@ -180,15 +182,17 @@ Aoi soltó una risa sin humor.
 
 —Al menos eres honesto.
 
-—Eso dicen.
+—¿Eso te molesta?
 
-—No, no lo dicen.
+—Me tranquiliza.
 
-—Entonces tú lo dices.
+—No debería.
+
+—Y sin embargo.
 
 Aoi lo miró. Por un segundo, el enojo se le fue de la cara.
 
-—Sí —dijo—. Yo lo digo.
+—No tienes por qué tener miedo.
 
 Aoi se quedó mirando la plataforma.
 
@@ -222,7 +226,7 @@ Aoi no respondió.
 
 Pero no se fue.
 
----
+***
 
 Lyra se puso de pie.
 
@@ -318,7 +322,7 @@ Mika le dio una palmada en el hombro.
 
 —Lo es.
 
----
+***
 
 Esa tarde, Yui llamó a Aoi.
 
@@ -386,7 +390,7 @@ Aoi cerró los ojos.
 
 —Es un poco cierto.
 
----
+***
 
 Más tarde, en el fondo de la Arena, Lyra encontró a Ren solo.
 
@@ -420,7 +424,7 @@ Ren la miró.
 
 —Lo es.
 
-Ren pensó en Aoi. En la promesa del festival. En “te lo prometo”. En todas las veces que había dicho algo y había esperado que bastara.
+Ren pensó en Aoi. En la promesa del festival. En "te lo prometo". En todas las veces que había dicho algo y había esperado que bastara.
 
 —Los humanos hacemos promesas aunque no podamos controlar el futuro —dijo.
 
@@ -544,7 +548,7 @@ Mika apareció a su lado.
 
 —Nada.
 
-—Mentira.
+—Mika.
 
 —Dijo que no lo sabía.
 
@@ -574,7 +578,7 @@ Aoi estaba de pie junto a la barrera, con los brazos cruzados y la vista fija en
 
 —No sé cuál es.
 
-—Entonces empieza por “no lo sé”. Es lo más honesto que tienes.
+—Entonces empieza por "no lo sé". Es lo más honesto que tienes.
 
 Ren la miró.
 

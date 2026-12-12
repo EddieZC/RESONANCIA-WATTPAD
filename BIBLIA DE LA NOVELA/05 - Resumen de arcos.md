@@ -19,9 +19,13 @@
 >
 > **Sagas:** 1 (arcos 1–4), 2 (arcos 5–6), 3 (arcos 7–8), 4 (arcos 9–10).
 >
+> **Cronología:** el calendario oficial (días de la semana en el Arco 1 y
+> "Día de la Arena" del 12 en adelante) está en `08` §9. No volver a cambiarlo
+> sin registrarlo en `08` §8.
+>
 > La lista detallada, capítulo por capítulo, está en
-> `06 - Indice de capitulos.md`. El conteo de palabras está en
-> `09 - Lista de capitulos vigente.md`.
+> `06 - Índice de capítulos.md`. El conteo de palabras está en
+> `09 - Lista de capítulos vigente.md`.
 
 ---
 

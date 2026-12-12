@@ -42,7 +42,7 @@ Mika, sentada detrás de ellos, dejó de masticar.
 
 Ren sintió que el estómago se le cerraba.
 
----
+***
 
 La figura enmascarada apareció sobre la plataforma.
 
@@ -58,11 +58,13 @@ Lyra lo miró.
 
 —No depende de nosotros.
 
-—No.
+—Lo sé. Y da igual.
+
+Lyra lo miró.
 
 —Ren.
 
-—No.
+—He dicho que no.
 
 La pantalla frente a él mostró:
 
@@ -86,7 +88,7 @@ Lyra tardó en responder.
 
 —Entonces no preguntes dos veces.
 
----
+***
 
 La prueba era simple.
 
@@ -116,7 +118,7 @@ Ren la miró.
 
 La prueba comenzó.
 
----
+***
 
 Ren se movió hacia la izquierda.
 
@@ -158,7 +160,7 @@ La pantalla añadió:
 
 "COMPATIBILIDAD: FUERA DE RANGO."
 
----
+***
 
 Arriba, en la zona intermedia, Aoi se quedó inmóvil.
 
@@ -192,9 +194,9 @@ Porque irse habría sido admitir que tenía miedo.
 
 Mika la encontró así, con los brazos cruzados y los ojos fijos en la Arena.
 
-—¿Estás bien?
+—¿Qué te pasa?
 
-—No.
+—Nada.
 
 —¿Quieres hablar?
 
@@ -228,7 +230,7 @@ Mika no respondió.
 
 Porque no lo sabía.
 
----
+***
 
 La prueba continuó.
 
@@ -288,7 +290,7 @@ La figura enmascarada habló:
 
 —Resultado: compatibilidad anormal. Revisión restringida.
 
----
+***
 
 En la sala del consejo, detrás de la plataforma central, tres observadores miraban una pantalla.
 
@@ -308,11 +310,11 @@ El tercero era la figura que hablaba al mundo.
 
 —El sistema no comete errores de compatibilidad.
 
-El segundo observador inclinó la cabeza.
+—Entonces el error está en el sujeto.
 
-—¿Qué propones?
+El segundo observador inclinó la cabeza. La consola encendió una columna de luz ámbar que nadie había visto hasta ese momento.
 
-—Observarlo.
+—Propongo observar.
 
 —Ya lo estamos observando.
 
@@ -320,19 +322,7 @@ El segundo observador inclinó la cabeza.
 
 —¿Hasta qué punto?
 
-La figura enmascarada tardó en responder.
-
-—Hasta saber qué es.
-
-El primero miró la pantalla.
-
-—¿Y si no queremos saberlo?
-
-Nadie respondió.
-
-En la pantalla, el expediente de Ren aparecía incompleto. Nombre. Edad. Planeta. Lectura bloqueada.
-
-Y una línea que ninguno de los tres podía leer.
+La figura enmascarada tardó en responder. En la pantalla, el expediente de Ren aparecía incompleto. Nombre. Edad. Planeta. Lectura bloqueada. Y una línea que ninguno de los tres podía leer.
 
 —Ese archivo tiene un bloqueo antiguo —dijo el segundo.
 
@@ -342,21 +332,15 @@ Y una línea que ninguno de los tres podía leer.
 
 —Eso es lo que quiero saber.
 
-El segundo observador miró la pantalla.
+El segundo observador pasó un dedo por la línea que nadie podía leer. No dejó marca, pero la consola lo registró: la pantalla se partió en dos.
 
-—El bloqueo es antiguo. Anterior a la Arena actual.
-
-—¿Anterior?
-
-—Mucho.
+—El bloqueo es anterior a la Arena actual —dijo—. Anterior a la Arena.
 
 —¿Cuánto?
 
-El segundo observador tardó en responder.
-
 —No tenemos registros de antes.
 
-La figura enmascarada guardó silencio.
+La figura enmascarada apoyó las dos manos en la consola.
 
 —Entonces el sujeto R es más antiguo que el sistema.
 
@@ -364,25 +348,27 @@ La figura enmascarada guardó silencio.
 
 —¿Y el sujeto?
 
-—Eso es lo que quiero saber.
+—No lo sé. Y eso me preocupa más.
 
-El primero miró el archivo.
+El primer observador se levantó. No hizo ruido, pero la consola obedeció: la columna ámbar se apagó y fue sustituida por una luz blanca.
 
-—Si el bloqueo es anterior a la Arena, alguien lo puso antes de que existiera el sistema.
+—Dos opciones —dijo la figura enmascarada—. Estudiamos al sujeto o lo eliminamos.
 
-—Alguien o algo.
+—No se puede eliminar a un humano.
 
-—¿Importa?
+—¿Y si no es humano?
 
-—Sí.
+El silencio se extendió.
 
-—¿Por qué?
+La figura enmascarada no apartó las manos de la consola.
 
-—Porque si alguien pudo bloquear un expediente antes de la Arena, también pudo crear al sujeto.
+—Sujeto R pasa a revisión restringida. Preparad la contención.
 
-Nadie respondió.
+—¿Y la observadora L-07? Si ha visto el expediente, el sujeto puede saberlo.
 
----
+—Entonces que no lo sepa.
+
+***
 
 En la grada, Ren se sentó.
 
@@ -390,7 +376,7 @@ Las piernas le temblaban.
 
 Lyra se sentó a su lado.
 
-—¿Estás bien?
+—¿Qué ha pasado?
 
 —No.
 
@@ -438,7 +424,7 @@ Lyra miró la pantalla.
 
 —La compatibilidad no debería ser tan alta.
 
-—¿Qué significa “fuera de rango”?
+—¿Qué significa "fuera de rango"?
 
 —Significa que no tienen una categoría para nosotros.
 
@@ -466,9 +452,9 @@ Ren miró la pantalla.
 
 —No lo sé.
 
-—Eso no me tranquiliza.
+—Entonces lo averiguamos sin prisa.
 
-—A mí tampoco.
+—No hay prisa.
 
 Lyra se puso de pie.
 
@@ -486,7 +472,7 @@ Lyra lo miró.
 
 —No.
 
-—Mentira.
+—Lyra.
 
 Ren miró la Arena.
 
@@ -500,7 +486,7 @@ Lyra asintió.
 
 —A mí tampoco.
 
----
+***
 
 Aoi llegó al fondo antes de que terminara la jornada.
 
@@ -516,7 +502,7 @@ Ren se levantó.
 
 —No me digas eso.
 
-—No lo sé, Aoi.
+—No lo sé, de verdad.
 
 —Entonces averígualo.
 
@@ -592,7 +578,7 @@ Lyra miró la Arena.
 
 —Yo tengo algo que revisar.
 
----
+***
 
 Esa noche, la pantalla de Ren se encendió sola.
 

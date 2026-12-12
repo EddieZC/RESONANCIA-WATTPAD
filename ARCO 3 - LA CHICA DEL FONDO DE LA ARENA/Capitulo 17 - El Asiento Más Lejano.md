@@ -4,6 +4,8 @@
 
 ## Capítulo 17 - El Asiento Más Lejano
 
+---
+
 Ren decidió que si la Arena insistía en mirarlo, él haría lo único razonable.
 
 Sentarse lo más lejos posible.
@@ -161,7 +163,7 @@ Ren no esperó a que el sistema le indicara asiento.
 
 Esta vez tenía un plan.
 
-La Arena estaba organizada por niveles concéntricos. Las zonas más cercanas a la plataforma central eran para seleccionados de alta prioridad, candidatos activos o personas que el sistema consideraba "relevantes", una palabra que Ren había empezado a odiar con una pasión tranquila.
+La Arena estaba organizada por anillos concéntricos. Las zonas más cercanas a la plataforma central eran para seleccionados de alta prioridad, candidatos activos o personas que el sistema consideraba "relevantes", una palabra que Ren había empezado a odiar con una pasión tranquila.
 
 Más arriba estaban los observadores.
 
@@ -201,7 +203,7 @@ Ren la miró con cansancio.
 
 No podía discutir con eso.
 
-Mientras subían, la Arena se llenaba de murmullos humanos. En las pantallas flotantes se repetían análisis de la derrota de Mateo, debates sobre pruebas emocionales, teorías sobre el sistema de compatibilidad anunciado después de la derrota de Mateo.
+Mientras subían, la Arena se llenaba de murmullos humanos. En las pantallas flotantes se repetían análisis de la derrota de Mateo, debates sobre pruebas emocionales, teorías sobre el sistema de compatibilidad que el Arena acababa de anunciar.
 
 La palabra aparecía en todas partes.
 
@@ -241,7 +243,7 @@ Pero no que convirtieran el cariño de otros en herramienta.
 
 ***
 
-Llegó al último nivel visible de gradas.
+Llegó al último anillo visible de gradas.
 
 Allí la Arena sonaba distinto.
 
@@ -317,9 +319,9 @@ Sacó el teléfono. La señal dentro de la Arena funcionaba cuando el sistema qu
 
 Aun así, escribió.
 
-Ren: "Estoy arriba."
+**Ren:** _Estoy arriba._
 
-Tardó dos segundos en enviarse.
+Tardó dos segundos en salir.
 
 Aoi levantó el teléfono.
 
@@ -329,27 +331,19 @@ Muy lentamente.
 
 Ren sintió, incluso desde la distancia, el momento exacto en que ella lo localizó.
 
-Aoi escribió:
+**Aoi:** _¿El asiento más lejano? ¿En serio?_
 
-"¿El asiento más lejano? ¿En serio?"
+**Ren:** _Estrategia._
 
-Ren:
+**Aoi:** _Cobardía con nombre elegante._
 
-"Estrategia."
-
-Aoi:
-
-"Cobardía con nombre elegante."
-
-Ren:
-
-"También."
+**Ren:** _También._
 
 Aoi no respondió de inmediato.
 
 Cuando lo hizo, el mensaje fue más suave.
 
-"No desaparezcas tanto."
+**Aoi:** _No desaparezcas tanto._
 
 Ren se quedó mirando la pantalla.
 
@@ -359,13 +353,9 @@ No desaparezcas tanto.
 
 Como si ella supiera que Ren podía estar presente físicamente y aun así irse.
 
-Ren escribió:
+**Ren:** _Estoy aquí._
 
-"Estoy aquí."
-
-Aoi:
-
-"Por ahora."
+**Aoi:** _Por ahora._
 
 Él no supo qué responder.
 

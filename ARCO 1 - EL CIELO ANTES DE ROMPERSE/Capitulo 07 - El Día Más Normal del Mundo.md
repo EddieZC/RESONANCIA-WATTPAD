@@ -54,7 +54,7 @@ Aoi se puso roja.
 
 Ren fingió no verlo, porque a veces su instinto de supervivencia sí funcionaba.
 
----
+***
 
 Terminaron en la sala jugando cooperativo.
 
@@ -110,7 +110,7 @@ Nadie mencionó la tabla I.R. en todo el día. Ni el video. Ni las noticias.
 
 Fue el mejor día en semanas.
 
----
+***
 
 Por la tarde fueron al parque del barrio.
 
@@ -180,7 +180,7 @@ Luego volvió a apoyar la cabeza en su hombro.
 
 —Entonces recuérdalo bien, idiota.
 
----
+***
 
 Al volver, cenaron ramen instantáneo en la sala viendo una comedia absurda.
 
@@ -202,7 +202,7 @@ Luego guardó la libreta y se cambió de ropa.
 
 Porque esa noche era el festival.
 
----
+***
 
 El domingo por la noche, el festival de verano empezó con faroles rojos, humo de parrillas y una canción vieja sonando en altavoces saturados.
 
@@ -242,7 +242,7 @@ Ren sonrió.
 
 —Anótalo. No se repetirá.
 
----
+***
 
 Recorrieron los puestos como cuando eran niños, pero ya no eran niños.
 
@@ -286,7 +286,7 @@ Risas fáciles.
 
 Tensión difícil.
 
----
+***
 
 Pasaron frente a un puesto de máscaras. Aoi tomó una de zorro y se la puso frente al rostro.
 
@@ -320,7 +320,7 @@ Ren miró hacia los faroles.
 
 Aoi sintió que hablaba de algo más grande que el niño.
 
----
+***
 
 Subieron al puente del río cuando empezaron los fuegos artificiales.
 
@@ -364,7 +364,7 @@ Ren quiso preguntarle qué quería decirle realmente. Lo tuvo en la punta de la 
 
 Pero Aoi sonreía de una forma tan frágil que le dio miedo romper el momento.
 
----
+***
 
 El primer fuego artificial estalló sobre sus cabezas.
 

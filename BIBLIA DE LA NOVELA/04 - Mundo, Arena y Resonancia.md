@@ -131,13 +131,117 @@ Su objetivo era detectar amenazas antes de que destruyeran otras civilizaciones.
 
 ---
 
-## 4. Selección
+## 5. Selección
 
 Su verdadero propósito.
 
 Elegir posibles sucesores del Último Observador.
 
 Este secreto solo se revela en las últimas sagas.
+
+---
+
+# EL PLANO DE LA ARENA
+
+> **Fijado en la Fase 0 de revisión.** Antes de este documento, la palabra
+> "nivel" significaba dos cosas distintas en capítulos distintos. Aquí queda
+> separado para que el texto y el lector nunca confundan.
+
+## Los anillos (donde se sienta la gente)
+
+Cada participante ocupa un **anillo** alrededor de la plataforma central.
+
+```
+            ANILLO 1  —  el más cercano a la plataforma central
+            ANILLO 2  —  Ren aparece aquí (error de selección)
+            ANILLO 3
+            ANILLO 4  —  Aoi es seleccionada aquí
+            ...
+```
+
+- El número **menor = más cerca del centro** = mayor prioridad de observación.
+- El sistema lo llama **"proximidad nivel N"** en las pantallas.
+- Ren está en el anillo 2 y cree que es un error; en realidad es el lugar desde
+  donde el sistema lo observa.
+- Aoi está en el anillo 4, en una zona lateral de luz azul.
+
+## Los pisos (la estructura bajo las gradas)
+
+Debajo de la Arena hay una **estructura** con pisosnumerados.
+
+```
+            PISO +1     —  anillo 1, la plataforma de entrada
+            PISO 0      —  suelo de la Arena, donde ocurren las pruebas
+            PISO -1     —  Archivo de datos y pasillos técnicos
+            PISO -2     —  Escaleras de servicio
+            PISO -3     —  Archivo antiguo (el "archivo muerto")
+            PISO -5     —  Cámara de resonancia
+```
+
+- El sistema lo llama **"piso N"** o simplemente "el nivel N" **en un contexto
+  de estructura**, nunca "proximidad".
+- La cámara de resonancia está en el piso -5.
+- Los observadores están "arriba", en salas que no aparecen en los mapas.
+
+## El eje vertical
+
+```
+            ARRIBA      —  anillos altos y salas del consejo
+            MEDIO       —  anillos intermedios y la barrera
+            ABAJO       —  suelo de la Arena
+```
+
+- El **fondo** de la Arena (donde se sienta Ren) es elSitio **más alto**: es
+  la última fila de un estadio. De ahí "subió al fondo".
+- La **barrera** separa el medio del fondo. Aoi no puede cruzarla al principio
+  y sí después.
+- Cuando el texto diga "arriba" o "abajo", se refiere a esta escala, no a la
+  del edificio.
+
+## Cómo nombrarlo en el texto
+
+| Concepto | Cómo se escribe |
+|---|---|
+| Anillo de gradas | "anillo 1", "anillo 2", "el anillo de Ren" |
+| Asignación del sistema | "proximidad nivel 2" (sólo en las pantallas) |
+| Piso de la estructura | "el piso -3", "el nivel -5" **sólo si el contexto es la estructura** |
+| Eje vertical | "arriba", "el medio", "abajo" |
+
+> **Prohibido:** usar "nivel" para ambas cosas en la misma escena. Si un
+> capítulo necesita las dos, hay que nombrarlas de forma distinta.
+
+---
+
+# EL CALENDARIO DE LA ARENA
+
+> **Fijado en la Fase 0 de revisión.** Detalle completo en
+> `08 - Guía para la Continuidad y pendientes.md` §9.
+
+La Arena evalúa **todos los días**. El mundo usa esa routine para medir el
+tiempo: los personajes dicen "el segundo día", "el quinto día", "tres días
+después de Mateo".
+
+```
+Día absoluto 1  =  lunes (primer día de clases del capítulo 1)
+Arena Día 1     =  sábado (Día absoluto 13) — el día del primer traslado
+Relación        :  Arena Día N  =  Día absoluto N + 12
+```
+
+**Consecuencia narrativa:** entre que se anuncia una fase y se ejecuta
+pasan varios días de Arena. La Fase 02 (Compatibilidad) se anuncia al final
+del capítulo 16 (Arena Día 5) y se ejecuta en el capítulo 23 (Arena Día 14).
+Ese hueco no es un error: la Arena tiene otras fases en medio.
+
+---
+
+# EXCEPCIONES DE POV REGISTRADAS
+
+| Capítulo | POV | Razón |
+|---|---|---|
+| 24 | Lyra y el consejo | Único capítulo de la saga 1 fuera del foco de Ren. Es la única forma de que el lector vea el expediente R-0001 sin que Ren esté presente. La voz de Lyra debe quedar anclada desde el primer párrafo y el corte al consejo se marca con `***`. |
+
+En el resto de la novela: tercera persona limitada centrada en Ren, con
+cambios de POV sólo cuando aporten algo que no se puede ver de otro modo.
 
 ---
 

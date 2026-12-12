@@ -48,7 +48,7 @@ Era una decisión.
 
 O eso se decía.
 
----
+***
 
 La prueba había empezado media hora antes.
 
@@ -186,7 +186,7 @@ Ren tardó en responder.
 
 El chico no supo qué decir.
 
----
+***
 
 En la grada, Aoi se levantó.
 
@@ -254,7 +254,7 @@ Yui no respondió.
 
 Pero dejó de mirar la grada como si hubiera perdido algo.
 
----
+***
 
 Lyra no se rio.
 
@@ -316,11 +316,11 @@ Lyra ladeó la cabeza.
 
 —Un poco.
 
----
+***
 
 Ren volvió a su asiento.
 
-La mirada de la grada seguía sobre él. Algunos humanos lo evitaban. Otros lo señalaban. Un hombre murmuró algo sobre “el chico que no pelea”.
+La mirada de la grada seguía sobre él. Algunos humanos lo evitaban. Otros lo señalaban. Un hombre murmuró algo sobre "el chico que no pelea".
 
 Ren se sentó.
 
@@ -352,7 +352,7 @@ Ren mordió la barra.
 
 —Lo sé.
 
----
+***
 
 Aoi llegó al fondo antes de que terminara la jornada.
 
@@ -398,7 +398,7 @@ Ren apretó sus dedos.
 
 Se quedaron ahí, en silencio, mientras la Arena seguía midiendo a otros.
 
----
+***
 
 Esa noche, Takumi lo encontró en el patio.
 
@@ -494,13 +494,17 @@ Pero quería intentarlo.
 
 Aoi lo esperaba en la puerta.
 
-—¿Estás bien?
+—¿Y?
 
-—Sí.
+—¿Y qué?
 
-—Mientes.
+—Papá te ha dicho algo.
 
-—Un poco.
+—Varias cosas.
+
+—Ren.
+
+—Nada que no supiera.
 
 Aoi lo miró.
 
@@ -564,7 +568,7 @@ Como la bolsa de pan de su madre.
 
 Como todo lo que importaba.
 
----
+***
 
 Al día siguiente, Lyra lo encontró en el fondo.
 
@@ -628,12 +632,14 @@ Ren la aceptó.
 
 Ren sonrió.
 
-—No prometo nada.
+—No pienso aprenderlo.
 
-—Eso es lo más humano que has dicho.
+Mika guardó la barra en el bolsillo.
 
-—¿Eso también?
+—Haces bien. Eso se te da regular.
 
-—También.
+—Ya me llamaste idiota otras veces.
+
+—Es que eres muy consistente.
 
 Continuará…

@@ -2,7 +2,9 @@
 
 ## ARCO 4 — EL METEORITO DE LA LUNA
 
-## Capítulo 28 — Quiero Llevarte a Mi Planeta
+## Capítulo 28 - Quiero Llevarte a Mi Planeta
+
+---
 
 La Fase 02 terminó para Ren y Lyra con una pantalla en blanco y una pregunta que ninguno de los dos respondió.
 
@@ -74,7 +76,7 @@ Pensó en su casa. En el olor de la cocina de Miyako. En Yui gritando por una pa
 
 Lyra parpadeó.
 
-—¿No?
+—¿Oyes lo que te digo?
 
 —No.
 
@@ -84,7 +86,7 @@ Lyra parpadeó.
 
 —¿Por qué?
 
-—Porque mi familia está aquí. Porque Aoi está aquí. Porque Yui tiene trece años y ya perdió una vez a su hermano en una partida, no pienso hacerlo en la vida real.
+—Porque mi familia está aquí. Porque Aoi está aquí. Porque Yui tiene trece años y esta vez no hay partida que se pueda repetir, no pienso arriesgarme en la vida real.
 
 —Ren.
 
@@ -262,8 +264,6 @@ Ren abrió la boca.
 
 —No lo sé.
 
-—Ren.
-
 —No lo sé, Aoi. —La miró—. Ella intentó decírmelo y no pudo. Esto es lo único que pudo escribir.
 
 Aoi se quedó mirando la palabra.
@@ -274,7 +274,7 @@ Ren se quedó quieto.
 
 —¿Qué?
 
-—Ayer. —Aoi levantó la vista—. Dijo “la luna no es la luna”. Luego dijo algo de una puerta. Creí que estaba confundida.
+—Ayer. —Aoi levantó la vista—. Dijo "la luna no es la luna". Luego dijo algo de una puerta. Creí que estaba confundida.
 
 Mika las miró a los tres.
 
@@ -386,7 +386,7 @@ Aoi se quedó quieta.
 
 —¿Como qué?
 
-—Como que tú estabas en la Arena antes de que yo lo supiera. Como que “el chico del último asiento” iba a necesitar ayuda. —Aoi apretó el llavero de gato en el bolsillo—. Como “la luna no es la luna”.
+—Como que tú estabas en la Arena antes de que yo lo supiera. Como que "el chico del último asiento" iba a necesitar ayuda. —Aoi apretó el llavero de gato en el bolsillo—. Como "la luna no es la luna".
 
 Ren sintió un escalofrío.
 
@@ -470,7 +470,7 @@ Lyra bajó la vista.
 
 —Gracias.
 
-—No me des las gracias.
+—No me las merezco todavía.
 
 —¿Por qué?
 
@@ -496,7 +496,7 @@ Ren se levantó.
 
 Antes de salir, miró a Lyra.
 
-—La palabra que escribiste —dijo—. “Luna”. ¿Era eso lo que querías decirme?
+—La palabra que escribiste —dijo—. "Luna". ¿Era eso lo que querías decirme?
 
 Lyra lo observó.
 
@@ -511,10 +511,6 @@ Salió.
 Aoi estaba en el pasillo, con dos vasos de agua y la mirada perdida en la pared.
 
 Ren se acercó.
-
-—Aoi.
-
-—No.
 
 —Aoi.
 
@@ -572,7 +568,7 @@ El teléfono de Ren vibró.
 
 La pantalla se encendió sola.
 
-**“SINCRONIZACIÓN: 2.8 %.”**
+**"SINCRONIZACIÓN: 2,8 %."**
 
 Ren estudió el número.
 

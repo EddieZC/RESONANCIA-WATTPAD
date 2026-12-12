@@ -90,7 +90,7 @@ Takumi lo notó.
 
 La honestidad de su padre dolió más que una mentira.
 
----
+***
 
 Aoi se enteró esa misma tarde.
 
@@ -134,7 +134,7 @@ Ella soltó una risa sin humor.
 
 —Mira quién habla de derechos emocionales. El rey de "no fue nada".
 
----
+***
 
 Se sentaron frente a la cancha de primaria.
 
@@ -164,7 +164,7 @@ Ren quiso defenderse, pero no pudo. Porque era cierto.
 
 Aoi asintió, aunque no parecía completamente convencida.
 
----
+***
 
 Esa noche, Takumi tocó la puerta de Ren.
 
@@ -206,7 +206,7 @@ Ren sintió que la decisión de su familia, enorme hacía unos minutos, acababa 
 
 Y aun así, dolía igual.
 
----
+***
 
 Al día siguiente, Aoi planificó su confesión como si fuera una misión militar.
 
@@ -240,7 +240,7 @@ Aoi sacó el teléfono. La tabla I.R. seguía ahí. La fila de Ren seguía vací
 
 Cerró la aplicación.
 
----
+***
 
 Llegó a casa Aizaki con dos bentos y una determinación que no le cabía en el uniforme.
 
@@ -278,7 +278,7 @@ Yui apareció detrás del sofá.
 
 Aoi soltó una risa. Por un momento, la presión en su pecho aflojó.
 
----
+***
 
 La tarde siguió con una rutina imposible de odiar.
 
@@ -302,7 +302,7 @@ Aoi cerró los ojos.
 
 —Haz fila —respondió Ren.
 
----
+***
 
 Después de cenar, por fin quedaron solos lavando platos.
 
@@ -368,7 +368,7 @@ Aoi bajó la vista.
 
 El mundo acababa de robarle el valor.
 
----
+***
 
 Más tarde, en la puerta, Aoi intentó recuperar su tono burlón.
 
@@ -404,7 +404,7 @@ En su bolsillo, el teléfono se iluminó.
 
 La pantalla mostraba una sola línea:
 
-**SINCRONIZACIÓN: 1.1 %**
+**SINCRONIZACIÓN: 1,1 %**
 
 Ren no la vio.
 

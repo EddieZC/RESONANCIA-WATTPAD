@@ -10,8 +10,8 @@ Toda modificación importante debe registrarse.
 
 > **Nota de continuidad:** este documento es la guía de trabajo. El resumen
 > canónico por arco está en `05 - Resumen de arcos.md` y el detalle capítulo
-> por capítulo en `06 - Indice de capitulos.md`. La lista rápida está en
-> `09 - Lista de capitulos vigente.md`.
+> por capítulo en `06 - Índice de capítulos.md`. La lista rápida está en
+> `09 - Lista de capítulos vigente.md`.
 
 ---
 
@@ -28,8 +28,19 @@ Arco actual:
 Arco 4 — El Meteorito de la Luna (completo)
 
 Fecha dentro de la historia:
-Pocas semanas después de la llegada de las naves. La Fase 02 está en curso y
-la contención del consejo sigue activa.
+Día 10 desde el primer día de clases. La Fase 02 está en curso y la contención
+del consejo sigue activa. El calendario oficial (día de la semana en el Arco 1,
+"Día de la Arena" del 12 en adelante) está en §9.
+
+Estado del formato:
+Normalizado. 0 problemas de formato y 0 bloques de diálogo duplicados según
+`Utilidades/auditar-duplicados.ps1`.
+
+Bitácora por capítulo:
+`Registro de Continuidad/` — una ficha por capítulo, con lo que aparece, lo
+que el lector aprende, los secretos que siguen ocultos, las preguntas
+abiertas y las pistas sembradas. Se genera con
+`Utilidades/generar-registro-continuidad.ps1`.
 
 Último evento importante:
 Ren, Aoi, Lyra, Haru y Mika entraron en la cámara de resonancia. La inscripción
@@ -347,11 +358,12 @@ Los desaparecidos cada doce años, tres meses y siete días; “el tercero está
 Resolver: Arco 6, capítulo 48; Arco 9, capítulo 72.
 
 Capítulo 30
-El nivel 1; la puerta.
+El anillo 1; la puerta.
 Resolver: Arco 5, capítulo 33.
 
 Capítulo 31
-El llavero de gato; la promesa de volver.
+El llavero de gato; la promesa de volver. **Aquí Aoi le pone la estrella en
+la mano a Ren y se queda el gato** (traspaso explícito, decisión de Fase 0).
 Resolver: Arco 9, capítulo 80; Arco 10, capítulo 88.
 
 Capítulo 32
@@ -403,6 +415,96 @@ Cuando se responda una, se elimina de esta lista.
 
 ## Decisiones ya cerradas
 
+### Cerradas en la Fase 0 de revisión (arcos 1–4)
+
+> Documento de referencia: `PLAN DE REVISION E IMPLEMENTACION - ARCOS 1 A 4.md`.
+> Estas decisiones **no se reabren** sin updating este archivo.
+
+**1. El llavero de estrella y de gato (cap. 7, 27, 31, 32).**
+Aoi conserva el **gato** y Ren la **estrella** desde el festival (cap. 7). En el
+cap. 31 hay un **traspaso explícito en página**: Aoi le pone la estrella en la
+mano a Ren y se queda el gato. El cap. 27 se corrige (Aoi no recibió el gato
+de Ren: se lo quedó ella). El cap. 32 mantiene "En el bolsillo de Aoi, la
+estrella seguía esperando" solo si se aplica el traspaso; en la versión
+corregida, Ren lleva la estrella y Aoi el gato.
+
+**2. Título del capítulo 16.**
+Pasa de "La Primera Derrota Humana" a **"La Derrota que Duele de Verdad"**
+(la primera derrota ya fue la de Daichi, cap. 13). Actualizado en `05`, `06`,
+`09` y `AGENTS.md`.
+
+**3. Sistema de comillas.**
+**Comillas rectas `"`** en todo el texto (24 de 32 capítulos ya las usan).
+Se eliminan las tipográficas `“ ”`. Regla firme, sin excepciones por capítulo.
+
+**4. Formato de chat.**
+Único formato, en todo el libro:
+
+```
+**Nombre:** _texto del mensaje_
+```
+
+Negrita para el nombre, cursiva para el mensaje. Sustituye a los formatos
+antiguos `Ren: "Estoy arriba."` (cap. 17) y a las mezclas de negrita/cursiva.
+
+**5. Separadores.**
+`---` corta entre capítulos y delimita el encabezado.
+`***` corta entre escenas dentro de un mismo capítulo.
+El encabezado de capítulo es siempre:
+
+```
+# RESONANCIA: El Último Asiento Frente a la Arena
+
+## ARCO N - NOMBRE DEL ARCO
+
+## Capítulo NN - Título
+
+---
+
+```
+
+(guion corto, nunca raya). Los caps. 25–32 usan hoy una raya: se homologan.
+
+**6. Números.**
+Separador decimal **coma** (`0,9 %`, `2,3 %`). Siempre un espacio antes de
+`%` (`87 %`, `91 %`, `97 %`).
+
+**7. POV del capítulo 24.**
+Es el **único capítulo de la saga 1 en otro POV** (Lyra y el consejo).
+Se registra como **excepción explícita** a la regla de tercera persona
+limitada centrada en Ren, porque es la única forma de que el lector vea el
+expediente R-0001. En el cap. 24 la voz de Lyra debe quedar anclada desde el
+primer párrafo (sin recapitular la escena anterior) y el corte al consejo se
+marca con `***`.
+
+**8. Calendario.**
+Véase §9. Regla base: **Día absoluto 1 = lunes**; **Arena Día 1 = sábado**
+(Día absoluto 13); `Arena Día N = Día absoluto N + 12`.
+
+**9. Plano de la Arena.**
+Véase `04 - Mundo, Arena y Resonancia.md` §EL PLANO DE LA ARENA. Se separan
+los dos sistemas de numeración que estaban mezclados.
+
+**10. Densidad de tics.**
+Se fija un techo medible para los arcos 1–4 (ver
+`PLAN DE REVISION...` §2.2): "Como si…" ≤ 2,5 por capítulo; "por primera
+vez" ≤ 12 en toda la saga 1; "…en el pecho" reservado a los capítulos 1, 9,
+24, 27 y 32.
+
+**11. Formato del texto (Fase 5 de revisión).**
+Los 32 capítulos están normalizados. La norma completa está en `07`
+§FORMATO DEL TEXO:
+- Encabezado de 3 líneas + `---`.
+- `---` separa capítulos; `***` separa escenas dentro de un capítulo.
+- Comillas rectas `"`, sin tipográficas.
+- Chat siempre `**Nombre:** _texto_`.
+- Coma decimal y espacio antes de `%`.
+- Cierre `Continuará…` (sin negrita) o `**FIN DEL ARCO N.**`.
+- La línea de título del capítulo usa guion corto: `## Capítulo NN - Título`.
+Los nombres de archivo de los capítulos y de la biblia llevan tildes.
+
+### Cerradas en revisiones anteriores
+
 - Ryo Tanaka sobrevive a la guerra, gravemente herido y con la mano izquierda perdida.
 - Daichi Moriyama es el traidor del Arco 6 y muere redimiéndose en el Arco 9. El consejo retiene a su madre y a su hermana como garantía; son liberadas tras la caída del consejo.
 - Lyra se queda como observadora de la nueva era, con base en la Tierra.
@@ -426,62 +528,100 @@ Cuando se responda una, se elimina de esta lista.
 
 # 9. CRONOLOGÍA
 
+> **Fijada en la Fase 0 de revisión (ver §8, "Decisiones ya cerradas").**
+> No volver a cambiar sin registrar la razón aquí.
+
+## 9.1 Regla base
+
 ```
-Día 1
-Capítulo 1
-Escuela, examen, callejones.
-
-Día 2
-Capítulo 5
-Mudanza, caminata, confesión interrumpida.
-
-Día 7
-Capítulo 9
-Llegada de las naves.
-
-Día 8
-Capítulo 10
-Espera y anuncio del Protocolo de Arena.
-
-Semana 2
-Capítulos 10–16
-Primeras pruebas, Daichi, Haru, Aoi, Mateo.
-
-Semanas 3–4
-Capítulos 17–24
-Lyra, compatibilidad, archivo restringido.
-
-Semanas 4–5
-Capítulos 25–32
-Zona restringida, R-0001, la cámara, el heredero.
-
-Arco 5
-Semanas 5–6
-Pérdida del asiento, Fase 03, liderazgo, traición.
-
-Arco 6
-Semanas 6–7
-Combate por equipos, despertar, Daichi, revelación.
-
-Arco 7
-Semanas 7–8
-Archivo, Vacío, Lyra, riesgo universal.
-
-Arco 8
-Semanas 8–10
-Colonia, memoria, Lyra, guerra antigua, movilización.
-
-Arco 9
-Semanas 10–12
-Luna, guerra, Ryo, Daichi, confesión, sacrificio.
-
-Arco 10
-Tres años después
-Regreso, último asiento, epílogo.
+Día absoluto 1  =  lunes (primer día de clases del capítulo 1)
+Arena Día 1     =  sábado (Día absoluto 13) — el día del primer traslado
+Relación        :  Arena Día N  =  Día absoluto N + 12
 ```
 
-Las semanas son aproximadas; lo importante es que **no han pasado meses**
-entre el Arco 2 y el Arco 5.
+El **Día de la Arena** es la espina dorsal de los capítulos 12–32. El texto ya
+lo nombra así ("el segundo día de la Arena", "el quinto día de la Arena") y es
+la única forma de que el lector siga el ritmo de las pruebas.
+
+## 9.2 Arco 1 — por día de la semana (semana 1)
+
+| Día abs. | Semana | Cap. | Suceso |
+|---|---|---|---|
+| 1 | lunes | 1 y 2 | Examen, estuche, la línea blanca en la Luna. Caps. 1 y 2 son **el mismo día** (POV Ren / POV Aoi) |
+| 2 | martes | 3 | El callejón, el video, Takumi |
+| 3 | miércoles | 4 | La tabla I.R., "SIN CLASIFICAR", sincronización 0,9 % |
+| 4 | jueves | 5 (1.ª parte) | La oferta de trabajo, la caminata con Aoi |
+| 5 | viernes | 5 (2.ª parte) | La confesión interrumpida, sincronización 1,1 % |
+| 6 | sábado | 6 | Los pulsos lunares, sincronización 1,4 % |
+| 7 | domingo | 7 | El día normal, el festival, sincronización 1,7 % |
+| 8-9 | lunes-martes | 8 | La crisis, la mudanza congelada |
+| 10 | miércoles | 9 | Llegan las naves. "EVALUACIÓN APROBADA" |
+
+## 9.3 Arco 2 — días de la Arena (semana 2)
+
+| Día abs. | Arena | Cap. | Suceso |
+|---|---|---|---|
+| 10-11 | — | 10 | Miércoles→jueves. El mensaje llega el jueves a las 9:00 a.m.; la plataforma desciende esa noche |
+| 12 (viernes) | — | 11 | Clasificación planetaria, coordenadas, "TRASLADO PROGRAMADO: 06:00" |
+| 13 (sábado) | **1** | 12 | Traslado. Ren en **proximidad nivel 2**; Mika a su lado |
+| 14 (domingo) | **2** | 13 | Daichi. "El segundo día de la Arena" |
+| 15 (lunes) | **3** | 14 | Haru y la simulación táctica. El 87 % |
+| 16 (martes) | **4** | 15 | Aoi es seleccionada a las 7:42 p.m. |
+| 17 (miércoles) | **5** | 16 | Mateo. "El quinto día de la Arena". Se anuncia la FASE 02 |
+
+## 9.4 Arco 3 — días de la Arena (semana 3)
+
+| Día abs. | Arena | Cap. | Suceso |
+|---|---|---|---|
+| 20 (sábado) | **8** | 17 y 18 | "Tres días después de la derrota de Mateo". El cap. 18 continúa donde termina el 17 |
+| 21 (domingo) | **9** | 19 | "Al día siguiente". La lectura bloqueada. El cap. 20 ocurre **la misma tarde** |
+| 22 (lunes) | **10** | 20 | Los celos de Aoi |
+| 23 (martes) → 24 (miércoles) | **11** → **12** | 21 | "Al día siguiente" en la segunda mitad. Tomo, Takumi y su pasado |
+| 25 (miércoles) | **13** | 22 | La competencia gamer. El 91 % y la etiqueta "sujeto R" |
+| 26 (jueves) | **14** | 23 | La prueba de compatibilidad. 97–99 % |
+| 27 (viernes) | **15** | 24 | La infiltración de Lyra. R-0001. "Si este individuo despierta, la Arena dejará de existir" |
+
+## 9.5 Arco 4 — días de la Arena (semana 4)
+
+| Día abs. | Arena | Cap. | Suceso |
+|---|---|---|---|
+| 28 (sábado) | **16** | 25 | Zona restringida. El Proyecto Luna. "FASE 02 se ha anticipado" |
+| 29 (domingo) | **17** | 26 | El archivo muerto. El meteorito fantasma. Sincronización 2,3 % |
+| 30 (lunes) | **18** | 27 | R-0001. "El sujeto no fue creado. Fue esperado." |
+| 30 (lunes, noche) | **18** | 28 | La oferta de Lyra y el bloqueo. Sincronización 2,8 % |
+| 31 (martes) | **19** | 29 | Los que nunca regresaron. "Te estábamos esperando" |
+| 32 (miércoles) | **20** | 30 | El último asiento. "REUBICACIÓN: ANILLO 1" |
+| 33 (jueves) | **21** | 31 | La decisión. El grupo. "ACCESO CONCEDIDO, SUJETO R" |
+| 33 (jueves, noche) | **21** | 32 | La cámara de resonancia. "Es el heredero" |
+
+## 9.6 Datos internos que este calendario hace verdaderos
+
+Estos detalles ya estaban escritos y **solo cuadran con el calendario anterior**:
+
+- `cap. 13` — "Era domingo. **El segundo día de la Arena**" → Arena 1 = sábado ✓
+- `cap. 16` — "Era miércoles. **El quinto día de la Arena**" → Arena 1 = sábado ✓
+- `cap. 17` — "**Tres días después** de la derrota de Mateo" (mié, Arena 5) → sábado, Arena 8 ✓
+- `cap. 30` — Haru "lleva **dos noches** revisando archivos" (Arena 19-20) ✓
+- `cap. 30` — Mika "lleva **una semana** mintiéndole a mi madre" (Arena 13 → 20 = 7 días) ✓
+
+## 9.7 Marcos temporales de la historia
+
+```
+Semana 1        Arco 1 — el cielo antes de romperse
+Semana 2        Arco 2 — los visitantes del cielo
+Semanas 3-4     Arco 3 — la chica del fondo de la Arena
+Semanas 4-5     Arco 4 — el meteorito de la Luna
+Semanas 5-6     Arco 5
+Semanas 6-7     Arco 6
+Semanas 7-8     Arco 7
+Semanas 8-10    Arco 8
+Semanas 10-12   Arco 9
+Tres años después  Arco 10
+```
+
+> Las semanas son aproximadas; lo importante es que **no han pasado meses**
+> entre el Arco 2 y el Arco 5, y que desde el capítulo 12 todo el relato
+> gira sobre el "Día de la Arena".
 
 ---
 
