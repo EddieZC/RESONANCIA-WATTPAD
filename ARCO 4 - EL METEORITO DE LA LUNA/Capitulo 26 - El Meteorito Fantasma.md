@@ -18,7 +18,7 @@ Se levantó antes del amanecer. El teléfono seguía en la mesita, con la pantal
 
 A las 5:47 a.m. recibió un mensaje de Lyra.
 
-**Lyra:** _Archivo antiguo. Nivel -3. Ven solo._
+**Lyra:** _Archivo antiguo. Piso -3. Ven solo._
 
 Ren miró la pantalla durante diez segundos.
 
@@ -42,7 +42,7 @@ El cielo seguía oscuro. En la ventana de Aoi, la luz estaba apagada. Ren se que
 
 ***
 
-El nivel -3 no aparecía en ningún mapa de la Arena.
+El piso -3 no aparecía en ningún mapa de la Arena.
 
 Para llegar, Lyra lo hizo cruzar tres pasillos de servicio, un ascensor que solo tenía un botón y una escalera que descendía más de lo que cualquier edificio humano necesitaba.
 
@@ -416,9 +416,9 @@ Lyra lo empujó.
 
 Corrieron por la escalera. Los pulidos escalones metálicos resonaban bajo sus pies. Las luces se apagaban detrás de ellos, una por una, como si el archivo se estuviera cerrando sobre sí mismo.
 
-La escalera parecía más larga que antes. En el nivel -2, una puerta se cerró a menos de un metro de la mano de Ren. En el -1, el ascensor los esperaba con las puertas abiertas, como si alguien lo hubiera llamado.
+La escalera parecía más larga que antes. En el piso -2, una puerta se cerró a menos de un metro de la mano de Ren. En el -1, el ascensor los esperaba con las puertas abiertas, como si alguien lo hubiera llamado.
 
-Cuando llegaron al nivel -1, Ren se detuvo.
+Cuando llegaron al piso -1, Ren se detuvo.
 
 —El cristal.
 
@@ -482,7 +482,7 @@ Ren apretó los puños.
 
 ***
 
-Salieron al nivel público por una puerta de servicio.
+Salieron al piso público por una puerta de servicio.
 
 La Arena estaba empezando a llenarse. Los seleccionados caminaban hacia sus zonas. Las pantallas mostraban el horario del día. Todo parecía normal.
 

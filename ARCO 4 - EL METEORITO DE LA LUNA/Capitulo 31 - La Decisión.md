@@ -4,7 +4,7 @@
 
 ## Capítulo 31 — La Decisión
 
-El nivel 1 no parecía una grada.
+El anillo 1 no parecía una grada.
 
 Parecía una sala de espera.
 
@@ -246,7 +246,7 @@ El plan era sencillo.
 
 Demasiado sencillo.
 
-Haru encontró un conducto de mantenimiento que bajaba desde el nivel 1 hasta el nivel -5. La puerta que había visto no era la cámara. Era la entrada. Lyra tenía acceso a las puertas intermedias con su designación. Mika provocaría una distracción en la zona de suministros para desviar a los guardias. Aoi vigilaría las reacciones del sistema y avisaría si algo cambiaba.
+Haru encontró un conducto de mantenimiento que bajaba desde el anillo 1 hasta el piso -5. La puerta que había visto no era la cámara. Era la entrada. Lyra tenía acceso a las puertas intermedias con su designación. Mika provocaría una distracción en la zona de suministros para desviar a los guardias. Aoi vigilaría las reacciones del sistema y avisaría si algo cambiaba.
 
 Ren sería el que abriría la puerta final.
 
@@ -484,7 +484,7 @@ El conducto terminó en una compuerta.
 
 Haru se detuvo.
 
-—Nivel -5.
+—Piso -5.
 
 Lyra se acercó.
 
@@ -544,7 +544,7 @@ Lyra abrió la compuerta.
 
 ***
 
-El pasillo del nivel -5 era distinto a todo lo que Ren había visto.
+El pasillo del piso -5 era distinto a todo lo que Ren había visto.
 
 Las paredes no eran blancas. Eran negras, con vetas de luz azul que pulsaban al ritmo de algo lejano. El aire olía a tormenta. El suelo vibraba bajo sus pies.
 

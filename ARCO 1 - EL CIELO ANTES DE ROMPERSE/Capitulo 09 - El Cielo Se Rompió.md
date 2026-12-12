@@ -132,9 +132,7 @@ Alguien gritó un nombre. Otro contestó. Una mujer corrió con un niño en braz
 
 Gritos. Rezos. Autos arrancando sin dirección. Personas filmando con manos temblorosas. Puertas abriéndose. Ventanas cerrándose. Nombres llamándose de una casa a otra.
 
-Takumi se puso delante de su familia por instinto.
-
-Takumi buscó la mano de Miyako. Miyako ya estaba tomando la de Yui. Nadie lo dijo, pero todos entendieron que era una cadena.
+Takumi se puso delante de su familia por instinto y buscó la mano de Miyako. Miyako ya estaba tomando la de Yui. Nadie lo dijo, pero todos entendieron que era una cadena.
 
 Miyako abrazó a Yui, que temblaba sin soltar la manga de Ren.
 

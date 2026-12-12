@@ -112,9 +112,9 @@ Aoi también lo sintió.
 
 ---
 
-Al mediodía, se abrieron zonas de registro involuntario.
+Esa mañana, se abrieron zonas de registro involuntario.
 
-La frase era tan absurda que internet casi la convirtió en meme antes de entenderla.
+La frase era tan absurda que internet —que volvía a ratos, con la señal cada vez más intermitente— casi la convirtió en meme antes de entenderla.
 
 No había que inscribirse.
 

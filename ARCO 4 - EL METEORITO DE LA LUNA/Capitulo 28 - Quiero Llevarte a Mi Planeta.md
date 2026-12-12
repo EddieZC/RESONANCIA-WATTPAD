@@ -84,7 +84,7 @@ Lyra parpadeó.
 
 —¿Por qué?
 
-—Porque mi familia está aquí. Porque Aoi está aquí. Porque Yui tiene trece años y ya perdió una vez a su hermano en una partida, no pienso hacerlo en la vida real.
+—Porque mi familia está aquí. Porque Aoi está aquí. Porque Yui tiene trece años y esta vez no hay partida que se pueda repetir, no pienso arriesgarme en la vida real.
 
 —Ren.
 

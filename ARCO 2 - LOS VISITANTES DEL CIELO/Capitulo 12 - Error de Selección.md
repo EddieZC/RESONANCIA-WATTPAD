@@ -258,7 +258,7 @@ No eran combates todavía.
 
 Eran mediciones.
 
-Una mujer levantó una roca de entrenamiento bajo gravedad alterada. Un estudiante resolvió una secuencia de luces. Un anciano mantuvo la calma mientras criaturas holográficas corrían hacia él.
+Una mujer levantó una roca de entrenamiento bajo gravedad alterada. Una chica resolvió una secuencia de luces mientras el suelo se abría bajo sus pies. Un anciano mantuvo la calma cuando una criatura holográfica le olfateó el cuello. Un niño de diez años se quedó quieto, mirándola fijamente.
 
 Ren observaba en silencio.
 
@@ -269,8 +269,6 @@ Ese hombre iba a fallar por respirar demasiado rápido.
 Aquella chica escondía mejor equilibrio del que parecía.
 
 El holograma de la izquierda era señuelo.
-
-Una mujer intentó mantener la calma mientras el suelo se abría bajo sus pies. Un anciano resolvió un cubo de luces que cambiaba de forma. Un niño de diez años se quedó quieto mientras una criatura holográfica le olfateaba el cuello.
 
 Ren lo vio todo.
 

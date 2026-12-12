@@ -62,7 +62,7 @@ Ren cerró los ojos.
 
 ***
 
-Abajo, Aoi seguía mirando hacia el último nivel.
+Abajo, Aoi seguía mirando hacia el último anillo.
 
 Había algo raro.
 

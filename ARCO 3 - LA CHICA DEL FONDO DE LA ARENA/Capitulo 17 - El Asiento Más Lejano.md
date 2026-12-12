@@ -161,7 +161,7 @@ Ren no esperó a que el sistema le indicara asiento.
 
 Esta vez tenía un plan.
 
-La Arena estaba organizada por niveles concéntricos. Las zonas más cercanas a la plataforma central eran para seleccionados de alta prioridad, candidatos activos o personas que el sistema consideraba "relevantes", una palabra que Ren había empezado a odiar con una pasión tranquila.
+La Arena estaba organizada por anillos concéntricos. Las zonas más cercanas a la plataforma central eran para seleccionados de alta prioridad, candidatos activos o personas que el sistema consideraba "relevantes", una palabra que Ren había empezado a odiar con una pasión tranquila.
 
 Más arriba estaban los observadores.
 
@@ -201,7 +201,7 @@ Ren la miró con cansancio.
 
 No podía discutir con eso.
 
-Mientras subían, la Arena se llenaba de murmullos humanos. En las pantallas flotantes se repetían análisis de la derrota de Mateo, debates sobre pruebas emocionales, teorías sobre el sistema de compatibilidad anunciado después de la derrota de Mateo.
+Mientras subían, la Arena se llenaba de murmullos humanos. En las pantallas flotantes se repetían análisis de la derrota de Mateo, debates sobre pruebas emocionales, teorías sobre el sistema de compatibilidad que el Arena acababa de anunciar.
 
 La palabra aparecía en todas partes.
 
@@ -241,7 +241,7 @@ Pero no que convirtieran el cariño de otros en herramienta.
 
 ***
 
-Llegó al último nivel visible de gradas.
+Llegó al último anillo visible de gradas.
 
 Allí la Arena sonaba distinto.
 
@@ -317,9 +317,9 @@ Sacó el teléfono. La señal dentro de la Arena funcionaba cuando el sistema qu
 
 Aun así, escribió.
 
-Ren: "Estoy arriba."
+**Ren:** _Estoy arriba._
 
-Tardó dos segundos en enviarse.
+Tardó dos segundos en salir.
 
 Aoi levantó el teléfono.
 

@@ -312,7 +312,7 @@ La grada humana estalló.
 
 Yui, desde casa, señaló la pantalla.
 
-—¡Esa fue mi hermana! ¡Y mi hermano! ¡Somos genéticamente estratégicos!
+—¡Esa ha sido Haru! ¡Pero la idea fue de mi hermano! ¡Somos genéticamente estratégicos!
 
 Miyako la abrazó.
 

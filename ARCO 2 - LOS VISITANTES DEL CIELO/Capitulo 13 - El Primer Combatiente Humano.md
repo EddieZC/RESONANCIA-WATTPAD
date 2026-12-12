@@ -10,7 +10,7 @@ El primer combatiente humano no fue Ren.
 
 Gracias a todos los dioses conocidos, desconocidos y probablemente alienígenas.
 
-Ren se repitió eso tres veces cuando apareció de nuevo en su asiento de proximidad nivel 2.
+Ren se repitió eso tres veces cuando apareció de nuevo en su asiento del anillo 2.
 
 Era domingo. El segundo día de la Arena.
 
@@ -274,7 +274,7 @@ Daichi miró sus manos.
 
 —Todavía no lo sé.
 
-—Lo sabemos.
+—Lo sabemos —dijo la figura enmascarada—.
 
 Ren sintió que la frase le pertenecía.
 

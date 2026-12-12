@@ -266,7 +266,7 @@ Haru se giró.
 
 Mika señaló la pantalla.
 
-—Los nombres cambian. Las fechas no. —Se inclinó—. Mirá. Todos los registros tienen un intervalo de... ¿cuánto es eso? ¿Doce años?
+—Los nombres cambian. Las fechas no. —Se inclinó—. Mira. Todos los registros tienen un intervalo de... ¿cuánto es eso? ¿Doce años?
 
 Haru tecleó.
 
@@ -506,7 +506,7 @@ Bajaron por una escalera de servicio, cruzaron un pasillo lleno de tuberías y s
 
 ***
 
-Salieron por un pasillo de servicio, bajaron dos niveles y se detuvieron junto a una ventana que daba al exterior de la Arena.
+Salieron por un pasillo de servicio, bajaron dos pisos y se detuvieron junto a una ventana que daba al exterior de la Arena.
 
 Nadie los seguía.
 

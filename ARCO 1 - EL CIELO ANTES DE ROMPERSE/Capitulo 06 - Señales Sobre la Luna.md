@@ -312,7 +312,9 @@ Uno. Dos. Tres.
 
 Ren contó los intervalos sin querer. Eran exactos. Demasiado exactos.
 
-—No es un mensaje —escribió Aoi—. Es una cuenta.
+Aoi escribió:
+
+—No es un mensaje. Es una cuenta.
 
 Ren sintió el estómago cerrarse.
 

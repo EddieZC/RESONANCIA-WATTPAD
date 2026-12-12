@@ -347,7 +347,7 @@ Los desaparecidos cada doce años, tres meses y siete días; “el tercero está
 Resolver: Arco 6, capítulo 48; Arco 9, capítulo 72.
 
 Capítulo 30
-El nivel 1; la puerta.
+El anillo 1; la puerta.
 Resolver: Arco 5, capítulo 33.
 
 Capítulo 31
@@ -567,7 +567,7 @@ la única forma de que el lector siga el ritmo de las pruebas.
 | 30 (lunes) | **18** | 27 | R-0001. "El sujeto no fue creado. Fue esperado." |
 | 30 (lunes, noche) | **18** | 28 | La oferta de Lyra y el bloqueo. Sincronización 2,8 % |
 | 31 (martes) | **19** | 29 | Los que nunca regresaron. "Te estábamos esperando" |
-| 32 (miércoles) | **20** | 30 | El último asiento. "REUBICACIÓN: NIVEL 1" |
+| 32 (miércoles) | **20** | 30 | El último asiento. "REUBICACIÓN: ANILLO 1" |
 | 33 (jueves) | **21** | 31 | La decisión. El grupo. "ACCESO CONCEDIDO, SUJETO R" |
 | 33 (jueves, noche) | **21** | 32 | La cámara de resonancia. "Es el heredero" |
 

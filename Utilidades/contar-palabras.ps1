@@ -129,6 +129,14 @@ if ($Actualizar09 -and (Test-Path $ruta09)) {
                 continue
             }
         }
+        # --- total acumulado de los arcos
+        if ($l -match '^\*\*Total de los arcos\s+(\d+)[\u2010-\u2015-](\d+):\*\*\s*[\d\.]+\s*palabras\.') {
+            $desde = [int]$Matches[1]; $hasta = [int]$Matches[2]
+            $suma = 0
+            foreach ($k in $porArco.Keys) { if ($k -ge $desde -and $k -le $hasta) { $suma += $porArco[$k] } }
+            $nuevas.Add(('**Total de los arcos {0}-{1}:** {2} palabras.' -f $desde, $hasta, (Format-Num $suma)))
+            continue
+        }
         $nuevas.Add($l)
     }
     Set-Content -Path $ruta09 -Value $nuevas -Encoding UTF8

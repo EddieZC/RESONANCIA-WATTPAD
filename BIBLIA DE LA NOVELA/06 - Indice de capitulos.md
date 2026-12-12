@@ -467,11 +467,16 @@ de su escondite.
 toda la vida sentándose al final para no tener que elegir. Ren admite que no
 teme morir, sino convertirse en alguien que lastima a los demás. Mika y Haru se
 suman con comida y datos; Haru revela que el sistema lleva registrando a Ren
-desde el primer día. El asiento se ilumina: **“OBSERVADOR DETECTADO”** y
-**“REUBICACIÓN AUTORIZADA: NIVEL 1”**. La grada lo lleva al centro de la Arena.
-Al final, Haru descubre que el nivel 1 no es una grada, sino una puerta.
+desde el primer día. El asiento se ilumina: **“SUJETO R — ASIGNACIÓN DE
+ASIENTO”** y **“REUBICACIÓN AUTORIZADA: ANILLO 1”**. La grada lo lleva al
+centro de la Arena. Al final, Haru descubre que el anillo 1 no es una grada,
+sino una puerta.
 
-**Siembra:** la reubicación al nivel 1, la puerta bajo la plataforma y la frase
+**Nota:** el sistema ya no anuncia “OBSERVADOR DETECTADO” aquí. Se eliminó
+(Fase 1) porque revelaba un capítulo antes de que el cap. 32 explicase qué es
+un Observador.
+
+**Siembra:** la reubicación al anillo 1, la puerta bajo la plataforma y la frase
 “BIENVENIDO AL CENTRO, SUJETO R”.
 
 ### 31. La Decisión

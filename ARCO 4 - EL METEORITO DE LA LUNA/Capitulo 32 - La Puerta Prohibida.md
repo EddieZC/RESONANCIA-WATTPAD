@@ -468,7 +468,7 @@ Y, muy lejos, la alarma.
 
 ***
 
-Salieron al nivel -1.
+Salieron al piso -1.
 
 La Arena estaba en silencio.
 
@@ -616,14 +616,14 @@ El representante apoyó una mano en la consola.
 
 La Luna emitió un pulso.
 
-—No es un sujeto —dijo el representante—. Es el heredero.
-
-Los observadores intercambiaron miradas. Nadie se atrevió a contradecirlo. En la pantalla, la Luna seguía brillando con un pulso rojo.
-
-Una grieta de luz apareció en su superficie. No era un cráter. Era una línea recta, perfecta, como una puerta que empezaba a abrirse.
-
 —¿Cuánto tiempo tenemos? —preguntó una voz.
 
 —Menos del que creemos —respondió el representante.
+
+—No es un sujeto —dijo el representante—. Es el heredero.
+
+Los observadores intercambiaron miradas. Nadie se atrevió a contradecirlo.
+
+En la pantalla, la Luna seguía brillando con un pulso rojo. Una grieta de luz apareció en su superficie. No era un cráter. Era una línea recta, perfecta, como una puerta que empezaba a abrirse.
 
 **FIN DEL ARCO 4.**

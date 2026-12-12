@@ -170,7 +170,7 @@ Aoi miró hacia las gradas.
 
 Lo encontró enseguida.
 
-Ren, de pie, varios niveles más cerca del centro.
+Ren, de pie, varios anillos más cerca del centro.
 
 Ella levantó la mano.
 

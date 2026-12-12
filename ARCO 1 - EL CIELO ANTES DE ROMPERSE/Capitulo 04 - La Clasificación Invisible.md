@@ -370,9 +370,7 @@ Pero sus ojos parecían estar muy lejos de aquella cocina.
 
 —No respondan encuestas.
 
-—Y si algo aparece solo...
-
-...me lo dicen inmediatamente.
+—Y si algo aparece solo... me lo dicen inmediatamente.
 
 Yui arqueó una ceja.
 

@@ -68,11 +68,11 @@ La pantalla tardó más esta vez.
 
 Lyra cerró los ojos.
 
-—Autorización de observación directa. Nivel cuatro.
+—Autorización de observación directa. Piso cuatro.
 
 "ACCESO DENEGADO."
 
-—Nivel tres.
+—Piso tres.
 
 "ACCESO DENEGADO."
 
@@ -547,8 +547,6 @@ Mika los miró.
 Al otro lado de la Arena, Lyra miraba la pantalla del archivo.
 
 La línea seguía ahí.
-
-> "Si este individuo despierta, la Arena dejará de existir."
 
 Lyra cerró los ojos.
 

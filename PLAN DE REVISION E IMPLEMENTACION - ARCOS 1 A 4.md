@@ -584,40 +584,77 @@ contar-palabras.ps1     →  51.813 palabras, 09 sincronizado
 
 ---
 
-### FASE 1 — P0: correcciones de máximo impacto · 1 sesión
+### FASE 1 — P0: correcciones de máximo impacto · 1 sesión · **COMPLETADA**
+
+> **Estado: cerrada.** Los 21 puntos pendientes están aplicados en los
+> capítulos. El punto 1.22 (cronología de `08`) ya se había cerrado en la
+> Fase 0.
 
 **Objetivo:** eliminar lo que rompe la lectura en ver. Cambios quirúrgicos,
 sin reescribir capítulos.
 
-| Orden | Acción | Archivos |
-|---|---|---|
-| 1.1 | Ruptura de cuarta pared (A1) | `27` (2 líneas) |
-| 1.2 | Bloque duplicado del cap. 12 (A5) | `12` (13 líneas) |
-| 1.3 | Diálogo roto (B6) | `27` (4 líneas) |
-| 1.4 | Voseo (B5) | `29` (1 palabra) |
-| 1.5 | Lógica de Yui (B4) | `28` (1 línea) |
-| 1.6 | Sintaxis rota (B13) | `27` (1 línea) |
-| 1.7 | Takumi duplicado (F8) | `9` (2 líneas) |
-| 1.8 | Diálogo partido sin guion (F6) | `3` (3 sitios), `4` (1 sitio) |
-| 1.9 | Atribución rota (F7) | `6` (1 línea) |
-| 1.10 | `OBSERVADOR DETECTADO` (B1) | `30` (1 línea) |
-| 1.11 | Presión prematura del símbolo (B2) | `27` (1 línea) |
-| 1.12 | Doble cierre (B9) | `32` (reordenar 619-627) |
-| 1.13 | Doble "Al mediodía" (B15) | `11` (1 línea) |
-| 1.14 | Hablante perdido (B18) | `13` (1 línea) |
-| 1.15 | Haru "va a mi clase" (B16) | `14` (1 línea) |
-| 1.16 | Internet que regresa (B19) | `11` (1 línea) |
-| 1.17 | Regla de proximidad (B17) | `12`, `15`, `25`, `30` + `04` |
-| 1.18 | "Tardó dos segundos en enviarse" (B21) | `17` (1 palabra) |
-| 1.19 | "después de la derrota de Mateo" ×2 (B22) | `17` (1 oración) |
-| 1.20 | Aoi como hermana de Yui (B25) | `22` (1 línea) |
-| 1.21 | Advertencia citada 3 veces (B28) | `24` (cortar `551`) |
-| 1.22 | Cronología de `08` (A6) | `08` §9 |
+| Orden | Acción | Estado | Archivo |
+|---|---|---|---|
+| 1.1 | Ruptura de cuarta pared (A1) | ✅ | `27` → "una de las pruebas antiguas" / "En las antiguas podíamos fingir" |
+| 1.2 | Bloque duplicado del cap. 12 (A5) | ✅ | `12` → montaje único (roca, luces, anciano, niño de diez años) |
+| 1.3 | Diálogo roto (B6) | ✅ | `27` → "¿Por qué? / Porque no es humano." |
+| 1.4 | Voseo (B5) | ✅ | `29` → "Mira." |
+| 1.5 | Lógica de Yui (B4) | ✅ | `28` → "esta vez no hay partida que se pueda repetir" |
+| 1.6 | Sintaxis rota (B13) | ✅ | `27` → "un lector portátil que nadie sabía de dónde había salido" |
+| 1.7 | Takumi duplicado (F8) | ✅ | `9` → un solo párrafo |
+| 1.8 | Diálogo partido sin guion (F6) | ✅ | `3` (4 sitios), `4` (1 sitio) |
+| 1.9 | Atribución rota (F7) | ✅ | `6` → "Aoi escribió:" + diálogo aparte |
+| 1.10 | `OBSERVADOR DETECTADO` (B1) | ✅ | `30` → "SUJETO R — ASIGNACIÓN DE ASIENTO" |
+| 1.11 | Presión prematura del símbolo (B2) | ✅ | `27` → "una presión en el pecho, como si algo le respondiera" |
+| 1.12 | Doble cierre (B9) | ✅ | `32` → "¿Cuánto tiempo tenemos?" primero; el capítulo cierra en la imagen de la grieta de luz |
+| 1.13 | Doble "Al mediodía" (B15) | ✅ | `11` → "Esa mañana" / "Al mediodía" |
+| 1.14 | Hablante perdido (B18) | ✅ | `13` → "—Lo sabemos —dijo la figura enmascarada—." |
+| 1.15 | Haru "va a mi clase" (B16) | ✅ | `14` → "Va a mi año." |
+| 1.16 | Internet que regresa (B19) | ✅ | `11` → "internet —que volvía a ratos, con la señal cada vez más intermitente—" |
+| 1.17 | Anillos y pisos (B17) | ✅ | `13`, `14`, `15`, `17`, `18`, `24`, `26`, `29`, `30`, `31`, `32` |
+| 1.18 | "Tardó dos segundos en enviarse" (B21) | ✅ | `17` → "en salir" + chat homologado a `**Ren:** _…_` |
+| 1.19 | "derrota de Mateo" ×2 (B22) | ✅ | `17` |
+| 1.20 | Aoi como hermana de Yui (B25) | ✅ | `22` → "¡Esa ha sido Haru! ¡Pero la idea fue de mi hermano!" |
+| 1.21 | Advertencia citada 3 veces (B28) | ✅ | `24` → tercera cita eliminada |
+| 1.22 | Cronología de `08` (A6) | ✅ | `08` §9 (cerrado en Fase 0) |
 
-**Criterio de aceptación:** el cap. 27 no nombra ningún arco; no queda ningún
-"Arc N" en el texto; `08` §9 coincide con los capítulos; ningún capítulo
-empieza y termina con el mismo "Al mediodía"; ninguna frase de aviso se
-repite tres veces en el mismo capítulo.
+**Correcciones adicionales no listadas en el plan original**, detectadas al
+ejecutar y resueltas en el mismo pase:
+
+- `3` — el discurso "Si sigo atacando..." estaba partido en **cinco**
+  párrafos sin raya. Reunido en uno.
+- `4` — la enumeración de Takumi tenía el mismo problema.
+- `6` — la atribución iba incrustada en mitad del diálogo.
+- `12` — el montaje de observaciones tenía dos versiones encimadas; además
+  "chica" y "anciano" ahora tienen referente claro en las observaciones de Ren.
+- `24` — "Nivel cuatro" / "Nivel tres" pasaron a "Piso cuatro" / "Piso tres"
+  para no colisionar con los anillos.
+- `30` — se corrigió una etiqueta duplicada que se había creado al cambiar
+  "OBSERVADOR DETECTADO": ahora el aviso y la asignación son distintos
+  ("ASIGNACIÓN DE ASIENTO" → "REUBICACIÓN AUTORIZADA: ANILLO 1").
+- `09` — se añadió al script la actualización de los totales acumulados
+  ("Total de los arcos 1-3" y "1-4"), que se habían quedado desfasados.
+
+**Biblia actualizada por los cambios de esta fase:** `06` (cap. 30: etiquetas
+y "anillo 1"), `08` (pista del cap. 30 y tabla de cronología), `09` (recuentos
+y totales).
+
+**Criterio de aceptación — verificado:**
+
+```
+✔ Ningún capítulo nombra un arco de la novela
+✔ Ningún bloque duplicado dentro de un mismo capítulo
+✔ Ningún "Observador" anunciado por el sistema antes del cap. 32
+✔ El símbolo no se nombra bajo la piel antes del cap. 32
+✔ Un solo "Al mediodía" por capítulo
+✔ "Anillo" y "piso" ya no se confunden
+✔ 09 sincronizado: 51.803 palabras
+```
+
+**Pendiente de la Fase 1 → Fase 2:** siguen 13 bloques de diálogo duplicados
+entre capítulos y 22 problemas de formato (comillas, separador `---`, coma
+decimal, espacio antes de `%`). Los bloques los resuelve la Fase 2; el
+formato, la Fase 5.
 
 ---
 

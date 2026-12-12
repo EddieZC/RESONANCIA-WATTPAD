@@ -12,7 +12,7 @@ Solo una voz neutra que repetía nombres.
 
 —Sujeto 114. Sujeto 115. Presentarse en la cámara de sincronización.
 
-Ren estaba en el pasillo lateral, con la espalda contra la pared y el cristal de datos en el bolsillo. Lyra estaba a su lado, revisando un lector portátil que había aparecido de no sabía dónde.
+Ren estaba en el pasillo lateral, con la espalda contra la pared y el cristal de datos en el bolsillo. Lyra estaba a su lado, revisando un lector portátil que nadie sabía de dónde había salido.
 
 —¿Siempre llevas uno de esos? —preguntó Ren.
 
@@ -56,9 +56,9 @@ Ren se quedó en silencio.
 
 —Resonancia compartida. Confianza. Compatibilidad. —Lyra guardó el lector—. El sistema quiere saber qué pasa cuando dos personas resonan al mismo tiempo.
 
-—Eso suena a una prueba de Arc 3.
+—Eso suena a una de las pruebas antiguas.
 
-—Es peor. —Lyra lo miró—. En Arc 3 podíamos fingir. Aquí no.
+—Es peor. —Lyra lo miró—. En las antiguas podíamos fingir. Aquí no.
 
 Ren pensó en Aoi.
 
@@ -298,7 +298,7 @@ Ella no respondió.
 
 —No puedo decírtelo.
 
-—Lyra, ¿qué es?
+—¿Por qué?
 
 —Porque no es humano.
 
@@ -530,7 +530,7 @@ Ren leyó la frase dos veces.
 
 Luego miró su mano.
 
-Por un segundo, sintió el símbolo bajo la piel, como una presión que respondía.
+Por un segundo, sintió una presión en el pecho, como si algo le respondiera.
 
 —Lyra.
 

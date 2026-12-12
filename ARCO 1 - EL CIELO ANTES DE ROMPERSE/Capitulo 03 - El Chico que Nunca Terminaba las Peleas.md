@@ -180,9 +180,7 @@ También era el peor lugar posible.
 
 Las voces aparecieron antes que las personas.
 
-—Oye.
-
-¿No ibas a prestarnos algo?
+—Oye. ¿No ibas a prestarnos algo?
 
 El chico sintió que el estómago se le cerraba.
 
@@ -268,11 +266,7 @@ Sino porque ni siquiera parecía necesitar hacerlo.
 
 Ren respiró una sola vez.
 
-—Ya está.
-
-No hay nada que ganar aquí.
-
-Váyanse.
+—Ya está. No hay nada que ganar aquí. Váyanse.
 
 Los tres se miraron entre ellos.
 
@@ -340,9 +334,7 @@ Miró hacia el pequeño espacio que separaba ambas casas.
 
 Era un silencio que Aoi conocía bien.
 
-—Porque si la termino...
-
-esperarán que la siguiente también termine igual.
+—Porque si la termino, esperarán que la siguiente también termine igual.
 
 Ella frunció el ceño.
 
@@ -350,15 +342,7 @@ Ella frunció el ceño.
 
 Ren sonrió apenas.
 
-—Si sigo atacando cuando ya no hace falta...
-
-dejo de defender a alguien.
-
-Empiezo a pelear por mí.
-
-Y ya vi lo que pasa cuando alguien no sabe cuándo detenerse.
-
-No quiero convertirme en esa persona.
+—Si sigo atacando cuando ya no hace falta, dejo de defender a alguien. Empiezo a pelear por mí. Y ya vi lo que pasa cuando alguien no sabe cuándo detenerse. No quiero convertirme en esa persona.
 
 Aoi permaneció callada.
 

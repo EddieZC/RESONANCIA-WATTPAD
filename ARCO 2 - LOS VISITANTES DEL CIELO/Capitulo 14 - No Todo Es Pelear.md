@@ -16,7 +16,7 @@ Yui, desde la sala, levantó ambos brazos.
 
 —¡Gracias! ¡Por fin alguien respeta estadísticas!
 
-Ren, sentado otra vez en proximidad nivel 2, tuvo un mal presentimiento inmediato.
+Ren, sentado otra vez en el anillo 2, tuvo un mal presentimiento inmediato.
 
 Mika apareció a su lado con una barra de cereal.
 
@@ -234,7 +234,7 @@ Yui la miró.
 
 —¿Lo conoces?
 
-—Va a mi clase. El del papel.
+—Va a mi año. El del papel.
 
 —¿El del papel?
 
