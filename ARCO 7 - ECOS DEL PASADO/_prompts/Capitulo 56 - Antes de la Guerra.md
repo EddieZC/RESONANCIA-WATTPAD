@@ -5,7 +5,6 @@
 ## Capítulo 56 — Antes de la Guerra
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 84.
 > **Extensión objetivo:** 3.000–4.000 palabras (cierre de arco).
 > **POV:** Ren, tercera persona limitada.
 

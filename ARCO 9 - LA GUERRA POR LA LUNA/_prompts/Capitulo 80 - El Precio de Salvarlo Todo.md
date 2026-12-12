@@ -5,7 +5,6 @@
 ## Capítulo 80 — El Precio de Salvarlo Todo
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 121 y 122.
 > **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 

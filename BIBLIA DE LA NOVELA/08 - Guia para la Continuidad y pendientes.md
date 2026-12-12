@@ -11,8 +11,7 @@ Toda modificación importante debe registrarse.
 > **Nota de continuidad:** este documento es la guía de trabajo. El resumen
 > canónico por arco está en `05 - Resumen de arcos.md` y el detalle capítulo
 > por capítulo en `06 - Indice de capitulos.md`. La lista rápida está en
-> `09 - Lista de capitulos vigente.md`. El plan original de 150 capítulos está
-> en `10 - Indice antiguo (plan original).md`.
+> `09 - Lista de capitulos vigente.md`.
 
 ---
 

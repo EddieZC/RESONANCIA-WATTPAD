@@ -5,7 +5,6 @@
 ## Capítulo 61 — La Guerra Olvidada
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 91 y 92.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada.
 

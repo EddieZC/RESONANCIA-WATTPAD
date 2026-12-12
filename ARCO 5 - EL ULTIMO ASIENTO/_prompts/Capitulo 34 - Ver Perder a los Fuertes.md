@@ -5,7 +5,6 @@
 ## Capítulo 34 — Ver Perder a los Fuertes
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 51 y 52.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

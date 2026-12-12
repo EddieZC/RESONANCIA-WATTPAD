@@ -5,7 +5,6 @@
 ## Capítulo 88 — El Último Asiento
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 145–150 y el epílogo.
 > **Extensión objetivo:** 3.000–4.000 palabras (cierre de la novela).
 > **POV:** Ren, tercera persona limitada.
 

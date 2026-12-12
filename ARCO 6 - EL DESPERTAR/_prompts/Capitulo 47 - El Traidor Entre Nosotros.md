@@ -5,7 +5,6 @@
 ## Capítulo 47 — El Traidor Entre Nosotros
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 70 y 71.
 > **Extensión objetivo:** 2.200–2.900 palabras.
 > **POV:** Ren, tercera persona limitada.
 

@@ -5,7 +5,6 @@
 ## Capítulo 70 — La Caída del Rival
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 105.
 > **Extensión objetivo:** 2.200–3.000 palabras.
 > **POV:** Ren, tercera persona limitada.
 

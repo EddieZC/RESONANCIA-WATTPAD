@@ -5,7 +5,6 @@
 ## Capítulo 59 — La Decisión de Lyra
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 89.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada (con escenas de Lyra).
 

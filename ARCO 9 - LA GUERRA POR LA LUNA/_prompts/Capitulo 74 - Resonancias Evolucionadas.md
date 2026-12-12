@@ -5,7 +5,6 @@
 ## Capítulo 74 — Resonancias Evolucionadas
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 110 y 111.
 > **Extensión objetivo:** 2.200–2.900 palabras.
 > **POV:** Ren, tercera persona limitada.
 

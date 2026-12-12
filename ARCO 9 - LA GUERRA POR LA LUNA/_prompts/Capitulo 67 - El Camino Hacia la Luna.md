@@ -5,7 +5,6 @@
 ## Capítulo 67 — El Camino Hacia la Luna
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 101.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

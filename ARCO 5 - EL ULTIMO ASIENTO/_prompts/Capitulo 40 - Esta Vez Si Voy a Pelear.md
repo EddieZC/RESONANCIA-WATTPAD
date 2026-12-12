@@ -5,7 +5,6 @@
 ## Capítulo 40 — Esta Vez Sí Voy a Pelear
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 60.
 > **Extensión objetivo:** 3.000–4.000 palabras (cierre de arco).
 > **POV:** Ren, tercera persona limitada.
 

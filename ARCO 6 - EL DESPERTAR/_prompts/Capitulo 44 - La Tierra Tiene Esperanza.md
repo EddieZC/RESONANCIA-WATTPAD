@@ -5,7 +5,6 @@
 ## Capítulo 44 — La Tierra Tiene Esperanza
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 66 y 67.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

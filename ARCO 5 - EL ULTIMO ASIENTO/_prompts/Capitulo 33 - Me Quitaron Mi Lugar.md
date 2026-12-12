@@ -5,7 +5,6 @@
 ## Capítulo 33 — Me Quitaron Mi Lugar
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 49 y 50.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

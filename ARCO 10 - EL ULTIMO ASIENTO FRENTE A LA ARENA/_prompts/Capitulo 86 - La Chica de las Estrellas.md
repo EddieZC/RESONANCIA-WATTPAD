@@ -5,7 +5,6 @@
 ## Capítulo 86 — La Chica de las Estrellas
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 137, 138, 139 y 140.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada (con escenas de Aoi).
 

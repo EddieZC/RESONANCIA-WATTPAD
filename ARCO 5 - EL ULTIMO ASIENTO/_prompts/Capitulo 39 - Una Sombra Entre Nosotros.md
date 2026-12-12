@@ -5,7 +5,6 @@
 ## Capítulo 39 — Una Sombra Entre Nosotros
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 58 y 59.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada.
 

@@ -5,7 +5,6 @@
 ## Capítulo 57 — El Despertar del Vacío
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 85 y 86.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada.
 

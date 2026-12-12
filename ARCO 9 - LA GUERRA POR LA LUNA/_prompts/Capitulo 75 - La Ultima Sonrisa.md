@@ -5,7 +5,6 @@
 ## Capítulo 75 — La Última Sonrisa
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 112 y 113.
 > **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 

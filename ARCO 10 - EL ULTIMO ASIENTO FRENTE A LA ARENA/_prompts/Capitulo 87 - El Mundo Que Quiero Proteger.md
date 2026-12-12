@@ -5,7 +5,6 @@
 ## Capítulo 87 — El Mundo Que Quiero Proteger
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 141, 142, 143 y 144.
 > **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada (con una breve escena de Aoi).
 

@@ -5,7 +5,6 @@
 ## Capítulo 43 — Resonancia Despierta
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 64 y 65.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada.
 

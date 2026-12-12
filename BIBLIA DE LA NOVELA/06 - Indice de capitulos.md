@@ -6,8 +6,7 @@ RESONANCIA: El Último Asiento Frente a la Arena
 > estructura completa queda en **88 capítulos**. Este índice contiene la versión
 > vigente: los arcos 1–4 incluyen función y resumen; los arcos 5–10 listan los
 > títulos y remiten a `09 - Lista de capitulos vigente.md` y a los prompts para
-> la función detallada. El plan original de 150 capítulos quedó archivado en
-> `10 - Indice antiguo (plan original).md`.
+> la función detallada.
 >
 > Conteo de palabras y lista rápida: `09 - Lista de capitulos vigente.md`.
 > Resumen por arco: `05 - Resumen de arcos.md`.
@@ -625,8 +624,7 @@ Luna responde.
 # CIERRE DE LA ESTRUCTURA
 
 > La novela queda completa en **88 capítulos**: 1–32 escritos y 33–88 con
-> prompts listos. El plan original de 150 capítulos quedó archivado en
-> `10 - Indice antiguo (plan original).md`.
+> prompts listos.
 >
 > Prompts por arco:
 > - `ARCO 5 - EL ULTIMO ASIENTO/_prompts/` (33–40)

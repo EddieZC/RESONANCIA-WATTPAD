@@ -5,7 +5,6 @@
 ## Capítulo 72 — El Corazón del Meteorito
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 107 y 108.
 > **Extensión objetivo:** 2.200–2.900 palabras.
 > **POV:** Ren, tercera persona limitada.
 

@@ -5,7 +5,6 @@
 ## Capítulo 29 — Los Que Nunca Regresaron
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 45.
 > **Extensión objetivo:** 1.800–2.500 palabras (mínimo 1.500).
 > **POV:** Ren, tercera persona limitada.
 

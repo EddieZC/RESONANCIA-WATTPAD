@@ -5,7 +5,6 @@
 ## Capítulo 64 — El Humano Que Eligió
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 96 y 97.
 > **Extensión objetivo:** 2.200–2.900 palabras.
 > **POV:** Ren, tercera persona limitada.
 

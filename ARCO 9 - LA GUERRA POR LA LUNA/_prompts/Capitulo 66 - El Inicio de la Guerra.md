@@ -5,7 +5,6 @@
 ## Capítulo 66 — El Inicio de la Guerra
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 99 y 100.
 > **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 

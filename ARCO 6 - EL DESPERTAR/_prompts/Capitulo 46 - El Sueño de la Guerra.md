@@ -5,7 +5,6 @@
 ## Capítulo 46 — El Sueño de la Guerra
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 69.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

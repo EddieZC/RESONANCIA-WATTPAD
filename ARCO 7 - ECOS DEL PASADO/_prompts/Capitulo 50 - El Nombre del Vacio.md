@@ -5,7 +5,6 @@
 ## Capítulo 50 — El Nombre del Vacío
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 75 y 76.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

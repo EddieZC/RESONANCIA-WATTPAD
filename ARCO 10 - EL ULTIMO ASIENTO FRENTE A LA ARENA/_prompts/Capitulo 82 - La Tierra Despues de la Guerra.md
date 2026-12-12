@@ -5,7 +5,6 @@
 ## Capítulo 82 — La Tierra Después de la Guerra
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 125, 126 y 127.
 > **Extensión objetivo:** 1.500–2.200 palabras.
 > **POV:** Aoi, tercera persona limitada.
 

@@ -5,7 +5,6 @@
 ## Capítulo 84 — El Mundo Más Allá de la Luna
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 130, 131 y 132.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada.
 

@@ -5,7 +5,6 @@
 ## Capítulo 49 — El Archivo Prohibido
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 73 y 74.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

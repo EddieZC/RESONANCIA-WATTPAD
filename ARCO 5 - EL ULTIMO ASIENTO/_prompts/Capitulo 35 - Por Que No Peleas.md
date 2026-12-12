@@ -5,7 +5,6 @@
 ## Capítulo 35 — ¿Por Qué No Peleas?
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 53 y 54.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

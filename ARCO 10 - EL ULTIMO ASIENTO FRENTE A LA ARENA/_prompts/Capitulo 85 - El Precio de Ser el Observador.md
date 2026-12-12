@@ -5,7 +5,6 @@
 ## Capítulo 85 — El Precio de Ser el Observador
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 133, 134, 135 y 136.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

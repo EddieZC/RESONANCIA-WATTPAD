@@ -5,7 +5,6 @@
 ## Capítulo 81 — El Silencio de la Luna
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 123 y 124.
 > **Extensión objetivo:** 3.000–4.000 palabras (cierre de arco).
 > **POV:** Aoi, tercera persona limitada.
 

@@ -5,7 +5,6 @@
 ## Capítulo 54 — El Humano Más Peligroso
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 81 y 82.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada.
 

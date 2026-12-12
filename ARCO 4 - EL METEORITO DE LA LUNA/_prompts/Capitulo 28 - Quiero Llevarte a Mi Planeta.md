@@ -5,7 +5,6 @@
 ## Capítulo 28 — Quiero Llevarte a Mi Planeta
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 43 y 44.
 > **Extensión objetivo:** 1.800–2.500 palabras (mínimo 1.500).
 > **POV:** Ren, tercera persona limitada.
 

@@ -1,10 +1,9 @@
 # LISTA DE CAPÍTULOS VIGENTE
 
 Esta lista refleja la numeración real de los archivos después de reestructurar
-los arcos 1–4 y preparar los prompts de los arcos 5–10. El plan original de
-150 capítulos quedó archivado en `10 - Indice antiguo (plan original).md`. El
-resumen narrativo por arco está en `05 - Resumen de arcos.md` y el detalle
-capítulo por capítulo en `06 - Indice de capitulos.md`.
+los arcos 1–4 y preparar los prompts de los arcos 5–10. El resumen narrativo
+por arco está en `05 - Resumen de arcos.md` y el detalle capítulo por capítulo
+en `06 - Indice de capitulos.md`.
 
 ## Arco 1 — El Cielo Antes de Romperse (1–9)
 
@@ -181,4 +180,3 @@ capítulo por capítulo en `06 - Indice de capitulos.md`.
 
 - La novela queda completa en **88 capítulos**.
 - 1–32 están escritos; 33–88 tienen prompts listos.
-- El plan original de 150 capítulos está en `10 - Indice antiguo (plan original).md`.

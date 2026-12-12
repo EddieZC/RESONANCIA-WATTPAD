@@ -5,7 +5,6 @@
 ## Capítulo 58 — El Precio del Poder
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 87 y 88.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

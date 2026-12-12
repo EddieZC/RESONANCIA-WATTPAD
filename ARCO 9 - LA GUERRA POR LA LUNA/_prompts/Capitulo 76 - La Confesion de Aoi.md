@@ -5,7 +5,6 @@
 ## Capítulo 76 — La Confesión de Aoi
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 114.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

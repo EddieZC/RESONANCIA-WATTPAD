@@ -5,7 +5,6 @@
 ## Capítulo 51 — ¿Me Estabas Usando?
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 77 y 78.
 > **Extensión objetivo:** 2.200–3.000 palabras.
 > **POV:** Ren, tercera persona limitada.
 

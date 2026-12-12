@@ -5,7 +5,6 @@
 ## Capítulo 25 — Zona Restringida
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 37 y 38.
 > **Extensión objetivo:** 1.800–2.500 palabras (mínimo 1.500).
 > **POV:** Ren, tercera persona limitada.
 

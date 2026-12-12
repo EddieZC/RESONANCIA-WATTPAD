@@ -5,7 +5,6 @@
 ## Capítulo 78 — Resonancia Total
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 117 y 118.
 > **Extensión objetivo:** 2.200–2.900 palabras.
 > **POV:** Ren, tercera persona limitada.
 

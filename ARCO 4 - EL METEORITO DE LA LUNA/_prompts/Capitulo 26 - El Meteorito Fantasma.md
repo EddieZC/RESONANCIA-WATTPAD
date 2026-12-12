@@ -5,7 +5,6 @@
 ## Capítulo 26 — El Meteorito Fantasma
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 39 y 40.
 > **Extensión objetivo:** 1.800–2.500 palabras (mínimo 1.500).
 > **POV:** Ren, tercera persona limitada.
 

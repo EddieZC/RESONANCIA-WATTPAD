@@ -5,7 +5,6 @@
 ## Capítulo 69 — La Guerra de las Civilizaciones
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 103 y 104.
 > **Extensión objetivo:** 2.200–2.900 palabras.
 > **POV:** Ren, tercera persona limitada.
 

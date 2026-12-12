@@ -5,7 +5,6 @@
 ## Capítulo 27 — El Humano de Resonancia Anómala
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 41 y 42.
 > **Extensión objetivo:** 1.800–2.500 palabras (mínimo 1.500).
 > **POV:** Ren, tercera persona limitada.
 

@@ -5,7 +5,6 @@
 ## Capítulo 30 — El Último Asiento
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 46.
 > **Extensión objetivo:** 1.800–2.500 palabras (mínimo 1.500).
 > **POV:** Ren, tercera persona limitada.
 

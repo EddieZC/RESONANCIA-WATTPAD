@@ -5,7 +5,6 @@
 ## Capítulo 32 — La Puerta Prohibida
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 48.
 > **Extensión objetivo:** 2.000–3.000 palabras (cierre de arco).
 > **POV:** Ren, tercera persona limitada.
 

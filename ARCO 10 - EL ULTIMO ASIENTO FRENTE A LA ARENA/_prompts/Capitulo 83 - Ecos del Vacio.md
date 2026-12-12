@@ -5,7 +5,6 @@
 ## Capítulo 83 — Ecos del Vacío
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 128 y 129.
 > **Extensión objetivo:** 1.500–2.200 palabras.
 > **POV:** Aoi, tercera persona limitada.
 

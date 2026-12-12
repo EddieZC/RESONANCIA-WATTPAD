@@ -5,7 +5,6 @@
 ## Capítulo 55 — La Chica Que Se Quedó
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 83.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

@@ -5,7 +5,6 @@
 ## Capítulo 48 — El Precio del Despertar
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 72.
 > **Extensión objetivo:** 3.000–4.000 palabras (cierre de arco y de saga).
 > **POV:** Ren, tercera persona limitada.
 

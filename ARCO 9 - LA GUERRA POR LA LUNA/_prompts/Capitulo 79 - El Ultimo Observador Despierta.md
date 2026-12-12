@@ -5,7 +5,6 @@
 ## Capítulo 79 — El Último Observador Despierta
 
 > **Estado:** pendiente de escritura.
-> **Base:** fusión de los antiguos capítulos 119 y 120.
 > **Extensión objetivo:** 2.500–3.200 palabras.
 > **POV:** Ren, tercera persona limitada.
 

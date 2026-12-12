@@ -21,8 +21,7 @@
 >
 > La lista detallada, capítulo por capítulo, está en
 > `06 - Indice de capitulos.md`. El conteo de palabras está en
-> `09 - Lista de capitulos vigente.md`. El plan original de 150 capítulos
-> quedó archivado en `10 - Indice antiguo (plan original).md`.
+> `09 - Lista de capitulos vigente.md`.
 
 ---
 
@@ -108,7 +107,7 @@ La vinculación del expediente permanece **BLOQUEADA**. El consejo prepara la co
 
 # ARCO 4 — EL METEORITO DE LA LUNA
 
-**Capítulos 25–32 (nueva estructura: 8 capítulos; plan original 37–48)**
+**Capítulos 25–32 (8 capítulos)**
 
 **Estado:** completo (8 capítulos).
 
@@ -142,7 +141,7 @@ Y en privado, el consejo lo nombra por primera vez:
 
 # ARCO 5 — EL ÚLTIMO ASIENTO
 
-**Capítulos 33–40 (nueva estructura: 8 capítulos; plan original 49–60)**
+**Capítulos 33–40 (8 capítulos)**
 
 **Estado:** prompts listos; pendiente de escritura.
 
@@ -170,7 +169,7 @@ En una escena oculta, una figura encapuchada entrega información a un comandant
 
 # ARCO 6 — EL DESPERTAR
 
-**Capítulos 41–48 (nueva estructura: 8 capítulos; plan original 61–72)**
+**Capítulos 41–48 (8 capítulos)**
 
 **Estado:** prompts listos; pendiente de escritura.
 
@@ -210,7 +209,7 @@ La Luna se ilumina desde dentro.
 
 # ARCO 7 — ECOS DEL PASADO
 
-**Capítulos 49–56 (nueva estructura: 8 capítulos; plan original 73–84)**
+**Capítulos 49–56 (8 capítulos)**
 
 **Estado:** prompts listos; pendiente de escritura.
 
@@ -238,7 +237,7 @@ En medio del caos, una voz antigua dice:
 
 # ARCO 8 — EL HEREDERO DEL VACÍO
 
-**Capítulos 57–65 (nueva estructura: 9 capítulos; plan original 85–98)**
+**Capítulos 57–65 (9 capítulos)**
 
 **Estado:** prompts listos; pendiente de escritura.
 
@@ -268,7 +267,7 @@ Una transmisión se escucha en toda la galaxia:
 
 # ARCO 9 — LA GUERRA POR LA LUNA
 
-**Capítulos 66–81 (nueva estructura: 16 capítulos; plan original 99–124)**
+**Capítulos 66–81 (16 capítulos)**
 
 **Estado:** prompts listos; pendiente de escritura.
 
@@ -298,7 +297,7 @@ Aoi mira el cielo nocturno y susurra:
 
 # ARCO 10 — EL ÚLTIMO ASIENTO FRENTE A LA ARENA
 
-**Capítulos 82–88 (nueva estructura: 7 capítulos; plan original 125–150)**
+**Capítulos 82–88 (7 capítulos)**
 
 **Estado:** prompts listos; pendiente de escritura.
 

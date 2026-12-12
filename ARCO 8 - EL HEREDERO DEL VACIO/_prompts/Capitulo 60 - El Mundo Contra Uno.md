@@ -5,7 +5,6 @@
 ## Capítulo 60 — El Mundo Contra Uno
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 90.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada.
 

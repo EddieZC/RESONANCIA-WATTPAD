@@ -5,7 +5,6 @@
 ## Capítulo 38 — No Quiero Seguir Huyendo
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 57.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

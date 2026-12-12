@@ -5,7 +5,6 @@
 ## Capítulo 31 — La Decisión
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 47.
 > **Extensión objetivo:** 1.800–2.500 palabras (mínimo 1.500).
 > **POV:** Ren, tercera persona limitada.
 

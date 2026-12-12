@@ -5,7 +5,6 @@
 ## Capítulo 45 — Esta Emoción Que No Comprendo
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 68.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Lyra, tercera persona limitada (capítulo de POV alterno, justificado).
 

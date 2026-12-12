@@ -5,7 +5,6 @@
 ## Capítulo 71 — El Peso del Liderazgo
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 106.
 > **Extensión objetivo:** 1.800–2.500 palabras.
 > **POV:** Ren, tercera persona limitada.
 

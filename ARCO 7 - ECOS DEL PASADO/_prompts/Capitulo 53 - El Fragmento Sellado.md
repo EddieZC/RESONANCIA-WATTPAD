@@ -5,7 +5,6 @@
 ## Capítulo 53 — El Fragmento Sellado
 
 > **Estado:** pendiente de escritura.
-> **Base:** antiguo capítulo 80.
 > **Extensión objetivo:** 2.000–2.700 palabras.
 > **POV:** Ren, tercera persona limitada.
 
