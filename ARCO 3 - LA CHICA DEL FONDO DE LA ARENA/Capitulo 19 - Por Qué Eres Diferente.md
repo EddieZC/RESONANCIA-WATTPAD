@@ -6,113 +6,103 @@
 
 ---
 
-Ren no fumaba.
+Lyra se quedó en el fondo hasta que la Arena empezó a vaciarse.
 
-Lyra tampoco.
+Se sentó a dos asientos de él. Sacó el lector portátil —el que nadie sabía de dónde había salido— y lo apoyó en las rodillas.
 
-Eso no impidió que ambos terminaran discutiendo sobre la forma correcta de sostener un cigarrillo apagado.
+—Voy a intentar algo.
 
-—Va entre el índice y el corazón —dijo Lyra.
+—¿Qué?
 
-—No.
+—Todavía no lo sé.
 
-—Los humanos lo hacen así.
+Ren la observó. No hizo nada visible, que era exactamente lo que le preocupaba.
 
-—Los humanos que fuman lo hacen así. Yo no fumo.
+La pantalla del lector se encendió, se llenó de datos y se apagó.
 
-—Entonces no tienes autoridad.
+Blanca.
 
-Ren le quitó el cigarrillo.
+Lyra la miró. Luego la giró hacia sí. Luego la miró otra vez.
 
-—Tengo autoridad moral.
+—Se ha roto.
 
-Lyra ladeó la cabeza.
+—Funciona bien.
 
-—Eso no existe.
+—No puede funcionar bien.
 
-—En la Tierra sí.
+—Lo has usado hace un rato. Con el chico de la fila de al lado.
 
-—La Tierra es un planeta joven.
+—No es lo mismo.
 
-—Y aun así inventamos el cigarrillo. Prioridades.
+—Es el mismo lector.
 
-Ren lo miró como si acabara de recibir información crucial sobre la especie humana. Ren decidió no corregirla. Era más divertido así.
+Lyra volvió a levantar la pantalla. Los datos volvieron a aparecer y volvieron a desaparecer, en el mismo orden, con la misma calma.
 
-Lyra se lo había quitado de vuelta. Intentó ponérselo detrás de la oreja.
+—Eso no es un fallo —dijo Ren.
 
-Falló.
+—Es una respuesta.
 
-Lo intentó otra vez.
+—Es la ausencia de una.
 
-Falló.
+Lyra dejó el lector sobre el asiento, entre los dos, y lo miró como quien revisa un objeto que debería funcionar y no funciona.
 
-—Los humanos tienen orejas mal diseñadas —dijo.
+—¿Cuánto llevas así?
 
-—Los humanos tenemos orejas perfectamente funcionales —respondió Ren.
+—¿Así cómo?
 
-—Entonces ¿por qué no sostienen el cigarrillo?
+—Cerrado.
 
-—Porque no está diseñado para eso.
+Ren no respondió.
 
-—Eso es un defecto de diseño.
+—¿Desde que llegué?
 
-Mika se tapó la boca.
+—No es una cosa que se encienda y se apague.
 
-—No puedo.
+—Pero se enciende y se apaga.
 
-Ren le quitó el cigarrillo antes de que lo perdiera.
+—Se apaga.
 
-—Yo lo guardo.
+Lyra ladeó la cabeza. Era un gesto que Ren empezaba a asociarle: no de duda, sino de recalibración.
 
-—Eso es robo.
+—Dime cómo peleas.
 
-—Es rescate.
+—No peleo.
 
-Lyra lo miró con una expresión que no era del todo humana, pero que se parecía sospechosamente a la diversión.
+—Lo ha contado media ciudad. Y lo ha contado con un detalle que no encaja con una casualidad, así que debe ser verdad. —Se inclinó hacia él—. ¿Cómo haces lo que haces?
 
-Mika, sentada dos asientos más abajo, los observaba con una sonrisa que no presagiaba nada bueno.
+—No hago nada.
 
-—Esto es mejor que la transmisión —dijo.
+—Tomas decisiones.
 
-—No es un espectáculo —respondió Ren.
+—Eso no es una respuesta.
 
-—Todo es un espectáculo si lo miras desde la grada correcta.
+—Es la única que tengo.
 
-Lyra señaló el cigarrillo.
+—Te he visto tomar decisiones. No se parecían a ninguna de las que yo he medido.
 
-—¿Por qué lo tienes tú?
+Ren giró la cabeza hacia ella.
 
-—Porque tú no sabes usarlo.
+—Eso es un cumplido.
 
-—No es eso lo que pregunté.
+—Es una observación.
 
-—Entonces pregunta otra cosa.
+—¿No son lo mismo?
 
-—¿Por qué lo aceptas?
+—No. Una observación se puede refutar. Un cumplido, no.
 
-Ren miró el cigarrillo apagado entre los dedos.
+—¿Y lo has refutado?
 
-—Porque no cuesta nada. Y porque a ti te hace gracia.
+—Todavía no. Necesito más datos.
 
-—No me hace gracia.
+Silencio.
 
-—Llevas dos días intentándolo.
+Lyra miró el lector en blanco. Luego miró a Ren. Luego volvió a mirar el lector.
 
-Lyra ladeó la cabeza, como si la idea necesitara un examen aparte.
+—Hay algo que no me estás contando.
 
-—Los humanos repiten hasta que deja de doler.
+—Hay muchas cosas que no te cuento.
 
-—No siempre.
-
-Mika, dos asientos más abajo, levantó una mano.
-
-—Tú repites porque te gusta.
-
-—Eso es un poco más cierto.
-
-—Es exactamente igual de cierto —dijo Mika.
-
-—Mika, te lo tomas demasiado en serio.
+—Esa —dijo Lyra, señalando el lector— es la primera que me importa.
 
 ---
 
@@ -254,7 +244,31 @@ Ren lo vio antes de que pasara.
 
 En la simulación, la mujer perdió dos minutos con la pared.
 
+Un tercero encontró la salida en cuarenta segundos.
+
+Ren dijo que no saldría hasta el final.
+
+Se equivocó.
+
 Lyra lo miró.
+
+—¿Qué pasa?
+
+—Me he equivocado.
+
+—¿Tú?
+
+—No te acostumbres.
+
+—¿Y eso cambia algo?
+
+—Cambia el porcentaje. Ya no soy infalible.
+
+—¿Te dolía serlo?
+
+—No me dolía. Solo lo había supuesto.
+
+Lyra lo miró un segundo más de lo necesario.
 
 —Eso es útil.
 

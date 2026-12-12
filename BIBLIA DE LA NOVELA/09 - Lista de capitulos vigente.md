@@ -10,7 +10,7 @@ en `06 - Indice de capitulos.md`.
 | # | Título | Palabras | Función |
 |---|---|---:|---|
 | 1 | El Chico del Último Asiento | 2.313 | Presenta a Ren, Aoi, la familia y la primera anomalía. |
-| 2 | La Idiota de la Casa de al Lado | 2.169 | POV de Aoi; la abuela, Mika y los satélites. |
+| 2 | La Idiota de la Casa de al Lado | 2.110 | POV de Aoi; la abuela, Mika y los satélites. |
 | 3 | El Chico que Nunca Terminaba las Peleas | 1.204 | La filosofía de Ren y la enseñanza de Takumi. |
 | 4 | La Clasificación Invisible | 1.519 | Tabla I.R., video viral y “SIN CLASIFICAR”. |
 | 5 | Lo Que Nunca Pudimos Decir | 1.541 | La mudanza y la confesión interrumpida. |
@@ -19,7 +19,7 @@ en `06 - Indice de capitulos.md`.
 | 8 | Algo Se Está Acercando | 1.601 | Crisis global y mudanza congelada. |
 | 9 | El Cielo Se Rompió | 1.156 | Llegan las naves; “EVALUACIÓN APROBADA”. |
 
-**Total del arco:** 14.144 palabras.
+**Total del arco:** 14.085 palabras.
 
 ## Arco 2 — Los Visitantes del Cielo (10–16)
 
@@ -28,12 +28,12 @@ en `06 - Indice de capitulos.md`.
 | 10 | El Día Que el Mundo Se Detuvo | 1.315 | La espera y el anuncio del Protocolo de Arena. |
 | 11 | La Clasificación del Planeta Tierra | 1.156 | La Tierra como civilización emergente. |
 | 12 | Error de Selección | 1.304 | Ren en proximidad nivel 2; Mika seleccionada. |
-| 13 | El Primer Combatiente Humano | 1.298 | Daichi pierde por no saber detenerse. |
+| 13 | El Primer Combatiente Humano | 1.391 | Daichi pierde por no saber detenerse. |
 | 14 | No Todo Es Pelear | 1.268 | Haru gana; el patrón de Ren al 87 %. |
-| 15 | Aoi También Fue Seleccionada | 1.088 | La prueba de lectura emocional de Aoi. |
-| 16 | La Derrota que Duele de Verdad | 1.276 | Mateo cae por amor; “COMPATIBILIDAD”. |
+| 15 | Aoi También Fue Seleccionada | 1.136 | La prueba de lectura emocional de Aoi. |
+| 16 | La Derrota que Duele de Verdad | 1.298 | Mateo cae por amor; “COMPATIBILIDAD”. |
 
-**Total del arco:** 8.705 palabras.
+**Total del arco:** 8.868 palabras.
 
 ## Arco 3 — La Chica del Fondo de la Arena (17–24)
 
@@ -41,16 +41,16 @@ en `06 - Indice de capitulos.md`.
 |---|---|---:|---|
 | 17 | El Asiento Más Lejano | 1.687 | Ren conoce a Lyra en el último asiento. |
 | 18 | La Chica Que No Sabía Fumar | 1.520 | Lyra, el cigarrillo y “finges ser débil”. |
-| 19 | Por Qué Eres Diferente | 1.620 | La lectura bloqueada y “alguien te escondió”. |
+| 19 | Por Qué Eres Diferente | 1.701 | La lectura bloqueada y “alguien te escondió”. |
 | 20 | Celos Innecesarios | 1.511 | Los celos de Aoi y la soledad de Lyra. |
 | 21 | El Humano Más Cobarde | 1.549 | Ren rescata a Tomo; “evasión activa”. |
-| 22 | La Competencia Gamer | 1.518 | Haru compite; el 91 % y el “sujeto R”. |
-| 23 | Compatibilidad Anormal | 1.533 | Ren y Lyra: 97–99 %; el consejo debate. |
-| 24 | Expediente Restringido | 1.503 | Lyra encuentra R-0001 y la advertencia. |
+| 22 | La Competencia Gamer | 1.494 | Haru compite; el 91 % y el “sujeto R”. |
+| 23 | Compatibilidad Anormal | 1.604 | Ren y Lyra: 97–99 %; el consejo debate. |
+| 24 | Expediente Restringido | 1.424 | Lyra encuentra R-0001 y la advertencia. |
 
-**Total del arco:** 12.441 palabras.
+**Total del arco:** 12.490 palabras.
 
-**Total de los arcos 1-3:** 35.290 palabras.
+**Total de los arcos 1-3:** 35.443 palabras.
 
 ## Arco 4 — El Meteorito de la Luna (25–32)
 
@@ -63,14 +63,14 @@ en `06 - Indice de capitulos.md`.
 | 26 | El Meteorito Fantasma | 1.989 | El impacto antiguo y el núcleo que altera la Resonancia. |
 | 27 | El Humano de Resonancia Anómala | 1.967 | El expediente R-0001 y la confesión de Lyra. |
 | 28 | Quiero Llevarte a Mi Planeta | 1.897 | La oferta de Lyra, la negativa de Ren y el bloqueo. |
-| 29 | Los Que Nunca Regresaron | 2.084 | El patrón de participantes desaparecidos. |
+| 29 | Los Que Nunca Regresaron | 2.114 | El patrón de participantes desaparecidos. |
 | 30 | El Último Asiento | 1.957 | Ren deja de esconderse; el sistema lo reubica. |
-| 31 | La Decisión | 2.183 | Ren decide investigar la Luna y se forma el grupo. |
+| 31 | La Decisión | 2.322 | Ren decide investigar la Luna y se forma el grupo. |
 | 32 | La Puerta Prohibida | 2.667 | La cámara, la inscripción y el consejo lo nombra “el heredero”. |
 
-**Total del arco:** 16.705 palabras.
+**Total del arco:** 16.874 palabras.
 
-**Total de los arcos 1-4:** 51.995 palabras.
+**Total de los arcos 1-4:** 52.317 palabras.
 
 ## Arco 5 — El Último Asiento (33–40)
 

@@ -378,59 +378,31 @@ La figura enmascarada habló:
 
 —Resultado: adaptación alta. Creatividad táctica notable.
 
-En la sala del consejo, un estratega alienígena revisaba los datos.
+En la grada, los comentarios explotaron.
 
-—El jugador humano ganó —dijo.
+"Ese humano ganó."
 
-—Sí.
+"¿Contra quién?"
 
-—Pero hay otro patrón.
+"Contra una civilización entera."
 
-—¿Otro?
+"Un niño con un mando."
 
-—Predicciones externas.
+Mika, dos asientos más abajo, le pasó el teléfono.
 
-—¿De quién?
+—Mira esto.
 
-El estratega señaló la pantalla.
+Era el foro táctico. Una captura de la partida con un subtítulo que nadie sabía leer. Debajo, alguien había escrito:
 
-—Sujeto R.
+"El sistema no está evaluando a los jugadores. Está evaluando a otro."
 
-Nadie respondió.
+Ren miró la captura un segundo más de lo necesario.
 
-El estratega miró la pantalla otra vez.
+—Cierra el foro.
 
-—¿Sujeto R?
+—¿Por qué?
 
-—No aparece en la lista de participantes.
-
-—Entonces ¿por qué sus predicciones están en la simulación?
-
-Nadie respondió.
-
-Eso, en la Arena, era una respuesta.
-
-El estratega guardó los datos.
-
-—¿Lo reportamos?
-
-—Sí.
-
-—¿Al consejo?
-
-—Sí.
-
-—¿Y qué ponemos?
-
-—Que hay un humano que predice mejor que nuestros jugadores.
-
-—Eso no es posible.
-
-—Lo sé.
-
-—Entonces hay un error.
-
-—Eso espero.
+—Cierra el foro.
 
 Haru cayó sentado, respirando como si hubiera corrido una maratón.
 

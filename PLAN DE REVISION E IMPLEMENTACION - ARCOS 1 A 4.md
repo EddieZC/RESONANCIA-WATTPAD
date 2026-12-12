@@ -846,6 +846,97 @@ de palabras como si fuera una meta (`07` §LONGITUD) y hablar de **ritmo**.
 
 ---
 
+### FASE 3 — RESULTADO DE LA EJECUCIÓN
+
+**3.1. Cap. 2 — un corte, no una reescritura.** ✅
+`2:339-361` (el profesor en el comedor, 23 líneas) → 5 líneas desde el ángulo
+de Aoi. Se conservan Haru, Mika y Aoi viendo a Ren al otro lado del comedor.
+El estuche y la escena de la abuela, intactos. 2.169 → 2.110 palabras.
+
+**3.2. Arco 2 — el cap. 16 respira.** ✅
+El bloque de comentario de Ren/Mika que se repetía cada 10–15 líneas se
+fusionó en una sola observación larga de Ren, y se eliminó la frase que decía
+lo mismo dos veces ("el alien no atacaba, esperaba" / "no esquivaba por
+reflejos, esquivaba por lectura").
+
+**3.3. Arco 2 — espacio físico.** ✅
+El cap. 13 ahora describe el círculo: treinta metros de plataforma de luz a la
+altura de la grada, sin suelo debajo, veinte pisos de ciudad bajo los pies, las
+gradas tan cerca que Daichi ve las caras de la primera fila, y una cúpula de
+luz tenue que marca "dónde acababa el permiso". El cap. 16 reutiliza ese
+espacio ("la misma plataforma de luz del día anterior"). Las dos peleas ya no
+ocurren en un vacío.
+
+**3.4. Arco 2 — un solo cierre con el dispositivo de la Arena.** ✅
+El cap. 13 ya no cierra con "La Arena brilló como si…": cierra con Ren viendo
+aún la cabeza del alienígena inclinándose y Miyako apagando la televisión. El
+cap. 15 cierra con el teléfono del hospital sonando y Aoi **no** recogiéndolo.
+El cap. 16 conserva el dispositivo, que es el cierre del arco.
+
+**3.5. Arco 2 — POV alienígena.** ❌ DESCARTADO
+Sería el primer cambio de POV de la saga 1 y rompería la regla fijada en la
+Fase 0 (el cap. 24 es la única excepción registrada). El enemigo recibe
+textura por la observación de Ren, no por un corte.
+
+**3.6. Arco 3 — el cap. 19 deja de reescenar el cap. 18.** ✅
+Las 90 líneas del gag del cigarrillo se sustituyen por la escena que el
+capítulo siempre quiso: Lyra intenta leer a Ren con su lector portátil y la
+pantalla sale **en blanco**. La premisa del capítulo ("Por qué eres
+diferente") pasa de estar enterrada en la línea 371 a ser el gancho de
+apertura. Además, Ren se equivoca **una vez** en la simulación: dice que el
+tercero no saldrá hasta el final y sale el primero. Eso le quita la
+infalibilidad y prepara "alguien te escondió".
+1.532 → 1.701 palabras.
+
+**3.7. Arco 3 — una sola escena de consejo.** ✅
+- El cap. 22 pierde la sala del consejo: ahora la etiqueta "sujeto R" llega
+  por un **rumor en el foro táctico** ("el sistema no está evaluando a los
+  jugadores, sino a otro") y por la decisión de Ren de cerrar el foro.
+- El cap. 23 conserva la escena, pero con cuatro acciones (la columna ámbar, el
+  dedo del segundo observador, la pantalla partida en dos, el primer observador
+  levantándose) y termina en una **decisión visible**: "estudiamos al sujeto o
+  lo eliminamos" y "preparad la contención". Se eliminó la línea duplicada
+  ("Eso es lo que quiero saber").
+- El cap. 24 se reduce a **un solo corte** de 23 líneas (antes eran 75), y la
+  tensión la pone la decisión de Lyra. Sus separadores internos pasan a `***`,
+  como marca el corte de escena.
+
+**3.8. Arco 3 — el info-dump del cap. 23.** ✅
+Las 40 líneas de la sala del consejo se reescriben con acción y con una
+decisión, en lugar de tres observadores hablando en estacato.
+
+**3.9. Arco 4 — un solo set piece de terminal.** ✅
+El cap. 29 ya no tiene cuenta atrás. Donde el cap. 26 descarga un archivo con
+barra de progreso, el 29 descubre que **el sistema no tiene prisa**: "No hay
+cuenta atrás. No la necesitan." Las luces se apagan una a una. Y la lista de
+bajas se dramatiza con **una sola entrada** — un niño de nueve años con una
+nota que dice que no debía haber sobrevivido — en lugar del listado.
+
+**3.10. Arco 4 — el reparto de roles del cap. 31.** ✅
+El interrogatorio "¿puedes llevarnos…? / —Sí. / ¿Puedes…? / —Sí." se
+convierte en cuatro **fricciones** con voz propia: Lyra impone (solo ella sabe
+cuál es la puerta y no acepta instrucciones), Haru negocia su puesto (pide
+quedarse dentro), Mika se ofrece como camuflaje, y Aoi **no acepta que le
+asignen nada** y se ofrece a avisar. 2.183 → 2.322 palabras.
+
+**Cifras finales:**
+
+```
+52.317 palabras (antes de la Fase 3: 51.995)
+0 bloques de 3+ líneas duplicados
+0 bloques de 2 líneas repetidos 3+ veces
+10 capítulos modificados
+```
+
+**Pendiente para la Fase 5** (formato, no estructura): convertir los
+separadores internos `---` de los caps. 1–16 y 19–23 a `***`, unificar las
+comillas a rectas, la coma decimal, el `---` que falta tras el encabezado en
+10 capítulos, la raya de la línea de capítulo en 25–32 y el `**Continuará…**`
+en negrita del cap. 3.
+
+
+---
+
 ### FASE 4 — Estilo, sensorialidad y canon del Arco 4 · 2–3 sesiones
 
 4.1. Aplicar el **plan de reducción de tics** (§E1–E5): el cap. 1–4 se

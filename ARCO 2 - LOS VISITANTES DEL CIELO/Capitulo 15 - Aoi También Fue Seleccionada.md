@@ -368,8 +368,24 @@ Ren soltó una risa baja.
 
 —Pero es nuestro.
 
-Desde arriba, la Arena brilló otra vez.
+Yui apareció en la puerta con la tablet apagada.
 
-Como si hubiera registrado también esa promesa.
+—¿Ha pasado algo?
+
+—Nada —dijo Aoi.
+
+—Mientes los dos.
+
+Se sentó en el suelo, al lado de Ren, sin preguntar. Como si ya supiera dónde tenía que estar.
+
+El teléfono de Aoi vibró en la mesa.
+
+Era el hospital.
+
+Aoi miró la pantalla un segundo.
+
+Luego miró a Ren.
+
+Y no lo recogió.
 
 Continuará…

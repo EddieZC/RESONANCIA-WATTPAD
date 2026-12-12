@@ -310,11 +310,11 @@ El tercero era la figura que hablaba al mundo.
 
 —El sistema no comete errores de compatibilidad.
 
-El segundo observador inclinó la cabeza.
+—Entonces el error está en el sujeto.
 
-—¿Qué propones?
+El segundo observador inclinó la cabeza. La consola encendió una columna de luz ámbar que nadie había visto hasta ese momento.
 
-—Observarlo.
+—Propongo observar.
 
 —Ya lo estamos observando.
 
@@ -322,19 +322,7 @@ El segundo observador inclinó la cabeza.
 
 —¿Hasta qué punto?
 
-La figura enmascarada tardó en responder.
-
-—Hasta saber qué es.
-
-El primero miró la pantalla.
-
-—¿Y si no queremos saberlo?
-
-Nadie respondió.
-
-En la pantalla, el expediente de Ren aparecía incompleto. Nombre. Edad. Planeta. Lectura bloqueada.
-
-Y una línea que ninguno de los tres podía leer.
+La figura enmascarada tardó en responder. En la pantalla, el expediente de Ren aparecía incompleto. Nombre. Edad. Planeta. Lectura bloqueada. Y una línea que ninguno de los tres podía leer.
 
 —Ese archivo tiene un bloqueo antiguo —dijo el segundo.
 
@@ -344,21 +332,15 @@ Y una línea que ninguno de los tres podía leer.
 
 —Eso es lo que quiero saber.
 
-El segundo observador miró la pantalla.
+El segundo observador pasó un dedo por la línea que nadie podía leer. No dejó marca, pero la consola lo registró: la pantalla se partió en dos.
 
-—El bloqueo es antiguo. Anterior a la Arena actual.
-
-—¿Anterior?
-
-—Mucho.
+—El bloqueo es anterior a la Arena actual —dijo—. Anterior a la Arena.
 
 —¿Cuánto?
 
-El segundo observador tardó en responder.
-
 —No tenemos registros de antes.
 
-La figura enmascarada guardó silencio.
+La figura enmascarada apoyó las dos manos en la consola.
 
 —Entonces el sujeto R es más antiguo que el sistema.
 
@@ -366,23 +348,25 @@ La figura enmascarada guardó silencio.
 
 —¿Y el sujeto?
 
-—Eso es lo que quiero saber.
+—No lo sé. Y eso me preocupa más.
 
-El primero miró el archivo.
+El primer observador se levantó. No hizo ruido, pero la consola obedeció: la columna ámbar se apagó y fue sustituida por una luz blanca.
 
-—Si el bloqueo es anterior a la Arena, alguien lo puso antes de que existiera el sistema.
+—Dos opciones —dijo la figura enmascarada—. Estudiamos al sujeto o lo eliminamos.
 
-—Alguien o algo.
+—No se puede eliminar a un humano.
 
-—¿Importa?
+—¿Y si no es humano?
 
-—Sí.
+El silencio se extendió.
 
-—¿Por qué?
+La figura enmascarada no apartó las manos de la consola.
 
-—Porque si alguien pudo bloquear un expediente antes de la Arena, también pudo crear al sujeto.
+—Sujeto R pasa a revisión restringida. Preparad la contención.
 
-Nadie respondió.
+—¿Y la observadora L-07? Si ha visto el expediente, el sujeto puede saberlo.
+
+—Entonces que no lo sepa.
 
 ---
 

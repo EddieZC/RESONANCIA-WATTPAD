@@ -341,9 +341,10 @@ pasado: también él perdió algo que no supo recuperar.
 compite contra una civilización de estrategia. Ren anticipa las jugadas desde la
 grada. El sistema marca **SU PATRÓN DE PREDICCIÓN ANTICIPÓ EL 91 % DE LAS
 JUGADAS GANADORAS**. Después aparece una etiqueta nueva: **PATRÓN DE PREDICCIÓN:
-SUJETO R**. El consejo de observadores empieza a investigar.
+SUJETO R**. Y en el foro táctico alguien escribe que el sistema no está
+evaluando a los jugadores, sino a otro.
 
-**Siembra:** el “sujeto R” y el interés del consejo.
+**Siembra:** el "sujeto R" y el interés del consejo.
 
 ### 23. Compatibilidad Anormal
 

@@ -18,7 +18,7 @@ Lo había estudiado durante años.
 
 Se levantó de su asiento en el fondo, miró a Ren —dormido en la grada, con la chaqueta doblada bajo la cabeza— y caminó hacia los pasillos restringidos.
 
----
+***
 
 La puerta no tenía cerradura.
 
@@ -102,7 +102,7 @@ Solo un segundo.
 
 —Abrir.
 
----
+***
 
 El archivo apareció.
 
@@ -210,87 +210,35 @@ Pensó en Ren.
 
 Y entendió que estaba en problemas.
 
----
+***
 
 En la sala del consejo, tres observadores miraban la misma pantalla.
 
-—Alguien abrió el archivo —dijo el primero.
-
-—L-07.
+—L-07 abrió el archivo.
 
 —¿Por qué?
 
 —Porque es curiosa.
 
-—La curiosidad es peligrosa.
+—La curiosidad es útil hasta que no lo es.
 
-—La curiosidad es útil.
+El segundo observador no respondió. La figura enmascarada tampoco. Abrió un panel y una luz blanca recorrió la consola de punta a punta.
 
-El segundo observador inclinó la cabeza.
+—Sin pánico. Que la observadora siga donde está. Si el sujeto llega a saberlo, lo sabremos.
 
-—¿Qué hacemos?
-
-—Nada por ahora.
-
-—¿Nada?
-
-—Si la observadora sabe, el sujeto puede saber.
-
-—Entonces deberíamos contenerlo.
-
-—Todavía no.
-
-—¿Por qué?
-
-La figura enmascarada miró la pantalla.
-
-—Porque si lo contenemos antes de que despierte, nunca sabremos qué es.
-
-—¿Y si despierta?
-
-Nadie respondió.
-
-El primer observador miró el archivo.
-
-—El expediente dice que la Arena dejará de existir.
-
-—El expediente dice muchas cosas.
-
-—Este no es un expediente normal.
-
-—Lo sé.
-
-—Entonces ¿qué hacemos?
-
-La figura enmascarada tardó en responder.
-
-—Preparar la fase de contención.
-
-—¿Y la evaluación?
-
-—Continúa.
-
-—¿Hasta cuándo?
-
-—Hasta que el sujeto R deje de ser una incógnita.
-
-—¿Y si nunca deja de serlo?
+—¿Y si lo sabe?
 
 —Entonces lo contendremos.
 
 —¿Y si la contención falla?
 
-La figura enmascarada miró la pantalla.
+La figura enmascarada miró la pantalla. La frase de Lyra seguía ahí, latiendo.
 
-—Entonces tendremos que decidir si merece existir.
+—Decidiremos si merece existir.
 
-El segundo observador no respondió.
+El primer observador no respondió.
 
-El primero sí.
-
-—Eso no es una decisión que nos corresponda.
-
-—No.
+El segundo tampoco.
 
 —Entonces ¿a quién?
 
@@ -312,7 +260,7 @@ La línea final no cambiaba.
 
 > "Si este individuo despierta, la Arena dejará de existir."
 
----
+***
 
 Lyra volvió al fondo de la Arena antes del amanecer.
 
@@ -334,7 +282,7 @@ Ren no se movió.
 
 Lyra se quedó mirándolo hasta que las gradas comenzaron a iluminarse.
 
----
+***
 
 Por la mañana, Ren se despertó con la espalda rígida y la sensación de haber dormido en el lugar equivocado.
 
@@ -418,7 +366,7 @@ Y no dijo nada.
 
 Se fue.
 
----
+***
 
 Aoi se sentó junto a Ren.
 
@@ -542,7 +490,7 @@ Mika los miró.
 
 —No prometo nada.
 
----
+***
 
 Al otro lado de la Arena, Lyra miraba la pantalla del archivo.
 

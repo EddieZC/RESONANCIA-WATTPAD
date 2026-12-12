@@ -336,29 +336,11 @@ Nadie se rió.
 
 Mika dejó de jugar con el popote.
 
-En ese momento, un profesor entró al comedor con el teléfono pegado al oído.
+También lo oyó. Y esta vez no fue el único que se quedó quieto.
 
-No miró a nadie. Caminó directo hacia la sala de maestros.
-
-No parecía alterado.
-
-Parecía reconocer algo que llevaba tiempo esperando.
-
-Antes de cerrar la puerta, Aoi lo oyó murmurar:
-
-—Otra vez...
-
-Haru dejó de escribir.
-
-Mika dejó de sonreír.
-
-Al otro lado del comedor, Ren se había quedado quieto, con la mirada fija en la puerta de la sala de maestros.
+Al otro lado del comedor, Ren miraba la puerta de la sala de maestros.
 
 Aoi supo que él también lo había escuchado.
-
-El comedor siguió haciendo ruido.
-
-Como si nadie hubiera escuchado nada.
 
 ---
 

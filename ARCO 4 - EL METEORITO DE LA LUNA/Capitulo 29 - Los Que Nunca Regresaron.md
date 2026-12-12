@@ -108,7 +108,31 @@ La tercera.
 
 Ren siguió bajando.
 
-Algunos nombres tenían edades. Un niño de nueve años con Resonancia alta. Una mujer de cuarenta y dos que había salvado a tres compañeros. Un hombre que había predicho el resultado de una prueba antes de que empezara. Todos desaparecidos. Todos con la misma etiqueta.
+Una entrada tenía nueve años.
+
+**"SUJETO 088 — EDAD: 9 — RESONANCIA: ALTA — ESTADO: ARCHIVADO."**
+
+Debajo, una nota que no estaba en las demás:
+
+**"NOTA: el sujeto no debía completar la evaluación. La completó. Registrar incidencia."**
+
+Ren se quedó mirando la línea.
+
+—Nueve años —dijo Mika.
+
+—Nueve años.
+
+—¿Y qué le hicieron?
+
+Haru no respondió. Estaba mirando la misma nota.
+
+—Lo archivaron —dijo al fin—. Lo guardaron. Como una pieza que todavía no sabes dónde colocar.
+
+—No es una pieza.
+
+—Es lo que pone el archivo.
+
+Ren siguió bajando.
 
 Había cientos de entradas.
 
@@ -436,19 +460,19 @@ Haru se inclinó.
 
 —¿Cuánto tiempo tenemos?
 
-—Depende.
+—Ninguno.
 
-—¿De qué?
+—¿Por qué?
 
-—De lo rápido que sea el sistema.
+—Porque no hay cuenta atrás.
 
 La pantalla parpadeó.
 
 Rojo.
 
-**“ACCESO A REGISTROS HISTÓRICOS: NO AUTORIZADO.”**
+**"ACCESO A REGISTROS HISTÓRICOS: NO AUTORIZADO."**
 
-**“PURGA EN 20 SEGUNDOS.”**
+**"PURGA INICIADA."**
 
 —Mierda —dijo Haru.
 
@@ -456,25 +480,15 @@ Rojo.
 
 —Ahora no.
 
-Haru tecleó como si le fuera la vida en ello. Mika empezó a contar.
+Haru tecleó como si le fuera la vida en ello. El pasillo no cambió.
 
-—Diecinueve. Dieciocho. Diecisiete...
+—Están limpiando —dijo—. Las huellas, el registro, la caché. Y de paso, a nosotros.
 
-—¡No me distraigas!
+Las luces se apagaron una a una, sin prisa, como si nadie tuviera prisa.
 
-—¡Te estoy dando ritmo!
+Ren se puso en pie.
 
-La puerta se bloqueó.
-
-Ren se levantó.
-
-—¿Puedes abrirla?
-
-—Estoy un poco ocupado intentando que no nos borren.
-
-—Haru.
-
-—¡Sí, puedo abrirla! —Haru tecleó una última vez—. Pero tenemos que salir ahora.
+—Por aquí. Ya.
 
 La pantalla se apagó.
 
@@ -604,7 +618,7 @@ Ren volvió a la pantalla.
 
 La lista seguía ahí.
 
-Ren pensó en el niño de nueve años. En la mujer que había salvado a tres compañeros. En el hombre que predecía resultados. Todos habían tenido familias. Todos habían tenido nombres. Y la Arena los había convertido en columnas de un archivo.
+Ren pensó en el niño de nueve años. En la nota que decía que no debía haber sobrevivido. Todos habían tenido familias. Todos habían tenido nombres. Y la Arena los había convertido en columnas de un archivo.
 
 Y, al final, una línea nueva.
 
@@ -614,7 +628,7 @@ La Luna emitió un pulso.
 
 Aoi apretó la mano de Ren. Mika dejó de comer. Haru cerró el lector, como si eso pudiera cerrar lo que acababan de ver.
 
-Y en algún lugar, detrás de la Arena, algo volvió a decir:
+Y en algún lugar, detrás de la Arena, algo volvió a decirlo:
 
 —Te estábamos esperando.
 

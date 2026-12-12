@@ -140,41 +140,57 @@ Mika suspiró.
 
 —Bien. —Mika se cruzó de brazos—. ¿Cuál es el plan?
 
-Ren observó a Lyra.
+Ren miró a Lyra.
 
 —Tú conoces la Arena.
 
-—Sí.
+—Conozco la Arena. —Lyra no se movió—. No voy a llevar a nadie a ninguna parte.
 
-—¿Puedes llevarnos a la cámara?
+Aoi se giró hacia ella.
 
-—Puedo llevarlos hasta la puerta. —Lyra hizo una pausa—. No sé qué hay detrás.
+—Eso no es lo que acaba de pedir.
 
-—Suficiente.
+—Es lo que va a hacer. —Lyra sostuvo la mirada—. Hay una puerta que solo abre mi designación, y hay exactamente una persona aquí que sabe cuál es. Si sigo instrucciones, nos perdemos. Si no, llegamos.
 
-Ren observó a Haru.
+—¿Y por qué no lo dijiste antes?
 
-—Tú conoces los sistemas.
+—Porque hasta hace diez segundos no sabía si vendría.
 
-—Mejor que el sistema se conoce a sí mismo.
+Ren intervino.
 
-—Necesito que nos digas cuándo y por dónde.
+—Entonces decides tú. Pero decidlo delante. No dentro.
 
-—Puedo hacer eso.
+—Eso no puedo prometerlo.
 
-Ren observó a Mika.
+Aoi apretó los labios, pero no tornó más.
 
-—Necesito una distracción.
+—¿Y tú? —le dijo a Haru—. Tú te escondes detrás de la pantalla.
 
-Mika sonrió.
+—Me escondo detrás de lo que funciona. —Haru no levantó la vista—. Conozco los sistemas, pero no conozco esa puerta. Si me mandas delante, no sabré volver. Déjame dentro y haz de mí tus ojos.
 
-—Eso sí que es mi especialidad.
+—Eso no es un plan. Es un puesto.
 
-Ren observó a Aoi.
+—Es lo único que sé hacer.
 
-—Y necesito que me digas cuándo algo está mal.
+Mika levantó una mano.
 
-Aoi lo miró.
+—Yo no tengo ni sistema ni puerta.
+
+—Tienes una cara —dijo Ren.
+
+—¿Eso es un elogio?
+
+—Es una descripción.
+
+—Da igual. Yo ya sé cuál es mi cara.
+
+Ren miró a Aoi.
+
+—Y tú. No te voy a asignar nada.
+
+—Gracias.
+
+—Pero necesito que me digas cuándo algo está mal.
 
 —Siempre está mal.
 
